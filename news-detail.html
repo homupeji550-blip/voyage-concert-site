@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="立命館守山中学・高等学校吹奏楽部 NEWS">
+  <title>NEWS DETAIL | Voyage</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .news-detail-page {
+      min-height: 75vh;
+      padding-top: 130px;
+      padding-bottom: 100px;
+    }
+
+    .news-detail-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 25px;
+    }
+
+    .news-detail-header {
+      margin-bottom: 35px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid rgba(216, 189, 123, 0.3);
+    }
+
+    .news-detail-date {
+      color: #c5cede;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      margin-bottom: 15px;
+    }
+
+    .news-detail-category {
+      display: inline-block;
+      color: #d8bd7b;
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      margin-bottom: 18px;
+    }
+
+    .news-detail-title {
+      color: #f6f1e7;
+      font-size: clamp(24px, 4vw, 36px);
+      line-height: 1.6;
+      font-weight: 500;
+    }
+
+    .news-detail-body {
+      color: #dce2ec;
+      font-size: 15px;
+      line-height: 2.2;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      min-height: 150px;
+    }
+
+    .news-detail-back {
+      display: inline-block;
+      margin-top: 55px;
+      color: #d8bd7b;
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      transition: opacity 0.3s;
+    }
+
+    .news-detail-back:hover {
+      opacity: 0.6;
+    }
+
+    .news-detail-message {
+      color: #c5cede;
+      text-align: center;
+      padding: 60px 0;
+      line-height: 2;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ヘッダー -->
+  <header class="header">
+
+    <a href="index.html" class="header-logo">
+      立命館守山中学・高等学校吹奏楽部
+    </a>
+
+    <nav class="navigation">
+      <a href="index.html">HOME</a>
+      <a href="news.html">NEWS</a>
+      <a href="about.html">ABOUT</a>
+      <a href="program.html">PROGRAM</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <section class="section news-detail-page">
+
+      <div class="news-detail-container">
+
+        <p class="section-label">LATEST INFORMATION</p>
+
+        <h1 class="section-title">NEWS</h1>
+
+        <p class="section-japanese">お知らせ詳細</p>
+
+        <div id="news-detail-content">
+
+          <p class="news-detail-message">
+            お知らせを読み込んでいます...
+          </p>
+
+        </div>
+
+        <a href="news.html" class="news-detail-back">
+          ← BACK TO NEWS
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+
+    <img
+      src="images/voyage-logo.png"
+      alt="Voyage"
+      class="footer-logo"
+    >
+
+    <p>THE 19TH REGULAR CONCERT</p>
+
+    <p class="footer-school">
+      RITSUMEIKAN MORIYAMA HIGH SCHOOL WIND ORCHESTRA
+    </p>
+
+    <div class="footer-links">
+      <a href="index.html">HOME</a>
+      <a href="news.html">NEWS</a>
+      <a href="about.html">ABOUT</a>
+      <a href="program.html">PROGRAM</a>
+      <a href="contact.html">CONTACT</a>
+    </div>
+
+    <small>
+      © 2027 Ritsumeikan Moriyama High School Wind Orchestra.
+    </small>
+
+  </footer>
+
+  <script type="module" src="js/news-detail.js"></script>
+
+</body>
+</html>

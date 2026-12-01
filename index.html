@@ -1,0 +1,607 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="立命館守山中学・高等学校吹奏楽部 第19回定期演奏会 Voyage">
+  <title>Voyage | 第19回定期演奏会</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- オープニング -->
+  <div class="opening" id="opening">
+    <video class="opening-video" autoplay muted playsinline>
+      <source src="videos/ship-approach.mp4" type="video/mp4">
+    </video>
+
+    <div class="opening-overlay"></div>
+
+    <div class="opening-content">
+      <img src="images/voyage-logo.png" alt="Voyage" class="opening-logo">
+      <p class="opening-subtitle">19th REGULAR CONCERT</p>
+      <p class="opening-school">
+        RITSUMEIKAN MORIYAMA HIGH SCHOOL WIND ORCHESTRA
+      </p>
+    </div>
+
+    <button class="skip-button" id="skipOpening">
+      SKIP INTRODUCTION →
+    </button>
+  </div>
+
+
+  <!-- ヘッダー -->
+  <header class="header">
+
+    <a href="index.html" class="header-logo">
+      立命館守山中学・高等学校吹奏楽部
+    </a>
+
+    <nav class="navigation">
+      <a href="index.html">ホーム</a>
+      <a href="news.html">ニュース</a>
+      <a href="about.html">部活について</a>
+      <a href="program.html">プログラム</a>
+      <a href="contact.html">連絡先</a>
+    </nav>
+
+    <button class="menu-button" id="menuButton" aria-label="メニューを開く">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </header>
+
+
+  <main>
+
+    <!-- HOME：メインビジュアル -->
+    <section class="hero" id="home">
+
+      <div class="hero-background"></div>
+      <div class="hero-stars"></div>
+
+      <div class="hero-content">
+
+        <p class="hero-eyebrow">
+          RITSUMEIKAN MORIYAMA HIGH SCHOOL
+        </p>
+
+        <img
+          src="images/voyage-logo.png"
+          alt="Voyage"
+          class="hero-logo"
+        >
+
+        <p class="hero-subtitle">
+          19th REGULAR CONCERT
+        </p>
+
+        <div class="hero-line"></div>
+
+        <div class="event-information">
+
+          <p class="event-date">
+            2027.03.22 <span>MON</span>
+          </p>
+
+          <p class="event-venue">
+            守山市民ホール 大ホール
+          </p>
+
+          <div class="performance-list">
+
+            <div class="performance">
+              <p class="performance-label">DAY PERFORMANCE</p>
+              <p class="performance-name">昼公演</p>
+              <p class="performance-time">
+                13:00 <span>開演</span>
+              </p>
+              <p class="performance-open">開場 12:00</p>
+            </div>
+
+            <div class="performance-divider"></div>
+
+            <div class="performance">
+              <p class="performance-label">NIGHT PERFORMANCE</p>
+              <p class="performance-name">夜公演</p>
+              <p class="performance-time">
+                17:30 <span>開演</span>
+              </p>
+              <p class="performance-open">開場 16:30</p>
+            </div>
+
+          </div>
+
+        </div>
+
+        <a href="#countdown" class="scroll-link">
+          SCROLL TO EXPLORE
+          <span>↓</span>
+        </a>
+
+      </div>
+    </section>
+
+
+    <!-- COUNTDOWN -->
+    <section class="countdown-section" id="countdown">
+
+      <div class="section-container">
+
+        <p class="section-label">THE JOURNEY BEGINS</p>
+        <h2 class="section-title">COUNTDOWN</h2>
+        <p class="section-japanese">演奏会まであと</p>
+
+        <div class="countdown">
+
+          <div class="countdown-item">
+            <span class="countdown-number" id="days">---</span>
+            <span class="countdown-unit">DAYS</span>
+          </div>
+
+          <div class="countdown-colon">:</div>
+
+          <div class="countdown-item">
+            <span class="countdown-number" id="hours">--</span>
+            <span class="countdown-unit">HOURS</span>
+          </div>
+
+          <div class="countdown-colon">:</div>
+
+          <div class="countdown-item">
+            <span class="countdown-number" id="minutes">--</span>
+            <span class="countdown-unit">MINUTES</span>
+          </div>
+
+          <div class="countdown-colon">:</div>
+
+          <div class="countdown-item">
+            <span class="countdown-number" id="seconds">--</span>
+            <span class="countdown-unit">SECONDS</span>
+          </div>
+
+        </div>
+
+        <p class="countdown-message" id="countdownMessage">
+          皆さまのご来場を心よりお待ちしております。
+        </p>
+
+        <div class="concert-summary">
+
+          <div>
+            <span>DATE</span>
+            <strong>2027年3月22日（月）</strong>
+          </div>
+
+          <div>
+            <span>VENUE</span>
+            <strong>守山市民ホール 大ホール</strong>
+          </div>
+
+          <div>
+            <span>PERFORMANCE</span>
+            <strong>昼公演 13:00 ／ 夜公演 17:30</strong>
+          </div>
+
+        </div>
+
+        <div class="map-link-area">
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=守山市民ホール"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            VIEW MAP <span>↗</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- NEWS -->
+    <section class="section news-section" id="news">
+
+      <div class="section-container">
+
+        <div class="section-heading">
+
+          <div>
+            <p class="section-label">LATEST INFORMATION</p>
+            <h2 class="section-title">NEWS</h2>
+            <p class="section-japanese">お知らせ</p>
+          </div>
+
+          <p class="section-description">
+            定期演奏会に関する最新情報をお届けします。
+          </p>
+
+        </div>
+
+        <!-- Supabaseから最新のお知らせを読み込む場所 -->
+        <div class="news-list" id="home-news-list">
+          <p class="news-loading">
+            お知らせを読み込んでいます...
+          </p>
+        </div>
+
+        <div class="section-more">
+          <a href="news.html" class="view-more">
+            VIEW MORE <span>→</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+
+      <div class="section-container">
+
+        <div class="section-heading">
+
+          <div>
+            <p class="section-label">ABOUT US</p>
+            <h2 class="section-title">ABOUT</h2>
+            <p class="section-japanese">私たちについて</p>
+          </div>
+
+          <p class="section-description">
+            音楽を通して、一つの音を、一つの想いを。
+          </p>
+
+        </div>
+
+        <div class="about-content">
+
+          <div class="about-image">
+            <img
+              src="images/band-group.jpg"
+              alt="立命館守山中学・高等学校吹奏楽部"
+            >
+          </div>
+
+          <div class="about-text">
+
+            <p class="about-small-title">
+              RITSUMEIKAN MORIYAMA
+            </p>
+
+            <h3>
+              音楽でつながる、<br>
+              私たちの物語。
+            </h3>
+
+            <p>
+              仲間とともに音楽と向き合い、
+              一つのステージをつくり上げる。
+              私たちの活動や想いをご紹介します。
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="section-more">
+          <a href="about.html" class="view-more">
+            VIEW MORE <span>→</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PROGRAM -->
+    <section class="section program-section" id="program">
+
+      <div class="section-container">
+
+        <div class="section-heading">
+
+          <div>
+            <p class="section-label">MUSICAL PROGRAM</p>
+            <h2 class="section-title">PROGRAM</h2>
+            <p class="section-japanese">演奏プログラム</p>
+          </div>
+
+          <p class="section-description">
+            私たちが奏でる、特別な音楽の旅。
+          </p>
+
+        </div>
+
+        <div class="program-intro">
+
+          <p class="program-intro-en">
+            A JOURNEY THROUGH MUSIC
+          </p>
+
+          <p>
+            さまざまな音楽との出会いを通して、
+            皆さまを特別な旅へとお連れします。
+          </p>
+
+        </div>
+
+        <div class="program-list">
+
+          <div class="program-item">
+            <span class="program-number">01</span>
+            <div>
+              <p class="program-part">PART Ⅰ</p>
+              <h3>第1部</h3>
+              <p>演奏曲目は後日公開いたします。</p>
+            </div>
+            <span class="program-status">COMING SOON</span>
+          </div>
+
+          <div class="program-item">
+            <span class="program-number">02</span>
+            <div>
+              <p class="program-part">PART Ⅱ</p>
+              <h3>第2部</h3>
+              <p>演奏曲目は後日公開いたします。</p>
+            </div>
+            <span class="program-status">COMING SOON</span>
+          </div>
+
+          <div class="program-item">
+            <span class="program-number">03</span>
+            <div>
+              <p class="program-part">PART Ⅲ</p>
+              <h3>第3部</h3>
+              <p>演奏曲目は後日公開いたします。</p>
+            </div>
+            <span class="program-status">COMING SOON</span>
+          </div>
+
+        </div>
+
+        <div class="section-more">
+          <a href="program.html" class="view-more">
+            VIEW MORE <span>→</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+
+      <div class="section-container">
+
+        <p class="section-label">GET IN TOUCH</p>
+        <h2 class="section-title">CONTACT</h2>
+        <p class="section-japanese">お問い合わせ</p>
+
+        <p class="contact-message">
+          定期演奏会に関するお問い合わせは、<br>
+          下記ページをご確認ください。
+        </p>
+
+        <div class="section-more">
+          <a href="contact.html" class="view-more">
+            VIEW MORE <span>→</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- フッター -->
+  <footer class="footer">
+
+    <img
+      src="images/voyage-logo.png"
+      alt="Voyage"
+      class="footer-logo"
+    >
+
+    <p>THE 19TH REGULAR CONCERT</p>
+
+    <p class="footer-school">
+      RITSUMEIKAN MORIYAMA HIGH SCHOOL WIND ORCHESTRA
+    </p>
+
+    <div class="footer-links">
+      <a href="index.html">HOME</a>
+      <a href="news.html">NEWS</a>
+      <a href="about.html">ABOUT</a>
+      <a href="program.html">PROGRAM</a>
+      <a href="contact.html">CONTACT</a>
+    </div>
+
+
+
+<!-- SNSリンク -->
+<div class="footer-social">
+
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/ritsumoribrass?avpt=MXd6dWxlbnNjbG1mYQ=="
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Instagram">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <circle cx="18" cy="6" r="1" class="icon-fill"/>
+    </svg>
+  </a>
+
+  <!-- YouTube -->
+  <a href="https://www.youtube.com/channel/UCBf_e6JWguT19sJskOQdwTQ"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="YouTube">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="2" y="5" width="20" height="14" rx="4"/>
+      <path d="M10 9 L16 12 L10 15 Z" class="icon-fill"/>
+    </svg>
+  </a>
+
+  <!-- X -->
+  <a href="https://x.com/ritsumoribrass?s=11"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="X">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M4 3 L20 21 M20 3 L4 21 M3 3 H8 L21 21 H16 Z"/>
+    </svg>
+  </a>
+
+  <!-- TikTok -->
+  <a href="https://www.tiktok.com/@ritsumori.brass?_r=1&_t=ZS-9BeGPZpPwWN"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="TikTok">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M14 3 V15.5 A4.5 4.5 0 1 1 10 11 V15 A1.5 1.5 0 1 0 11 16.5 V3 Z"/>
+      <path d="M14 3 C14 6 16 8 19 8 V12 C17 12 15 11 14 10"/>
+    </svg>
+  </a>
+
+</div>
+
+
+    <small>
+      © 2027 Ritsumeikan Moriyama High School Wind Orchestra.
+    </small>
+
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script>
+
+    // カウントダウン
+    const concertDate =
+      new Date("2027-03-22T00:00:00+09:00").getTime();
+
+    function updateCountdown() {
+
+      const now = new Date().getTime();
+      const distance = concertDate - now;
+
+      const days = document.getElementById("days");
+      const hours = document.getElementById("hours");
+      const minutes = document.getElementById("minutes");
+      const seconds = document.getElementById("seconds");
+      const message = document.getElementById("countdownMessage");
+
+      if (distance <= 0) {
+
+        days.textContent = "0";
+        hours.textContent = "00";
+        minutes.textContent = "00";
+        seconds.textContent = "00";
+
+        message.textContent = "ご来場ありがとうございました。";
+
+        return;
+      }
+
+      days.textContent =
+        Math.floor(distance / (1000 * 60 * 60 * 24));
+
+      hours.textContent =
+        String(Math.floor((distance / (1000 * 60 * 60)) % 24))
+        .padStart(2, "0");
+
+      minutes.textContent =
+        String(Math.floor((distance / (1000 * 60)) % 60))
+        .padStart(2, "0");
+
+      seconds.textContent =
+        String(Math.floor((distance / 1000) % 60))
+        .padStart(2, "0");
+
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+
+    // オープニング
+    const opening = document.getElementById("opening");
+    const skipButton = document.getElementById("skipOpening");
+    const openingVideo = document.querySelector(".opening-video");
+
+    function closeOpening() {
+
+      if (!opening ||
+          opening.classList.contains("opening-hidden")) {
+        return;
+      }
+
+      opening.classList.add("opening-hidden");
+
+      if (openingVideo) {
+        openingVideo.pause();
+      }
+
+      document.body.classList.remove("opening-active");
+
+    }
+
+    // このタブで初めてHOMEを開いたときだけ動画を再生
+    const openingPlayed = sessionStorage.getItem("voyageOpeningPlayed");
+
+    if (openingPlayed === "true") {
+
+      // すでに再生済みならオープニングを表示しない
+      closeOpening();
+
+    } else {
+
+      // 初回なので再生済みの印をつける
+      sessionStorage.setItem("voyageOpeningPlayed", "true");
+
+      document.body.classList.add("opening-active");
+
+      skipButton.addEventListener("click", closeOpening);
+
+      window.addEventListener("load", () => {
+        setTimeout(closeOpening, 7000);
+      });
+
+    }
+
+
+    // スマートフォン用メニュー
+    const menuButton = document.getElementById("menuButton");
+    const navigation = document.querySelector(".navigation");
+
+    menuButton.addEventListener("click", () => {
+
+      navigation.classList.toggle("navigation-open");
+      menuButton.classList.toggle("menu-open");
+
+    });
+
+    document.querySelectorAll(".navigation a").forEach(link => {
+
+      link.addEventListener("click", () => {
+
+        navigation.classList.remove("navigation-open");
+        menuButton.classList.remove("menu-open");
+
+      });
+
+    });
+
+  </script>
+
+  <!-- Supabase NEWS読み込み -->
+  <script type="module" src="js/news.js"></script>
+
+</body>
+</html>

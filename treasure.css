@@ -1,0 +1,799 @@
+
+/* =========================================
+   TREASURE - 第3部専用デザイン
+========================================= */
+
+.treasure-program-page {
+  background: #071426;
+  color: #f7ead0;
+  overflow-x: hidden;
+}
+
+.treasure-program-page main {
+  overflow: hidden;
+}
+
+.treasure-container {
+  width: min(1100px, 88%);
+  margin: 0 auto;
+}
+
+/* 共通ラベル */
+
+.treasure-label {
+  color: #d9ad59;
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.treasure-heading-line {
+  width: 75px;
+  height: 2px;
+  margin: 28px auto;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #e9bd72,
+    transparent
+  );
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.treasure-hero {
+  min-height: 760px;
+  height: 92vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 75% 35%,
+      rgba(37, 87, 130, 0.55),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 20% 80%,
+      rgba(185, 112, 38, 0.3),
+      transparent 35%
+    ),
+    linear-gradient(
+      180deg,
+      #071426 0%,
+      #102b48 48%,
+      #071426 100%
+    );
+}
+
+.treasure-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.5;
+
+  background:
+    radial-gradient(2px 2px at 10% 20%, #fff4cf 50%, transparent 100%),
+    radial-gradient(2px 2px at 30% 35%, #fff4cf 50%, transparent 100%),
+    radial-gradient(3px 3px at 60% 15%, #fff4cf 50%, transparent 100%),
+    radial-gradient(2px 2px at 80% 40%, #fff4cf 50%, transparent 100%),
+    radial-gradient(2px 2px at 90% 15%, #fff4cf 50%, transparent 100%),
+    radial-gradient(2px 2px at 45% 70%, #fff4cf 50%, transparent 100%);
+
+  background-size: 350px 300px;
+}
+
+.treasure-hero::after {
+  content: "";
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  bottom: -130px;
+  height: 320px;
+  border-radius: 50% 50% 0 0;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(224, 174, 94, 0.2),
+      transparent 55%
+    ),
+    linear-gradient(
+      180deg,
+      #153958,
+      #071426
+    );
+}
+
+.treasure-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3, 12, 25, 0.45),
+      transparent 50%,
+      rgba(3, 12, 25, 0.35)
+    );
+}
+
+.treasure-hero-content {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.treasure-eyebrow {
+  color: #e8c783;
+  letter-spacing: 0.35em;
+  font-size: 0.75rem;
+  margin-bottom: 30px;
+}
+
+.treasure-part {
+  color: #e9bd72;
+  letter-spacing: 0.4em;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.treasure-hero h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(4rem, 12vw, 9rem);
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  line-height: 1.1;
+  margin: 0;
+
+  background: linear-gradient(
+    180deg,
+    #fff3c9,
+    #e9bd72 45%,
+    #a96b2e
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  text-shadow: 0 8px 35px rgba(225, 164, 72, 0.2);
+}
+
+.treasure-title-line {
+  width: min(420px, 75%);
+  height: 1px;
+  margin: 30px auto;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #e9bd72,
+    transparent
+  );
+}
+
+.treasure-japanese {
+  font-size: 1rem;
+  letter-spacing: 0.5em;
+  color: #f4dfad;
+}
+
+.treasure-message {
+  font-size: 1.15rem;
+  letter-spacing: 0.2em;
+  color: #fff0ce;
+  margin-top: 30px;
+}
+
+.treasure-hero-number {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 1.2rem;
+  color: #d9ad59;
+  margin-top: 45px;
+  letter-spacing: 0.3em;
+}
+
+.treasure-compass {
+  position: absolute;
+  top: 12%;
+  right: 12%;
+  color: rgba(231, 191, 112, 0.35);
+  font-size: 7rem;
+  z-index: 2;
+}
+
+.treasure-scroll {
+  position: absolute;
+  bottom: 45px;
+  z-index: 4;
+  color: #e9bd72;
+  text-decoration: none;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-align: center;
+}
+
+.treasure-scroll span {
+  display: block;
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+
+/* 星のきらめき */
+
+.treasure-stars {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.treasure-stars span {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #fff1c5;
+  border-radius: 50%;
+  box-shadow: 0 0 12px 3px rgba(255, 216, 135, 0.7);
+  animation: treasure-twinkle 3s infinite ease-in-out;
+}
+
+.treasure-stars span:nth-child(1) {
+  top: 15%;
+  left: 18%;
+}
+
+.treasure-stars span:nth-child(2) {
+  top: 28%;
+  left: 78%;
+  animation-delay: 0.5s;
+}
+
+.treasure-stars span:nth-child(3) {
+  top: 65%;
+  left: 15%;
+  animation-delay: 1s;
+}
+
+.treasure-stars span:nth-child(4) {
+  top: 72%;
+  left: 85%;
+  animation-delay: 1.5s;
+}
+
+.treasure-stars span:nth-child(5) {
+  top: 20%;
+  left: 55%;
+  animation-delay: 0.8s;
+}
+
+.treasure-stars span:nth-child(6) {
+  top: 48%;
+  left: 90%;
+  animation-delay: 1.2s;
+}
+
+.treasure-stars span:nth-child(7) {
+  top: 80%;
+  left: 45%;
+  animation-delay: 0.3s;
+}
+
+.treasure-stars span:nth-child(8) {
+  top: 35%;
+  left: 30%;
+  animation-delay: 1.7s;
+}
+
+.treasure-stars span:nth-child(9) {
+  top: 55%;
+  left: 65%;
+  animation-delay: 0.6s;
+}
+
+.treasure-stars span:nth-child(10) {
+  top: 12%;
+  left: 90%;
+  animation-delay: 1.3s;
+}
+
+@keyframes treasure-twinkle {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.7);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5);
+  }
+}
+
+/* =========================================
+   TREASURE INTRODUCTION
+========================================= */
+
+.treasure-introduction {
+  position: relative;
+  padding: 130px 0;
+  text-align: center;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(39, 74, 105, 0.3),
+      transparent 70%
+    ),
+    #071426;
+}
+
+.treasure-introduction h2,
+.treasure-message-section h2 {
+  font-family: serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: normal;
+  line-height: 1.7;
+  letter-spacing: 0.12em;
+  color: #f5e5c2;
+}
+
+.treasure-intro-text {
+  color: #d9d4c9;
+  line-height: 2.5;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+}
+
+/* =========================================
+   TREASURE WORLD
+========================================= */
+
+.treasure-world-section {
+  padding: 110px 0 130px;
+  text-align: center;
+
+  background:
+    linear-gradient(
+      180deg,
+      #071426,
+      #102b46,
+      #09192b
+    );
+}
+
+.treasure-world-heading {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  color: #e9bd72;
+  font-size: clamp(1.3rem, 4vw, 2.4rem);
+  letter-spacing: 0.12em;
+  margin-bottom: 55px;
+}
+
+/* 宝箱のイラスト */
+
+.treasure-world-visual {
+  position: relative;
+  width: 100%;
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid rgba(218, 174, 94, 0.3);
+  border-radius: 4px;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 65%,
+      rgba(227, 159, 61, 0.28),
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 50% 100%,
+      rgba(13, 55, 81, 0.9),
+      transparent 70%
+    ),
+    linear-gradient(
+      140deg,
+      #102a43,
+      #071426 65%,
+      #172c42
+    );
+}
+
+.treasure-world-visual::before {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 160px;
+  left: 50%;
+  top: 42%;
+  transform: translate(-50%, -50%);
+  border: 7px solid #a86e31;
+  border-radius: 12px 12px 25px 25px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #e6b65c,
+      #92501f 45%,
+      #61351e
+    );
+
+  box-shadow:
+    0 0 25px rgba(236, 179, 83, 0.6),
+    0 0 75px rgba(236, 179, 83, 0.25),
+    inset 0 0 20px rgba(255, 221, 145, 0.35);
+
+  z-index: 1;
+}
+
+.treasure-world-visual::after {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 90px;
+  left: 50%;
+  top: 23%;
+  transform: translateX(-50%) rotate(-8deg);
+  border: 7px solid #a86e31;
+  border-radius: 120px 120px 10px 10px;
+
+  background: linear-gradient(
+    135deg,
+    #f4ce7d,
+    #9a5b27
+  );
+
+  box-shadow: 0 0 35px rgba(235, 174, 76, 0.5);
+  z-index: 2;
+}
+
+.treasure-chest-decoration {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  top: 44%;
+  transform: translate(-50%, -50%);
+  width: 270px;
+  height: 190px;
+  pointer-events: none;
+}
+
+.treasure-gem {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  transform: rotate(45deg);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 0 15px currentColor;
+}
+
+.gem-one {
+  top: -12px;
+  left: 40px;
+  background: #36b9d7;
+  color: #36b9d7;
+}
+
+.gem-two {
+  top: -28px;
+  left: 120px;
+  background: #d94d55;
+  color: #d94d55;
+}
+
+.gem-three {
+  top: -5px;
+  right: 35px;
+  background: #5c8ee8;
+  color: #5c8ee8;
+}
+
+.gem-four {
+  top: 35px;
+  left: 5px;
+  background: #62c98a;
+  color: #62c98a;
+}
+
+.gem-five {
+  top: 30px;
+  right: 0;
+  background: #b27be5;
+  color: #b27be5;
+}
+
+.treasure-world-caption {
+  position: absolute;
+  bottom: 25px;
+  z-index: 4;
+  color: #f0d49c;
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+}
+
+.treasure-world-text {
+  margin-top: 60px;
+}
+
+.treasure-world-text h3 {
+  color: #f1d49b;
+  font-size: 1.8rem;
+  font-weight: normal;
+  line-height: 1.7;
+  letter-spacing: 0.1em;
+}
+
+.treasure-world-text p {
+  color: #d9d4c9;
+  line-height: 2.4;
+  font-size: 0.9rem;
+}
+
+/* =========================================
+   PERFORMANCE STAGE
+========================================= */
+
+.treasure-performance-section {
+  position: relative;
+  padding: 130px 0;
+  text-align: center;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 30%,
+      rgba(126, 79, 38, 0.2),
+      transparent 60%
+    ),
+    #081629;
+}
+
+.treasure-performance-section h2 {
+  color: #eac47e;
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  line-height: 1.3;
+  letter-spacing: 0.12em;
+}
+
+.treasure-performance-lead {
+  color: #fff0cf;
+  font-size: 1.2rem;
+  letter-spacing: 0.12em;
+  margin: 45px 0 25px;
+}
+
+.treasure-performance-text {
+  color: #d9d4c9;
+  line-height: 2.5;
+  font-size: 0.95rem;
+}
+
+.treasure-secret {
+  max-width: 550px;
+  margin: 65px auto 0;
+  padding: 40px 25px;
+  border: 1px solid rgba(218, 174, 94, 0.5);
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(218, 174, 94, 0.1),
+      rgba(7, 20, 38, 0.5)
+    );
+
+  box-shadow: 0 0 35px rgba(218, 174, 94, 0.08);
+}
+
+.treasure-secret span {
+  display: block;
+  color: #d9ad59;
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+}
+
+.treasure-secret strong {
+  display: block;
+  color: #f3d69a;
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  letter-spacing: 0.15em;
+  margin: 20px 0;
+}
+
+.treasure-secret p {
+  color: #e5d7bb;
+  font-size: 0.85rem;
+}
+
+/* =========================================
+   OUR TREASURE
+========================================= */
+
+.treasure-message-section {
+  position: relative;
+  padding: 130px 0;
+  text-align: center;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 50%,
+      rgba(177, 119, 49, 0.18),
+      transparent 65%
+    ),
+    linear-gradient(
+      180deg,
+      #102b46,
+      #071426
+    );
+}
+
+.treasure-message-section p:not(.treasure-label) {
+  color: #e2d8c6;
+  line-height: 2.5;
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+}
+
+.treasure-message-decoration {
+  display: block;
+  color: #e9bd72;
+  font-size: 3rem;
+  margin-top: 35px;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.treasure-navigation-section {
+  padding: 110px 0;
+  text-align: center;
+  background: #071426;
+}
+
+.treasure-navigation-section h2 {
+  font-size: 2rem;
+  font-weight: normal;
+  letter-spacing: 0.15em;
+  color: #f2dfb6;
+  margin-bottom: 50px;
+}
+
+.treasure-navigation-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.treasure-nav-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 160px;
+  padding: 25px 15px;
+
+  color: #f4dfad;
+  text-decoration: none;
+
+  border: 1px solid rgba(218, 174, 94, 0.4);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(218, 174, 94, 0.1),
+      rgba(13, 35, 56, 0.8)
+    );
+
+  transition: 0.3s;
+}
+
+.treasure-nav-card:hover {
+  transform: translateY(-6px);
+  border-color: #e9bd72;
+  box-shadow: 0 10px 30px rgba(218, 174, 94, 0.15);
+}
+
+.treasure-nav-card span:first-child {
+  color: #d9ad59;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+}
+
+.treasure-nav-card strong {
+  font-size: 1.1rem;
+  margin-top: 15px;
+  font-weight: normal;
+}
+
+.treasure-nav-arrow {
+  position: absolute;
+  right: 18px;
+  bottom: 15px;
+  font-size: 1.2rem;
+  color: #e9bd72;
+}
+
+/* =========================================
+   スマートフォン対応
+========================================= */
+
+@media (max-width: 768px) {
+
+  .treasure-hero {
+    min-height: 650px;
+    height: 85vh;
+  }
+
+  .treasure-compass {
+    top: 10%;
+    right: 5%;
+    font-size: 4rem;
+  }
+
+  .treasure-eyebrow {
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+  }
+
+  .treasure-message {
+    font-size: 0.9rem;
+  }
+
+  .treasure-introduction,
+  .treasure-world-section,
+  .treasure-performance-section,
+  .treasure-message-section {
+    padding: 90px 0;
+  }
+
+  .treasure-world-visual {
+    min-height: 310px;
+  }
+
+  .treasure-world-visual::before {
+    width: 190px;
+    height: 125px;
+  }
+
+  .treasure-world-visual::after {
+    width: 190px;
+    height: 70px;
+  }
+
+  .treasure-chest-decoration {
+    transform: translate(-50%, -50%) scale(0.75);
+  }
+
+  .treasure-navigation-links {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .treasure-nav-card {
+    min-height: 120px;
+  }
+
+  .treasure-intro-text,
+  .treasure-performance-text,
+  .treasure-message-section p:not(.treasure-label) {
+    font-size: 0.85rem;
+  }
+
+  .treasure-secret strong {
+    font-size: 1.6rem;
+  }
+
+}

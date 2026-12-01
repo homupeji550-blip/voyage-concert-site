@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Voyage 第19回定期演奏会 お問い合わせフォーム">
+  <title>CONTACT FORM | Voyage</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="contact-form.css">
+</head>
+
+<body>
+
+<div class="contact-page">
+
+  <!-- ヘッダー -->
+  <header class="voyage-contact-header">
+    <a href="index.html" class="header-logo">
+      立命館守山中学・高等学校吹奏楽部
+    </a>
+
+    <nav class="voyage-contact-nav">
+      <a href="index.html">HOME</a>
+      <a href="index.html#news">NEWS</a>
+      <a href="about.html">ABOUT</a>
+      <a href="program.html">PROGRAM</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+  </header>
+
+  <!-- タイトル -->
+  <section class="contact-heading">
+    <h1>CONTACT</h1>
+    <p>お問い合わせフォーム</p>
+    <div class="heading-decoration">──── ◆ ────</div>
+  </section>
+
+  <!-- フォーム案内 -->
+  <main class="contact-form-container">
+
+    <p class="contact-form-intro">
+      演奏会に関するお問い合わせは、以下のフォームよりご連絡ください。
+      <br>
+      <span class="required-mark">*</span> は必須項目です。
+    </p>
+
+    <form
+      name="voyage-contact"
+      method="POST"
+     action="/contact-thanks.html"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      enctype="multipart/form-data"
+      class="voyage-contact-form"
+    >
+
+      <input type="hidden" name="form-name" value="voyage-contact">
+
+      <!-- スパム対策 -->
+      <p class="hidden-field">
+        <label>
+          この欄には入力しないでください：
+          <input name="bot-field">
+        </label>
+      </p>
+
+      <!-- お名前 -->
+      <div class="form-group">
+        <label class="form-label">
+          お名前 <span class="required-mark">*</span>
+        </label>
+
+        <div class="name-fields">
+          <input
+            type="text"
+            name="姓"
+            placeholder="姓"
+            autocomplete="family-name"
+            required
+          >
+
+          <input
+            type="text"
+            name="名"
+            placeholder="名"
+            autocomplete="given-name"
+            required
+          >
+        </div>
+      </div>
+
+      <!-- メールアドレス -->
+      <div class="form-group">
+        <label for="email" class="form-label">
+          メールアドレス <span class="required-mark">*</span>
+        </label>
+
+        <input
+          type="email"
+          id="email"
+          name="メールアドレス"
+          placeholder="info@example.com"
+          autocomplete="email"
+          required
+        >
+      </div>
+
+      <!-- お問い合わせの種類 -->
+      <div class="form-group">
+        <label for="category" class="form-label">
+          お問い合わせの種類 <span class="required-mark">*</span>
+        </label>
+
+        <select id="category" name="お問い合わせの種類" required>
+          <option value="">選択してください</option>
+          <option value="演奏会について">演奏会について</option>
+          <option value="チケットについて">チケットについて</option>
+          <option value="会場・アクセスについて">会場・アクセスについて</option>
+          <option value="その他">その他</option>
+        </select>
+      </div>
+
+      <!-- お問い合わせ内容 -->
+      <div class="form-group">
+        <label for="message" class="form-label">
+          お問い合わせ内容 <span class="required-mark">*</span>
+        </label>
+
+        <textarea
+          id="message"
+          name="お問い合わせ内容"
+          rows="8"
+          placeholder="お問い合わせ内容をご入力ください。"
+          required
+        ></textarea>
+      </div>
+
+      <!-- 添付ファイル -->
+      <div class="form-group">
+        <label class="form-label">
+          添付ファイル
+          <span class="optional-label">任意</span>
+        </label>
+
+        <p class="file-description">
+          必要に応じて資料や画像を添付できます。
+          <br>
+          PDF・JPG・JPEG・PNG・DOCX形式に対応しています。
+          <br>
+          最大3ファイル、合計8MBまでです。
+        </p>
+
+        <div class="file-input-group">
+          <label for="file1">添付ファイル 1</label>
+          <input
+            type="file"
+            id="file1"
+            name="添付ファイル1"
+            accept=".pdf,.jpg,.jpeg,.png,.docx"
+          >
+        </div>
+
+        <div class="file-input-group">
+          <label for="file2">添付ファイル 2</label>
+          <input
+            type="file"
+            id="file2"
+            name="添付ファイル2"
+            accept=".pdf,.jpg,.jpeg,.png,.docx"
+          >
+        </div>
+
+        <div class="file-input-group">
+          <label for="file3">添付ファイル 3</label>
+          <input
+            type="file"
+            id="file3"
+            name="添付ファイル3"
+            accept=".pdf,.jpg,.jpeg,.png,.docx"
+          >
+        </div>
+      </div>
+
+      <!-- 個人情報 -->
+      <div class="privacy-box">
+        <label>
+          <input
+            type="checkbox"
+            name="個人情報への同意"
+            value="同意する"
+            required
+          >
+          個人情報の取り扱いについて確認し、同意します。
+          <span class="required-mark">*</span>
+        </label>
+      </div>
+
+      <!-- 送信 -->
+      <div class="form-submit-area">
+        <button type="submit" class="form-submit-button">
+          送信する
+        </button>
+
+        <a href="contact.html" class="form-back-link">
+          FAQ / CONTACT に戻る
+        </a>
+      </div>
+
+    </form>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="contact-footer">
+    <p>Ritsumeikan Moriyama Junior & Senior High School Wind Orchestra</p>
+    <p>第19回定期演奏会 <a href="index.html">Voyage</a></p>
+    <p>© Voyage</p>
+  </footer>
+
+</div>
+
+<script src="js/contact-form.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,316 @@
+
+/* =================================
+   CONTACT FORM
+================================= */
+
+.contact-form-container {
+  width: min(850px, 88%);
+  margin: 0 auto;
+  padding: 40px 0 110px;
+}
+
+.contact-form-intro {
+  text-align: center;
+  color: var(--gray);
+  margin-bottom: 45px;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.required-mark {
+  color: #d98d75;
+  font-weight: bold;
+}
+
+.optional-label {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 9px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  color: var(--gold-light);
+  font-size: 11px;
+  font-weight: normal;
+}
+
+.voyage-contact-form {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 45px;
+}
+
+.form-group {
+  margin-bottom: 32px;
+}
+
+.form-label {
+  display: block;
+  color: var(--gold-light);
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.name-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.voyage-contact-form input[type="text"],
+.voyage-contact-form input[type="email"],
+.voyage-contact-form select,
+.voyage-contact-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(217, 189, 123, 0.35);
+  border-radius: 4px;
+  color: var(--white);
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s, background 0.3s;
+}
+
+.voyage-contact-form input:focus,
+.voyage-contact-form select:focus,
+.voyage-contact-form textarea:focus {
+  border-color: var(--gold);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.voyage-contact-form input::placeholder,
+.voyage-contact-form textarea::placeholder {
+  color: #aab4c1;
+}
+
+.voyage-contact-form select {
+  cursor: pointer;
+}
+
+.voyage-contact-form select option {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.voyage-contact-form textarea {
+  resize: vertical;
+  line-height: 1.8;
+}
+
+.file-description {
+  color: var(--gray);
+  font-size: 12px;
+  line-height: 1.9;
+  margin: -3px 0 18px;
+}
+
+.file-input-group {
+  margin-top: 14px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(217, 189, 123, 0.2);
+  border-radius: 5px;
+}
+
+.file-input-group label {
+  display: block;
+  color: var(--white);
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.voyage-contact-form input[type="file"] {
+  width: 100%;
+  color: var(--gray);
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.privacy-box {
+  margin: 35px 0;
+  padding: 20px;
+  border: 1px solid rgba(217, 189, 123, 0.25);
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.privacy-box label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.privacy-box input {
+  margin-top: 5px;
+  accent-color: var(--gold);
+}
+
+.hidden-field {
+  display: none;
+}
+
+.form-submit-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  margin-top: 40px;
+}
+
+.form-submit-button {
+  width: min(320px, 100%);
+  padding: 17px 30px;
+  background: linear-gradient(135deg, #d9bd7b, #a8894e);
+  border: 1px solid var(--gold-light);
+  border-radius: 3px;
+  color: #08172d;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+  cursor: pointer;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.form-submit-button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+.form-back-link {
+  color: var(--gray);
+  font-size: 12px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 3px;
+}
+
+.form-back-link:hover {
+  color: var(--gold-light);
+}
+
+@media (max-width: 600px) {
+  .contact-form-container {
+    width: 90%;
+    padding: 25px 0 75px;
+  }
+
+  .voyage-contact-form {
+    padding: 25px 18px;
+  }
+
+  .name-fields {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .form-group {
+    margin-bottom: 26px;
+  }
+
+  .privacy-box {
+    padding: 15px;
+  }
+}
+
+/* =================================
+   THANK YOU PAGE
+================================= */
+
+.thanks-container {
+  width: min(850px, 88%);
+  min-height: 550px;
+  margin: 0 auto;
+  padding: 100px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.thanks-en {
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 15px;
+  letter-spacing: 0.35em;
+  margin: 25px 0;
+}
+
+.thanks-container h1 {
+  color: var(--white);
+  font-size: clamp(21px, 3vw, 30px);
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  line-height: 1.7;
+}
+
+.thanks-decoration {
+  color: var(--gold);
+  letter-spacing: 0.2em;
+  font-size: 14px;
+}
+
+.thanks-line {
+  width: 65px;
+  height: 1px;
+  background: var(--gold);
+  margin: 30px 0;
+}
+
+.thanks-message {
+  color: var(--white);
+  font-size: 15px;
+  line-height: 2.2;
+}
+
+.thanks-note {
+  color: var(--gray);
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+.thanks-home-button {
+  display: inline-block;
+  margin-top: 45px;
+  padding: 14px 55px;
+  border: 1px solid var(--gold);
+  color: var(--gold-light);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  transition: 0.3s;
+}
+
+.thanks-home-button:hover {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.bottom-decoration {
+  margin-top: 65px;
+}
+
+@media (max-width: 600px) {
+  .thanks-container {
+    min-height: 480px;
+    padding: 70px 0;
+  }
+
+  .thanks-container h1 {
+    font-size: 21px;
+  }
+
+  .thanks-message {
+    font-size: 13px;
+  }
+}
