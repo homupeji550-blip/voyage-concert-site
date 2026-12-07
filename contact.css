@@ -438,3 +438,183 @@
 .faq-answer {
   white-space: pre-line;
 }
+/* ========================================
+   共通ヘッダー統一調整
+   CONTACTページ
+======================================== */
+
+.voyage-contact-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 76px;
+  padding: 0 6%;
+}
+
+.voyage-contact-logo {
+  flex: 0 0 auto;
+}
+
+.voyage-contact-logo img {
+  width: 145px;
+  max-height: 55px;
+}
+
+.voyage-contact-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 36px;
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+
+.voyage-contact-nav a {
+  display: inline-flex;
+  align-items: center;
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+/* スマートフォン */
+@media (max-width: 768px) {
+  .voyage-contact-header {
+    height: auto;
+    min-height: 76px;
+    padding: 15px 5%;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .voyage-contact-logo img {
+    width: 125px;
+  }
+
+  .voyage-contact-nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 22px;
+    margin-left: 0;
+  }
+
+  .voyage-contact-nav a {
+    font-size: 12px;
+  }
+}
+
+/* ========================================
+   CONTACT 読みやすさ改善
+======================================== */
+
+/* FAQカテゴリー */
+.faq-category-title {
+  font-size: 21px;
+  line-height: 1.7;
+  font-weight: 500;
+}
+
+/* FAQの質問 */
+.faq-item summary {
+  font-size: 17px;
+  line-height: 1.9;
+  font-weight: 500;
+}
+
+/* Qマーク */
+.faq-q {
+  width: 32px;
+  height: 32px;
+  font-size: 15px;
+}
+
+/* FAQの回答 */
+.faq-answer {
+  font-size: 17px;
+  line-height: 2;
+}
+
+/* CONTACTページの見出し説明 */
+.contact-heading p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* お問い合わせ案内 */
+.contact-intro {
+  font-size: 17px;
+  line-height: 2;
+}
+
+/* 注意書き */
+.contact-notice {
+  font-size: 15px;
+  line-height: 2;
+}
+
+/* お問い合わせカード */
+.contact-card h3 {
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.contact-card p {
+  font-size: 16px;
+  line-height: 2;
+}
+
+/* スマートフォン */
+@media (max-width: 768px) {
+
+  .faq-category-title {
+    font-size: 19px;
+  }
+
+  .faq-item summary {
+    font-size: 16px;
+  }
+
+  .faq-q {
+    width: 29px;
+    height: 29px;
+    font-size: 14px;
+  }
+
+  .faq-answer {
+    font-size: 15px;
+    line-height: 2;
+  }
+
+  .contact-heading p {
+    font-size: 14px;
+  }
+
+  .contact-intro {
+    font-size: 16px;
+  }
+
+  .contact-notice {
+    font-size: 14px;
+  }
+
+  .contact-card h3 {
+    font-size: 18px;
+  }
+
+  .contact-card p {
+    font-size: 15px;
+  }
+}
+
+/* 小型スマートフォン */
+@media (max-width: 380px) {
+
+  .faq-item summary {
+    font-size: 15px;
+  }
+
+  .faq-answer {
+    font-size: 14px;
+  }
+}

@@ -1,6 +1,5 @@
-
 /* ========================================
-   1. 基本設定
+   1. 髯憺屮�ｽ�ｺ髫ｴ蟷｢�ｽ�ｬ鬮ｫ�ｪ�ｽ�ｭ髯橸ｽｳ�ｽ�ｽ
 ======================================== */
 
 :root {
@@ -58,7 +57,7 @@ button {
 
 
 /* ========================================
-   2. オープニング
+   2. 驛｢�ｧ�ｽ�ｪ驛｢譎｢�ｽ�ｼ驛｢譎丞ｹｲ郢晢ｽｫ驛｢譎｢�ｽ�ｳ驛｢�ｧ�ｽ�ｰ
 ======================================== */
 
 .opening {
@@ -163,7 +162,7 @@ button {
 
 
 /* ========================================
-   3. ヘッダー
+   3. 驛｢譎渉�･郢晢ｽ｣驛｢謨鳴驛｢譎｢�ｽ�ｼ
 ======================================== */
 
 .header {
@@ -224,7 +223,7 @@ button {
 
 
 /* ========================================
-   4. メインビジュアル
+   4. 驛｢譎｢�ｽ�｡驛｢�ｧ�ｽ�､驛｢譎｢�ｽ�ｳ驛｢譎∽ｾｭ邵ｺ螟ゑｽｹ譎｢�ｽ�･驛｢�ｧ�ｽ�｢驛｢譎｢�ｽ�ｫ
 ======================================== */
 
 .hero {
@@ -405,7 +404,7 @@ button {
 
 
 /* ========================================
-   5. セクション共通
+   5. 驛｢�ｧ�ｽ�ｻ驛｢�ｧ�ｽ�ｯ驛｢�ｧ�ｽ�ｷ驛｢譎｢�ｽ�ｧ驛｢譎｢�ｽ�ｳ髯ｷ闌ｨ�ｽ�ｱ鬯ｨ�ｾ�ｽ�ｽ
 ======================================== */
 
 .section {
@@ -456,7 +455,7 @@ button {
 
 
 /* ========================================
-   6. カウントダウン
+   6. 驛｢�ｧ�ｽ�ｫ驛｢�ｧ�ｽ�ｦ驛｢譎｢�ｽ�ｳ驛｢譎冗樟郢晢ｿｽ驛｢�ｧ�ｽ�ｦ驛｢譎｢�ｽ�ｳ
 ======================================== */
 
 .countdown-section {
@@ -785,7 +784,7 @@ button {
 
 
 /* ========================================
-   10. 最後の演奏会情報
+   10. 髫ｴ蟠｢ﾂ髯溷供�ｾ魃会ｽｿ�ｽ髮玖ざ�ｳ魃会ｽｽ�･闕ｳ闌ｨ�ｽ�ｼ陞｢�ｽ郢晢ｽ･髯懶ｽ｣�ｽ�ｱ
 ======================================== */
 
 .final-event-section {
@@ -892,7 +891,7 @@ button {
 
 
 /* ========================================
-   12. フッター
+   12. 驛｢譎�ｽｼ譁石暮Δ�ｧ�ｽ�ｿ驛｢譎｢�ｽ�ｼ
 ======================================== */
 
 .footer {
@@ -949,7 +948,7 @@ button {
 
 
 /* ========================================
-   13. スマートフォン対応
+   13. 驛｢�ｧ�ｽ�ｹ驛｢譎�ｽｧ�ｭ�ｽ�ｽ驛｢譎冗樟郢晢ｽｵ驛｢�ｧ�ｽ�ｩ驛｢譎｢�ｽ�ｳ髯晢ｿｽ�ｽ�ｾ髯滂ｽ｢�ｽ�ｽ
 ======================================== */
 
 @media (max-width: 768px) {
@@ -1243,7 +1242,7 @@ button {
 
 
 /* ========================================
-   14. 小さな画面への対応
+   14. 髯晢ｿｽ�ｸ螂�ｽｼ�ｽ�ｸ�ｺ�ｽ�ｪ鬨ｾ蛹�ｽｽ�ｻ鬯ｮ�ｱ�ｽ�｢驍ｵ�ｺ�ｽ�ｸ驍ｵ�ｺ�ｽ�ｮ髯晢ｿｽ�ｽ�ｾ髯滂ｽ｢�ｽ�ｽ
 ======================================== */
 
 @media (max-width: 380px) {
@@ -1279,7 +1278,7 @@ button {
 
 
 /* ========================================
-   15. 動きを控えたい場合の設定
+   15. 髯ｷ蟠趣ｽｼ謚ｫﾂ�ｳ驛｢�ｧ陷ｻ驛�讙趣ｽｸ�ｺ陋ｹ�ｻ隨ｳ�ｽ�ｸ�ｺ�ｽ�ｽ�ｽ�ｽ�ｽ�ｴ髯ｷ�ｷ陋ｹ�ｻ�ｽ�ｽ鬮ｫ�ｪ�ｽ�ｭ髯橸ｽｳ�ｽ�ｽ
 ======================================== */
 
 @media (prefers-reduced-motion: reduce) {
@@ -1293,7 +1292,7 @@ button {
   }
 }
 
-/* ヘッダーの位置調整 */
+/* 驛｢譎渉�･郢晢ｽ｣驛｢謨鳴驛｢譎｢�ｽ�ｼ驍ｵ�ｺ�ｽ�ｮ髣厄ｽｴ陷･�ｲ�ｽ�ｽ�ｽ�ｮ鬮ｫ�ｱ�ｽ�ｿ髫ｰ�ｨ�ｽ�ｴ */
 .header {
   display: flex;
   align-items: center;
@@ -1310,17 +1309,17 @@ button {
 }
 
 /* ========================================
-   HOMEページ追加デザイン
+   HOME驛｢譎擾ｽ｣�ｹ�ｽ�ｽ驛｢�ｧ�ｽ�ｸ鬮ｴ謇假ｽｽ�ｽ髯ｷ莨夲ｽｿ�ｽ驛｢譎｢�ｿ�ｽ邵ｺ蛟｡�ｹ�ｧ�ｽ�､驛｢譎｢�ｽ�ｳ
 ======================================== */
 
-/* VIEW MORE の配置 */
+/* VIEW MORE 驍ｵ�ｺ�ｽ�ｮ鬯ｩ貅ｷ隱ｿ�ｽ�ｽ�ｽ�ｮ */
 .section-more {
   display: flex;
   justify-content: flex-end;
   margin-top: 35px;
 }
 
-/* VIEW MORE ボタン */
+/* VIEW MORE 驛｢譎�鯵邵ｺ�｡驛｢譎｢�ｽ�ｳ */
 .view-more {
   display: inline-flex;
   align-items: center;
@@ -1353,7 +1352,7 @@ button {
 
 
 /* ========================================
-   HOME各セクションの調整
+   HOME髯ｷ�ｷ�ｽ�ｽ邵ｺ譎会ｽｹ�ｧ�ｽ�ｯ驛｢�ｧ�ｽ�ｷ驛｢譎｢�ｽ�ｧ驛｢譎｢�ｽ�ｳ驍ｵ�ｺ�ｽ�ｮ鬮ｫ�ｱ�ｽ�ｿ髫ｰ�ｨ�ｽ�ｴ
 ======================================== */
 
 /* NEWS */
@@ -1423,7 +1422,7 @@ button {
 
 
 /* ========================================
-   ヘッダーの配置
+   驛｢譎渉�･郢晢ｽ｣驛｢謨鳴驛｢譎｢�ｽ�ｼ驍ｵ�ｺ�ｽ�ｮ鬯ｩ貅ｷ隱ｿ�ｽ�ｽ�ｽ�ｮ
 ======================================== */
 
 .header {
@@ -1443,7 +1442,7 @@ button {
 
 
 /* ========================================
-   スマートフォン対応
+   驛｢�ｧ�ｽ�ｹ驛｢譎�ｽｧ�ｭ�ｽ�ｽ驛｢譎冗樟郢晢ｽｵ驛｢�ｧ�ｽ�ｩ驛｢譎｢�ｽ�ｳ髯晢ｿｽ�ｽ�ｾ髯滂ｽ｢�ｽ�ｽ
 ======================================== */
 
 @media (max-width: 768px) {
@@ -1488,7 +1487,7 @@ button {
   }
 
 }
-/* 会場情報の下に配置する地図リンク */
+/* 髣費ｽｨ陞｢�ｼ�ｽ�ｽ�ｽ�ｴ髫ｲ�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ�ｱ驍ｵ�ｺ�ｽ�ｮ髣包ｽｳ闕ｵ譏ｶ�ｽ鬯ｩ貅ｷ隱ｿ�ｽ�ｽ�ｽ�ｮ驍ｵ�ｺ陷ｷ�ｶ�ｽ邇冶��ｽ�ｰ髯懈圜�ｽ�ｳ驛｢譎｢�ｽ�ｪ驛｢譎｢�ｽ�ｳ驛｢�ｧ�ｽ�ｯ */
 .map-link-area {
     text-align: center;
     margin-top: 24px;
@@ -1525,7 +1524,7 @@ button {
   display: block;
 }
 
-/* NEWS記事の写真 */
+/* NEWS鬮ｫ�ｪ陋滂ｿｽ�ｽ�ｺ闕ｵ譎｢�ｿ�ｽ髯ｷﾂ陷･荵暦ｽ� */
 .news-thumbnail {
   display: block;
   width: 100%;
@@ -1536,7 +1535,7 @@ button {
   margin: 12px 0 16px;
 }
 
-/* NEWS詳細ページの写真 */
+/* NEWS鬮ｫ�ｧ�ｽ�ｳ鬩肴得�ｽ�ｰ驛｢譎擾ｽ｣�ｹ�ｽ�ｽ驛｢�ｧ�ｽ�ｸ驍ｵ�ｺ�ｽ�ｮ髯ｷﾂ陷･荵暦ｽ� */
 .news-detail-image {
   display: block;
   width: 100%;
@@ -1549,10 +1548,10 @@ button {
 }
 
 /* ========================================
-   PROGRAM 専用デザイン
+   PROGRAM 髯晢ｿｽ�蛾｡驢搾ｽｹ譎｢�ｿ�ｽ邵ｺ蛟｡�ｹ�ｧ�ｽ�､驛｢譎｢�ｽ�ｳ
 ======================================== */
 
-/* メインビジュアル */
+/* 驛｢譎｢�ｽ�｡驛｢�ｧ�ｽ�､驛｢譎｢�ｽ�ｳ驛｢譎∽ｾｭ邵ｺ螟ゑｽｹ譎｢�ｽ�･驛｢�ｧ�ｽ�｢驛｢譎｢�ｽ�ｫ */
 .program-main-visual {
   position: relative;
   min-height: 580px;
@@ -1668,7 +1667,7 @@ button {
 }
 
 
-/* プログラム紹介 */
+/* 驛｢譎丞ｹｲ�取ｺｽ�ｹ�ｧ�ｽ�ｰ驛｢譎｢�ｽ�ｩ驛｢譎｢�ｿ�ｽ鬩肴得�ｽ�ｹ髣比ｼ夲ｽｿ�ｽ */
 .program-introduction {
   padding: 100px 0 105px;
   text-align: center;
@@ -1700,7 +1699,7 @@ button {
 }
 
 
-/* 各ステージ */
+/* 髯ｷ�ｷ�ｽ�ｽ邵ｺ蟶ｷ�ｹ譎｢�ｿ�ｽ�ｽ�ｽ驛｢�ｧ�ｽ�ｸ */
 .program-stage-section {
   padding: 110px 0 120px;
   background: #0a1b32;
@@ -1734,7 +1733,7 @@ button {
 }
 
 
-/* ステージカード */
+/* 驛｢�ｧ�ｽ�ｹ驛｢譎｢�ｿ�ｽ�ｽ�ｽ驛｢�ｧ�ｽ�ｸ驛｢�ｧ�ｽ�ｫ驛｢譎｢�ｽ�ｼ驛｢譎｢�ｿ�ｽ */
 .program-stage-card {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
@@ -1763,7 +1762,7 @@ button {
 }
 
 
-/* 写真を入れる部分の仮デザイン */
+/* 髯ｷﾂ陷･荵暦ｽ�Δ�ｧ髮区ｩｸ�ｿ�ｽ驛｢�ｧ陟暮ｯ会ｽｽ遏ｩ�ｩ蟷｢�ｽ�ｨ髯具ｽｻ�ｽ�ｽ�ｽ�ｽ髣比ｼ夲ｽｽ�ｮ驛｢譎｢�ｿ�ｽ邵ｺ蛟｡�ｹ�ｧ�ｽ�､驛｢譎｢�ｽ�ｳ */
 .program-stage-visual {
   position: relative;
   min-height: 320px;
@@ -1832,7 +1831,7 @@ button {
 }
 
 
-/* カード内の文章 */
+/* 驛｢�ｧ�ｽ�ｫ驛｢譎｢�ｽ�ｼ驛｢譎臥櫨�ｽ�ｽ驍ｵ�ｺ�ｽ�ｮ髫ｴ�ｽ�ｿ�ｽ�ｽ�ｫ�ｽ�ｽ */
 .program-stage-content {
   display: flex;
   flex-direction: column;
@@ -1870,7 +1869,7 @@ button {
 }
 
 
-/* 詳細ボタン */
+/* 鬮ｫ�ｧ�ｽ�ｳ鬩肴得�ｽ�ｰ驛｢譎�鯵邵ｺ�｡驛｢譎｢�ｽ�ｳ */
 .program-detail-link {
   display: flex;
   align-items: center;
@@ -1903,7 +1902,7 @@ button {
 }
 
 
-/* 演奏会情報 */
+/* 髮玖ざ�ｳ魃会ｽｽ�･闕ｳ闌ｨ�ｽ�ｼ陞｢�ｽ郢晢ｽ･髯懶ｽ｣�ｽ�ｱ */
 .program-event-section {
   padding: 100px 0;
   text-align: center;
@@ -2004,7 +2003,7 @@ button {
 }
 
 
-/* ナビゲーションの現在地 */
+/* 驛｢譎会ｽｿ�ｫ郢晢ｽｳ驛｢�ｧ�ｽ�ｲ驛｢譎｢�ｽ�ｼ驛｢�ｧ�ｽ�ｷ驛｢譎｢�ｽ�ｧ驛｢譎｢�ｽ�ｳ驍ｵ�ｺ�ｽ�ｮ髴托ｽｴ�ｽ�ｾ髯懶ｽｨ�ｽ�ｨ髯懶ｽｨ�ｽ�ｰ */
 .navigation a.active {
   color: var(--gold-light);
 }
@@ -2015,7 +2014,7 @@ button {
 
 
 /* ========================================
-   PROGRAM スマートフォン対応
+   PROGRAM 驛｢�ｧ�ｽ�ｹ驛｢譎�ｽｧ�ｭ�ｽ�ｽ驛｢譎冗樟郢晢ｽｵ驛｢�ｧ�ｽ�ｩ驛｢譎｢�ｽ�ｳ髯晢ｿｽ�ｽ�ｾ髯滂ｽ｢�ｽ�ｽ
 ======================================== */
 
 @media (max-width: 768px) {
@@ -2137,7 +2136,7 @@ button {
 }
 
 
-/* 小さなスマートフォン */
+/* 髯晢ｿｽ�ｸ螂�ｽｼ�ｽ�ｸ�ｺ�ｽ�ｪ驛｢�ｧ�ｽ�ｹ驛｢譎�ｽｧ�ｭ�ｽ�ｽ驛｢譎冗樟郢晢ｽｵ驛｢�ｧ�ｽ�ｩ驛｢譎｢�ｽ�ｳ */
 @media (max-width: 380px) {
 
   .program-event-times {
@@ -2587,7 +2586,7 @@ button {
   overflow-x: hidden;
 }
 
-/* メインビジュアル */
+/* 驛｢譎｢�ｽ�｡驛｢�ｧ�ｽ�､驛｢譎｢�ｽ�ｳ驛｢譎∽ｾｭ邵ｺ螟ゑｽｹ譎｢�ｽ�･驛｢�ｧ�ｽ�｢驛｢譎｢�ｽ�ｫ */
 .space-hero {
   min-height: 780px;
   height: calc(100vh - 75px);
@@ -2735,13 +2734,13 @@ button {
   animation: space-scroll-down 1.5s infinite;
 }
 
-/* 共通コンテナ */
+/* 髯ｷ闌ｨ�ｽ�ｱ鬯ｨ�ｾ陞｢�ｹ邵ｺ諷包ｽｹ譎｢�ｽ�ｳ驛｢譎｢�ｿ�ｽ郢晢ｽｪ */
 .space-container {
   width: min(1050px, 88%);
   margin: 0 auto;
 }
 
-/* 紹介セクション */
+/* 鬩肴得�ｽ�ｹ髣疲��ｹ譏ｴ笳朱Δ�ｧ�ｽ�ｯ驛｢�ｧ�ｽ�ｷ驛｢譎｢�ｽ�ｧ驛｢譎｢�ｽ�ｳ */
 .space-introduction {
   padding: 130px 0;
   text-align: center;
@@ -2780,7 +2779,7 @@ button {
   color: #c6cee0;
 }
 
-/* メイン曲 */
+/* 驛｢譎｢�ｽ�｡驛｢�ｧ�ｽ�､驛｢譎｢�ｽ�ｳ髫ｴ蜴�ｽｽ�ｲ */
 .space-feature-section {
   padding: 110px 0 140px;
   background:
@@ -2900,7 +2899,7 @@ button {
   line-height: 2.3;
 }
 
-/* メッセージセクション */
+/* 驛｢譎｢�ｽ�｡驛｢譎｢�ｿ�ｽ邵ｺ譎会ｽｹ譎｢�ｽ�ｼ驛｢�ｧ�ｽ�ｸ驛｢�ｧ�ｽ�ｻ驛｢�ｧ�ｽ�ｯ驛｢�ｧ�ｽ�ｷ驛｢譎｢�ｽ�ｧ驛｢譎｢�ｽ�ｳ */
 .space-message-section {
   position: relative;
   padding: 150px 0;
@@ -2933,7 +2932,7 @@ button {
   pointer-events: none;
 }
 
-/* 他のプログラム */
+/* 髣皮判縺假ｿｽ�ｽ驛｢譎丞ｹｲ�取ｺｽ�ｹ�ｧ�ｽ�ｰ驛｢譎｢�ｽ�ｩ驛｢譎｢�ｿ�ｽ */
 .space-navigation-section {
   padding: 110px 0;
   background: #091329;
@@ -2998,7 +2997,7 @@ button {
   color: #b9c9ed;
 }
 
-/* アニメーション */
+/* 驛｢�ｧ�ｽ�｢驛｢譏懶ｽｹ譁滄豪�ｹ譎｢�ｽ�ｼ驛｢�ｧ�ｽ�ｷ驛｢譎｢�ｽ�ｧ驛｢譎｢�ｽ�ｳ */
 @keyframes space-twinkle {
   from { opacity: 0.4; }
   to { opacity: 0.9; }
@@ -3009,7 +3008,7 @@ button {
   50% { transform: translateY(8px); }
 }
 
-/* スマートフォン */
+/* 驛｢�ｧ�ｽ�ｹ驛｢譎�ｽｧ�ｭ�ｽ�ｽ驛｢譎冗樟郢晢ｽｵ驛｢�ｧ�ｽ�ｩ驛｢譎｢�ｽ�ｳ */
 @media (max-width: 768px) {
 
   .space-hero {
@@ -3107,7 +3106,7 @@ button {
 }
 
 
-/* SNSフッター */
+/* SNS驛｢譎�ｽｼ譁石暮Δ�ｧ�ｽ�ｿ驛｢譎｢�ｽ�ｼ */
 .footer-social {
   display: flex;
   justify-content: center;
@@ -3152,5 +3151,642 @@ button {
   .footer-social svg {
     width: 23px;
     height: 23px;
+  }
+}
+/* =====================================================
+   隴�ｿｽ�ｭ蜉ｱ縺礼ｹｧ�､郢ｧ�ｺ郢晢ｽｻ陞滂ｽｪ邵ｺ霈費ｿｽ髴托ｽｽ陷会ｿｽ髫ｱ�ｿ隰ｨ�ｴ
+   ===================================================== */
+
+/* 郢ｧ�ｵ郢ｧ�､郢昜ｺ･�ｽ闖ｴ�ｽ */
+body {
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.9;
+}
+
+/* 隴幢ｽｬ隴�ｿｽ�ｽ髫ｱ�ｬ隴丞叙譫� */
+body :is(p, li, dd, dt, blockquote, figcaption) {
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.9;
+}
+
+/* 郢晄㈱縺｡郢晢ｽｳ郢晢ｽｻ郢晢ｽｪ郢晢ｽｳ郢ｧ�ｯ郢晢ｽｻ陷茨ｽ･陷牙ｸｶ�ｬ�ｽ */
+body :is(a, button, label, input, select, textarea) {
+  font-weight: 700;
+}
+
+body :is(input, select, textarea) {
+  font-size: 18px;
+}
+
+/* 髫募唱�ｽ邵ｺ�ｽ */
+body :is(h1, h2, h3, h4, h5, h6) {
+  font-weight: 700;
+}
+
+/* 隴鯉ｽ･闔牙･�ｽ髯ｬ諛�ｽｶ�ｳ郢晢ｽｻ陝�ｸ奇ｼ�ｸｺ�ｪ髫ｱ�ｬ隴擾ｿｽ */
+body :is(
+  .section-label,
+  .section-japanese,
+  .section-description,
+  .news-date,
+  .news-category,
+  .news-text,
+  .about-small-title,
+  .program-part,
+  .program-status,
+  .contact-message,
+  .contact-note,
+  .footer-links a
+) {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* 郢ｧ�ｹ郢晄ｧｭ�ｽ郢晏現繝ｵ郢ｧ�ｩ郢晢ｽｳ */
+@media (max-width: 768px) {
+  body {
+    font-size: 17px;
+  }
+
+  body :is(p, li, dd, dt, blockquote, figcaption) {
+    font-size: 17px;
+  }
+
+  body :is(input, select, textarea) {
+    font-size: 16px;
+  }
+}
+
+/* =====================================================
+   陷茨ｽｱ鬨ｾ螢ｹ�ｽ郢晢ｿｽ繝�郢晢ｽｼ驍ｨ�ｱ闕ｳﾂ髫ｱ�ｿ隰ｨ�ｴ
+   HOME郢晢ｽｻNEWS郢晢ｽｻABOUT郢晢ｽｻPROGRAM邵ｺ�ｧ闖ｴ蜥ｲ�ｽ�ｮ邵ｺ�ｨ陞滂ｽｧ邵ｺ髦ｪ��ｹｧ蝣､�ｵ�ｱ闕ｳﾂ
+   ===================================================== */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.header-logo {
+  flex: 0 0 auto;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 36px;
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+
+.navigation a {
+  display: inline-flex;
+  align-items: center;
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+/* 郢昜ｸ莞ｦ郢晁��ｽ郢ｧ�ｬ郢晢ｽｼ郢晢ｽ｡郢昜ｹ斟礼ｹ晢ｽｼ邵ｺ�ｯ郢ｧ�ｹ郢晄ｧｭ�ｽ郢晏現繝ｵ郢ｧ�ｩ郢晢ｽｳ邵ｺ�ｽ邵ｺ莉｣竊馴勗�ｨ驕会ｽｺ */
+.menu-button {
+  display: none;
+  flex: 0 0 auto;
+}
+
+@media (max-width: 768px) {
+  .header {
+    gap: 12px;
+  }
+
+  .header-logo {
+    font-size: 12px;
+  }
+
+  .menu-button {
+    display: flex;
+  }
+
+  .navigation {
+    gap: 0;
+    margin-left: 0;
+    flex: initial;
+  }
+
+  .navigation a {
+    display: block;
+    font-size: 15px;
+    line-height: 1.6;
+    white-space: normal;
+  }
+}
+
+/* ========================================
+   蜈ｱ騾壹�繝�ム繝ｼ�壹お繝ｳ繝悶Ξ繝�邨ｱ荳
+======================================== */
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.header-logo img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.header-logo span {
+  display: inline-block;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+
+/* 繧ｹ繝槭�繝医ヵ繧ｩ繝ｳ */
+@media (max-width: 768px) {
+  .header-logo {
+    gap: 8px;
+  }
+
+  .header-logo img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .header-logo span {
+    font-size: 12px;
+  }
+}
+/* 繧ｨ繝ｳ繝悶Ξ繝�縺ｮ逋ｽ縺�レ譎ｯ繝ｻ譫�繧偵↑縺上☆ */
+.header-logo img {
+  display: block;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  object-fit: contain;
+}
+
+
+/* =====================================================
+   譁�ｭ励�隱ｭ縺ｿ繧�☆縺戊ｪｿ謨ｴ
+   譌｢蟄倥�邏ｺ濶ｲ繝ｻ驥題牡縺ｮ繝�じ繧､繝ｳ縺ｨ繝ｬ繧､繧｢繧ｦ繝医�邯ｭ謖�
+===================================================== */
+
+/* 蝓ｺ譛ｬ譁�ｭ暦ｼ壼､ｪ縺上＠縺吶℃縺壹∵悽譁�ｒ隱ｭ縺ｿ繧�☆縺� */
+body {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+body :is(p, li, dd, dt, blockquote, figcaption) {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.95;
+}
+
+body :is(a, button, label) {
+  font-weight: 600;
+}
+
+body :is(input, select, textarea) {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+/* 蜈ｱ騾壹�繝�ム繝ｼ */
+.header-logo {
+  font-size: 16px;
+}
+
+.header-logo span {
+  font-size: 16px;
+}
+
+.navigation a {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* HOME�壼�貍疲ュ蝣ｱ繝ｻ蜷�そ繧ｯ繧ｷ繝ｧ繝ｳ */
+.event-venue,
+.performance-name,
+.performance-open {
+  font-size: 16px;
+}
+
+.performance-label,
+.concert-summary span,
+.about-small-title,
+.program-part,
+.program-status {
+  font-size: 13px;
+}
+
+.concert-summary strong {
+  font-size: 16px;
+}
+
+.section-label {
+  font-size: 13px;
+}
+
+.section-japanese {
+  font-size: 16px;
+}
+
+.section-description {
+  font-size: 16px;
+}
+
+.news-date {
+  font-size: 15px;
+}
+
+.news-category {
+  font-size: 13px;
+}
+
+.news-text {
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.about-text > p:not(.about-small-title) {
+  font-size: 17px;
+  line-height: 2.1;
+}
+
+.gallery-item p {
+  font-size: 13px;
+}
+
+.program-intro-en {
+  font-size: 14px;
+}
+
+.program-intro > p:last-child {
+  font-size: 17px;
+}
+
+.program-item div > p:last-child {
+  font-size: 16px;
+}
+
+.program-stage-description {
+  font-size: 17px;
+  line-height: 2.1;
+}
+
+.contact-message {
+  font-size: 17px;
+}
+
+.contact-note {
+  font-size: 14px;
+}
+
+/* NEWS繝ｻABOUT縺ｮ蛟句挨繝壹�繧ｸ */
+.subpage-eyebrow,
+.subpage-label,
+.subpage-section-heading > span {
+  font-size: 13px;
+}
+
+.subpage-hero-subtitle {
+  font-size: 15px;
+}
+
+.subpage-hero-japanese {
+  font-size: 16px;
+}
+
+.subpage-lead {
+  font-size: 17px;
+  line-height: 2.2;
+}
+
+.subpage-section-heading p {
+  font-size: 16px;
+}
+
+.subpage-back a {
+  font-size: 14px;
+}
+
+.voyage-subpage .news-read-more {
+  font-size: 14px;
+}
+
+.voyage-subpage .news-body {
+  font-size: 16px;
+  line-height: 2.1;
+}
+
+.about-origin-text p,
+.about-timeline-item p,
+.about-achievement-card,
+.about-final p {
+  font-size: 16px;
+  line-height: 2.1;
+}
+
+/* PROGRAM縺ｮ蜷��繝ｼ繧ｸ */
+.program-main-eyebrow,
+.program-main-voyage,
+.program-scroll,
+.program-stage-en,
+.program-event-times p {
+  font-size: 13px;
+}
+
+.program-main-japanese,
+.program-event-venue {
+  font-size: 16px;
+}
+
+.program-main-message {
+  font-size: 17px;
+}
+
+.program-introduction-text,
+.program-stage-description {
+  font-size: 17px;
+  line-height: 2.1;
+}
+
+.program-event-times span {
+  font-size: 14px;
+}
+
+.program-home-link,
+.program-detail-link {
+  font-size: 13px;
+}
+
+/* 螳�ｮ吶�繝ｭ繧ｰ繝ｩ繝� */
+.space-eyebrow,
+.space-part,
+.space-label,
+.space-scroll,
+.space-feature-number,
+.space-feature-visual > span,
+.space-nav-card > span:first-child {
+  font-size: 13px;
+}
+
+.space-message,
+.space-intro-text,
+.space-message-section p:last-child,
+.space-feature-content > p:last-child {
+  font-size: 16px;
+  line-height: 2.2;
+}
+
+.space-nav-card strong {
+  font-size: 19px;
+}
+
+/* 繝輔ャ繧ｿ繝ｼ */
+.footer-school {
+  font-size: 11px !important;
+}
+
+.footer-links a {
+  font-size: 13px;
+}
+
+.footer small {
+  font-size: 11px;
+}
+
+/* 繧ｹ繝槭�繝医ヵ繧ｩ繝ｳ�夂判髱｢蟷�↓蜷医ｏ縺帙※隱ｭ縺ｿ繧�☆縺� */
+@media (max-width: 768px) {
+  body {
+    font-size: 17px;
+  }
+
+  body :is(p, li, dd, dt, blockquote, figcaption) {
+    font-size: 17px;
+    line-height: 1.9;
+  }
+
+  body :is(input, select, textarea) {
+    font-size: 16px;
+  }
+
+  .header-logo,
+  .header-logo span {
+    font-size: 13px;
+  }
+
+  .navigation a {
+    font-size: 16px;
+  }
+
+  .section-japanese,
+  .section-description,
+  .event-venue,
+  .performance-name,
+  .performance-open,
+  .news-text,
+  .about-text > p:not(.about-small-title),
+  .program-intro > p:last-child,
+  .program-item div > p:last-child,
+  .program-stage-description,
+  .contact-message,
+  .subpage-lead,
+  .subpage-section-heading p,
+  .voyage-subpage .news-body,
+  .about-origin-text p,
+  .about-timeline-item p,
+  .about-achievement-card,
+  .about-final p,
+  .program-main-message,
+  .program-introduction-text,
+  .space-message,
+  .space-intro-text,
+  .space-message-section p:last-child,
+  .space-feature-content > p:last-child {
+    font-size: 16px;
+  }
+
+  .news-date {
+    font-size: 14px;
+  }
+
+  .news-category {
+    font-size: 12px;
+  }
+
+  .footer-links a {
+    font-size: 13px;
+  }
+}
+
+/* =========================
+   TICKET SECTION
+========================= */
+
+.ticket-section {
+  text-align: center;
+}
+
+.ticket-information {
+  max-width: 720px;
+  margin: 45px auto 35px;
+  padding: 35px 25px;
+  border: 1px solid var(--line);
+  background: rgba(16, 39, 68, 0.35);
+}
+
+.ticket-date {
+  color: var(--gold);
+  font-size: 1.1rem;
+  letter-spacing: 0.18em;
+  margin-bottom: 18px;
+}
+
+.ticket-information h3 {
+  color: var(--gold-light);
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: normal;
+  margin-bottom: 15px;
+}
+
+.ticket-venue {
+  font-size: 1.05rem;
+  margin-bottom: 20px;
+}
+
+.ticket-free {
+  display: inline-block;
+  color: var(--gold-light);
+  border: 1px solid var(--line);
+  padding: 8px 22px;
+  margin-bottom: 25px;
+}
+
+.ticket-performance {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.ticket-performance > div {
+  padding: 18px 10px;
+  border-top: 1px solid var(--line);
+}
+
+.ticket-performance span {
+  color: var(--gold);
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+}
+
+.ticket-performance p {
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+.ticket-reservation-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+@media (max-width: 600px) {
+  .ticket-information {
+    padding: 28px 16px;
+    margin: 30px auto;
+  }
+
+  .ticket-performance {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .ticket-performance > div {
+    padding: 16px 5px;
+  }
+
+  .ticket-venue,
+  .ticket-performance p {
+    font-size: 0.95rem;
+  }
+}
+
+
+/* =========================
+   FLOATING TICKET BUTTON
+========================= */
+
+.floating-ticket-button {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  z-index: 9999;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 16px 25px;
+  border: 1px solid var(--gold-light);
+  border-radius: 50px;
+
+  background: var(--gold);
+  color: var(--navy);
+
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.3);
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.floating-ticket-button:hover {
+  background: var(--gold-light);
+  color: var(--navy);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.4);
+}
+
+.ticket-button-icon {
+  font-size: 1.2rem;
+}
+
+.ticket-button-arrow {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 600px) {
+  .floating-ticket-button {
+    right: 14px;
+    bottom: 16px;
+    gap: 8px;
+    padding: 13px 17px;
+    font-size: 0.9rem;
   }
 }

@@ -1,4 +1,3 @@
-
 /* ========================================
    PART 2 : REMEMBER ME
 ======================================== */
@@ -13,7 +12,7 @@
   --remember-pink: #b85b69;
 }
 
-/* 共通コンテナ */
+/* 蜈ｱ騾壹さ繝ｳ繝�リ */
 
 .remember-container {
   width: min(1100px, 88%);
@@ -142,7 +141,7 @@
   font-size: 1.3rem;
 }
 
-/* ギター */
+/* 繧ｮ繧ｿ繝ｼ */
 
 .remember-guitar {
   position: absolute;
@@ -160,7 +159,7 @@
   height: auto;
 }
 
-/* 花びら */
+/* 闃ｱ縺ｳ繧� */
 
 .remember-petals {
   position: absolute;
@@ -285,7 +284,7 @@
   letter-spacing: 0.3em;
 }
 
-/* 花の装飾 */
+/* 闃ｱ縺ｮ陬�｣ｾ */
 
 .remember-flower {
   position: absolute;
@@ -380,7 +379,7 @@
   z-index: 2;
 }
 
-/* MESSAGE 花びら */
+/* MESSAGE 闃ｱ縺ｳ繧� */
 
 .remember-message-petals {
   position: absolute;
@@ -565,5 +564,229 @@
 @media (prefers-reduced-motion: reduce) {
   .remember-nav-card {
     transition: none;
+  }
+}
+
+
+/* ========================================
+   隱ｭ縺ｿ繧�☆縺輔�謫堺ｽ懈ｧ縺ｮ謾ｹ蝟�
+   譌｢蟄倥�REMEMBER ME繝�じ繧､繝ｳ縺ｯ邯ｭ謖�
+======================================== */
+
+/* 蟆上＆縺上↑繧翫ｄ縺吶＞陬懷勧繝�く繧ｹ繝� */
+.remember-program-page .remember-label,
+.remember-program-page .remember-eyebrow,
+.remember-program-page .remember-part,
+.remember-program-page .remember-message,
+.remember-program-page .remember-scroll,
+.remember-program-page .remember-visual-caption,
+.remember-program-page .remember-feature-number,
+.remember-program-page .remember-nav-card > span:first-child {
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+/* 譛ｬ譁� */
+.remember-program-page .remember-intro-text,
+.remember-program-page .remember-feature-content p:last-child,
+.remember-program-page .remember-message-section p:last-child {
+  font-size: 1.1rem;
+  line-height: 2.2;
+}
+
+/* FEATURE蜀��隕句�縺� */
+.remember-program-page .remember-feature-content h3 {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.remember-program-page .remember-feature-content h4 {
+  line-height: 1.7;
+}
+
+/* 繝翫ン繧ｲ繝ｼ繧ｷ繝ｧ繝ｳ繧ｫ繝ｼ繝� */
+.remember-program-page .remember-nav-card {
+  min-height: 150px;
+  padding: 38px;
+}
+
+.remember-program-page .remember-nav-card strong {
+  font-size: 1.25rem;
+  line-height: 1.7;
+}
+
+/* 繧ｭ繝ｼ繝懊�繝画桃菴懈凾縺ｫ繝輔か繝ｼ繧ｫ繧ｹ繧定ｦ九ｄ縺吶￥縺吶ｋ */
+.remember-program-page a:focus-visible {
+  outline: 3px solid #f0c477;
+  outline-offset: 5px;
+}
+
+/* 繧ｹ繝槭�繝医ヵ繧ｩ繝ｳ */
+@media (max-width: 768px) {
+  .remember-program-page .remember-label,
+  .remember-program-page .remember-eyebrow,
+  .remember-program-page .remember-part,
+  .remember-program-page .remember-message,
+  .remember-program-page .remember-scroll,
+  .remember-program-page .remember-visual-caption,
+  .remember-program-page .remember-feature-number,
+  .remember-program-page .remember-nav-card > span:first-child {
+    font-size: 0.85rem;
+  }
+
+  .remember-program-page .remember-intro-text,
+  .remember-program-page .remember-feature-content p:last-child,
+  .remember-program-page .remember-message-section p:last-child {
+    font-size: 1rem;
+    line-height: 2.1;
+  }
+
+  .remember-program-page .remember-feature-content h3 {
+    font-size: 1rem;
+  }
+
+  .remember-program-page .remember-nav-card {
+    min-height: 130px;
+    padding: 30px 25px;
+  }
+
+  .remember-program-page .remember-nav-card strong {
+    font-size: 1.15rem;
+  }
+}
+
+/* 蟆丞梛繧ｹ繝槭�繝医ヵ繧ｩ繝ｳ */
+@media (max-width: 380px) {
+  .remember-program-page .remember-intro-text,
+  .remember-program-page .remember-feature-content p:last-child,
+  .remember-program-page .remember-message-section p:last-child {
+    font-size: 0.95rem;
+  }
+
+  .remember-program-page .remember-nav-card {
+    padding: 26px 20px;
+  }
+}
+
+/* 蜍輔″繧呈椛縺医ｋ險ｭ螳壹ｒ菴ｿ逕ｨ縺励※縺�ｋ蝣ｴ蜷� */
+@media (prefers-reduced-motion: reduce) {
+  .remember-program-page *,
+  .remember-program-page *::before,
+  .remember-program-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+/* =========================================
+   REMEMBER ME 読みやすさ・共通デザイン調整
+========================================= */
+
+/* 本文 */
+.remember-intro-text,
+.remember-feature-content p:last-child,
+.remember-message-section p:last-child {
+  font-size: 17px;
+  line-height: 2.2;
+  letter-spacing: 0.04em;
+}
+
+/* 小さな英字ラベル */
+.remember-label,
+.remember-eyebrow,
+.remember-part {
+  font-size: 14px;
+}
+
+/* メインの日本語タイトル */
+.remember-japanese {
+  font-size: 21px;
+  line-height: 1.8;
+}
+
+/* 紹介セクションの見出し */
+.remember-introduction h2,
+.remember-message-section h2 {
+  font-size: clamp(30px, 4vw, 42px);
+}
+
+/* 各演出カードの見出し */
+.remember-feature-content h3 {
+  font-size: 17px;
+}
+
+.remember-feature-content h4 {
+  font-size: clamp(27px, 3vw, 34px);
+}
+
+/* カード番号 */
+.remember-feature-number {
+  font-size: 14px;
+}
+
+/* 次のページへの案内 */
+.remember-navigation-section h2 {
+  font-size: clamp(28px, 3vw, 36px);
+}
+
+.remember-nav-card > span:first-child {
+  font-size: 13px;
+}
+
+.remember-nav-card strong {
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+.remember-nav-arrow {
+  font-size: 24px;
+}
+
+/* スマートフォン */
+@media (max-width: 768px) {
+
+  .remember-intro-text,
+  .remember-feature-content p:last-child,
+  .remember-message-section p:last-child {
+    font-size: 16px;
+    line-height: 2.1;
+  }
+
+  .remember-label,
+  .remember-eyebrow,
+  .remember-part {
+    font-size: 13px;
+  }
+
+  .remember-japanese {
+    font-size: 18px;
+    letter-spacing: 0.2em;
+  }
+
+  .remember-introduction h2,
+  .remember-message-section h2 {
+    font-size: 28px;
+  }
+
+  .remember-feature-content h3 {
+    font-size: 16px;
+  }
+
+  .remember-feature-content h4 {
+    font-size: 25px;
+  }
+
+  .remember-feature-content {
+    padding: 42px 30px;
+  }
+
+  .remember-nav-card {
+    min-height: 125px;
+    padding: 25px 20px;
+  }
+
+  .remember-nav-card strong {
+    font-size: 18px;
   }
 }

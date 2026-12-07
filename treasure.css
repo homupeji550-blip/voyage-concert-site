@@ -1,6 +1,7 @@
 
 /* =========================================
    TREASURE - 第3部専用デザイン
+   読みやすさ改善版・装飾とアニメーション維持
 ========================================= */
 
 .treasure-program-page {
@@ -22,7 +23,7 @@
 
 .treasure-label {
   color: #d9ad59;
-  font-size: 0.75rem;
+  font-size: 0.95rem;
   letter-spacing: 0.3em;
   text-align: center;
   margin-bottom: 25px;
@@ -133,14 +134,15 @@
 .treasure-eyebrow {
   color: #e8c783;
   letter-spacing: 0.35em;
-  font-size: 0.75rem;
+  font-size: 0.95rem;
   margin-bottom: 30px;
+  line-height: 1.8;
 }
 
 .treasure-part {
   color: #e9bd72;
   letter-spacing: 0.4em;
-  font-size: 0.9rem;
+  font-size: 1rem;
   margin-bottom: 15px;
 }
 
@@ -179,22 +181,24 @@
 }
 
 .treasure-japanese {
-  font-size: 1rem;
+  font-size: 1.2rem;
   letter-spacing: 0.5em;
   color: #f4dfad;
+  line-height: 1.8;
 }
 
 .treasure-message {
-  font-size: 1.15rem;
+  font-size: 1.25rem;
   letter-spacing: 0.2em;
   color: #fff0ce;
   margin-top: 30px;
+  line-height: 1.9;
 }
 
 .treasure-hero-number {
   display: block;
   font-family: Georgia, serif;
-  font-size: 1.2rem;
+  font-size: 1.3rem;
   color: #d9ad59;
   margin-top: 45px;
   letter-spacing: 0.3em;
@@ -215,7 +219,7 @@
   z-index: 4;
   color: #e9bd72;
   text-decoration: none;
-  font-size: 0.7rem;
+  font-size: 0.85rem;
   letter-spacing: 0.2em;
   text-align: center;
 }
@@ -346,8 +350,8 @@
 
 .treasure-intro-text {
   color: #d9d4c9;
-  line-height: 2.5;
-  font-size: 0.95rem;
+  line-height: 2.2;
+  font-size: 1.1rem;
   letter-spacing: 0.08em;
 }
 
@@ -517,7 +521,7 @@
   bottom: 25px;
   z-index: 4;
   color: #f0d49c;
-  font-size: 0.7rem;
+  font-size: 0.85rem;
   letter-spacing: 0.25em;
 }
 
@@ -527,7 +531,7 @@
 
 .treasure-world-text h3 {
   color: #f1d49b;
-  font-size: 1.8rem;
+  font-size: 2rem;
   font-weight: normal;
   line-height: 1.7;
   letter-spacing: 0.1em;
@@ -535,8 +539,8 @@
 
 .treasure-world-text p {
   color: #d9d4c9;
-  line-height: 2.4;
-  font-size: 0.9rem;
+  line-height: 2.2;
+  font-size: 1.05rem;
 }
 
 /* =========================================
@@ -568,15 +572,16 @@
 
 .treasure-performance-lead {
   color: #fff0cf;
-  font-size: 1.2rem;
+  font-size: 1.35rem;
   letter-spacing: 0.12em;
   margin: 45px 0 25px;
+  line-height: 1.9;
 }
 
 .treasure-performance-text {
   color: #d9d4c9;
-  line-height: 2.5;
-  font-size: 0.95rem;
+  line-height: 2.2;
+  font-size: 1.1rem;
 }
 
 .treasure-secret {
@@ -598,7 +603,7 @@
 .treasure-secret span {
   display: block;
   color: #d9ad59;
-  font-size: 0.7rem;
+  font-size: 0.9rem;
   letter-spacing: 0.25em;
 }
 
@@ -613,7 +618,8 @@
 
 .treasure-secret p {
   color: #e5d7bb;
-  font-size: 0.85rem;
+  font-size: 1rem;
+  line-height: 2;
 }
 
 /* =========================================
@@ -641,8 +647,8 @@
 
 .treasure-message-section p:not(.treasure-label) {
   color: #e2d8c6;
-  line-height: 2.5;
-  font-size: 0.95rem;
+  line-height: 2.2;
+  font-size: 1.1rem;
   letter-spacing: 0.06em;
 }
 
@@ -664,7 +670,7 @@
 }
 
 .treasure-navigation-section h2 {
-  font-size: 2rem;
+  font-size: 2.2rem;
   font-weight: normal;
   letter-spacing: 0.15em;
   color: #f2dfb6;
@@ -682,8 +688,8 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  min-height: 160px;
-  padding: 25px 15px;
+  min-height: 175px;
+  padding: 30px 20px;
 
   color: #f4dfad;
   text-decoration: none;
@@ -708,14 +714,16 @@
 
 .treasure-nav-card span:first-child {
   color: #d9ad59;
-  font-size: 0.65rem;
+  font-size: 0.9rem;
   letter-spacing: 0.2em;
+  line-height: 1.8;
 }
 
 .treasure-nav-card strong {
-  font-size: 1.1rem;
+  font-size: 1.25rem;
   margin-top: 15px;
   font-weight: normal;
+  line-height: 1.8;
 }
 
 .treasure-nav-arrow {
@@ -744,12 +752,22 @@
   }
 
   .treasure-eyebrow {
-    font-size: 0.6rem;
+    font-size: 0.8rem;
     letter-spacing: 0.2em;
   }
 
-  .treasure-message {
+  .treasure-part {
     font-size: 0.9rem;
+  }
+
+  .treasure-japanese {
+    font-size: 1rem;
+    letter-spacing: 0.3em;
+  }
+
+  .treasure-message {
+    font-size: 1.05rem;
+    letter-spacing: 0.1em;
   }
 
   .treasure-introduction,
@@ -757,6 +775,11 @@
   .treasure-performance-section,
   .treasure-message-section {
     padding: 90px 0;
+  }
+
+  .treasure-introduction h2,
+  .treasure-message-section h2 {
+    font-size: clamp(1.8rem, 6vw, 2.6rem);
   }
 
   .treasure-world-visual {
@@ -783,12 +806,39 @@
   }
 
   .treasure-nav-card {
-    min-height: 120px;
+    min-height: 140px;
+    padding: 28px 20px;
+  }
+
+  .treasure-nav-card strong {
+    font-size: 1.15rem;
   }
 
   .treasure-intro-text,
   .treasure-performance-text,
   .treasure-message-section p:not(.treasure-label) {
+    font-size: 1rem;
+    line-height: 2.1;
+  }
+
+  .treasure-world-text p {
+    font-size: 1rem;
+    line-height: 2.1;
+  }
+
+  .treasure-world-text h3 {
+    font-size: 1.7rem;
+  }
+
+  .treasure-performance-lead {
+    font-size: 1.15rem;
+  }
+
+  .treasure-secret {
+    padding: 32px 20px;
+  }
+
+  .treasure-secret span {
     font-size: 0.85rem;
   }
 
@@ -796,4 +846,188 @@
     font-size: 1.6rem;
   }
 
+  .treasure-secret p {
+    font-size: 0.95rem;
+  }
+
+  .treasure-navigation-section h2 {
+    font-size: 1.8rem;
+  }
+
 }
+
+/* =========================================
+   タブレット対応
+========================================= */
+
+@media (min-width: 769px) and (max-width: 1000px) {
+
+  .treasure-navigation-links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .treasure-container {
+    width: min(1100px, 90%);
+  }
+
+}
+
+/* =========================================
+   小型スマートフォン対応
+========================================= */
+
+@media (max-width: 380px) {
+
+  .treasure-hero h1 {
+    font-size: 3.5rem;
+  }
+
+  .treasure-japanese {
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+  }
+
+  .treasure-message {
+    font-size: 0.95rem;
+  }
+
+  .treasure-intro-text,
+  .treasure-performance-text,
+  .treasure-world-text p,
+  .treasure-message-section p:not(.treasure-label) {
+    font-size: 0.95rem;
+  }
+
+  .treasure-nav-card {
+    padding: 25px 16px;
+  }
+
+}
+
+/* =========================================
+   キーボード操作時のフォーカス
+========================================= */
+
+.treasure-program-page a:focus-visible {
+  outline: 3px solid #f4dfad;
+  outline-offset: 5px;
+}
+
+/* =========================================
+   動きを抑える設定
+   通常時の星のアニメーションは維持
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .treasure-program-page *,
+  .treasure-program-page *::before,
+  .treasure-program-page *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+}
+
+
+/* =========================================
+   TREASURE 読みやすさ・共通デザイン調整
+========================================= */
+
+/* 説明文 */
+.treasure-intro-text,
+.treasure-world-text p,
+.treasure-performance-text,
+.treasure-message-section p:not(.treasure-label) {
+  font-size: 17px;
+  line-height: 2.2;
+  letter-spacing: 0.04em;
+}
+
+/* セクション内の小見出し */
+.treasure-label {
+  font-size: 14px;
+}
+
+/* 宝箱の見出し */
+.treasure-world-heading {
+  font-size: clamp(25px, 3vw, 34px);
+}
+
+/* 宝箱の説明タイトル */
+.treasure-world-text h3 {
+  font-size: clamp(25px, 3vw, 32px);
+}
+
+/* 第3部のメインメッセージ */
+.treasure-performance-lead {
+  font-size: 20px;
+  line-height: 1.9;
+}
+
+/* 秘密のメッセージ */
+.treasure-secret span {
+  font-size: 13px;
+}
+
+.treasure-secret p {
+  font-size: 16px;
+  line-height: 2;
+}
+
+/* 各部への案内 */
+.treasure-navigation-section h2 {
+  font-size: clamp(27px, 3vw, 34px);
+}
+
+.treasure-nav-card span:first-child {
+  font-size: 13px;
+}
+
+.treasure-nav-card strong {
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+.treasure-nav-arrow {
+  font-size: 22px;
+}
+
+/* スマートフォン */
+@media (max-width: 768px) {
+
+  .treasure-introduction,
+  .treasure-world-section,
+  .treasure-performance-section,
+  .treasure-message-section {
+    padding: 85px 0;
+  }
+
+  .treasure-intro-text,
+  .treasure-world-text p,
+  .treasure-performance-text,
+  .treasure-message-section p:not(.treasure-label) {
+    font-size: 16px;
+    line-height: 2.1;
+  }
+
+  .treasure-label {
+    font-size: 13px;
+  }
+
+  .treasure-performance-lead {
+    font-size: 18px;
+  }
+
+  .treasure-nav-card {
+    min-height: 125px;
+    padding: 25px 20px;
+  }
+
+  .treasure-nav-card strong {
+    font-size: 18px;
+  }
+}
+

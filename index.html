@@ -11,41 +11,19 @@
 
 <body>
 
-  <!-- オープニング -->
-  <div class="opening" id="opening">
-    <video class="opening-video" autoplay muted playsinline>
-      <source src="videos/ship-approach.mp4" type="video/mp4">
-    </video>
-
-    <div class="opening-overlay"></div>
-
-    <div class="opening-content">
-      <img src="images/voyage-logo.png" alt="Voyage" class="opening-logo">
-      <p class="opening-subtitle">19th REGULAR CONCERT</p>
-      <p class="opening-school">
-        RITSUMEIKAN MORIYAMA HIGH SCHOOL WIND ORCHESTRA
-      </p>
-    </div>
-
-    <button class="skip-button" id="skipOpening">
-      SKIP INTRODUCTION →
-    </button>
-  </div>
-
-
   <!-- ヘッダー -->
   <header class="header">
-
-    <a href="index.html" class="header-logo">
-      立命館守山中学・高等学校吹奏楽部
-    </a>
+<a href="index.html" class="header-logo">
+  <img src="images/school-emblem.png" alt="立命館守山 エンブレム">
+  <span>立命館守山中学・高等学校吹奏楽部</span>
+</a>
 
     <nav class="navigation">
       <a href="index.html">ホーム</a>
-      <a href="news.html">ニュース</a>
-      <a href="about.html">部活について</a>
-      <a href="program.html">プログラム</a>
-      <a href="contact.html">連絡先</a>
+      <a href="news.html">お知らせ</a>
+      <a href="about.html">RMBについて</a>
+      <a href="program.html">演奏曲目</a>
+      <a href="contact.html">お問い合わせ</a>
     </nav>
 
     <button class="menu-button" id="menuButton" aria-label="メニューを開く">
@@ -375,6 +353,57 @@
     </section>
 
 
+<!-- TICKET -->
+<section class="section ticket-section" id="ticket">
+
+  <div class="section-container">
+
+    <p class="section-label">RESERVATION</p>
+    <h2 class="section-title">TICKET</h2>
+    <p class="section-japanese">チケット予約</p>
+
+    <div class="ticket-information">
+
+      <p class="ticket-date">2027.03.22 MON</p>
+
+      <h3>第19回定期演奏会 Voyage</h3>
+
+      <p class="ticket-venue">
+        守山市民ホール 大ホール
+      </p>
+
+      <p class="ticket-free">入場無料・事前予約制</p>
+
+      <div class="ticket-performance">
+        <div>
+          <span>DAY PERFORMANCE</span>
+          <p>開場 12:00 ／ 開演 13:00</p>
+        </div>
+
+        <div>
+          <span>NIGHT PERFORMANCE</span>
+          <p>開場 16:30 ／ 開演 17:30</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section-more">
+      <a
+        href="https://rmb-e-ticket.homupeji550.workers.dev/"
+        class="view-more ticket-reservation-link"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        チケットを予約する <span>→</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+
     <!-- CONTACT -->
     <section class="section contact-section" id="contact">
 
@@ -399,6 +428,15 @@
     </section>
 
   </main>
+
+
+<!-- FLOATING TICKET BUTTON -->
+<a href="#ticket" class="floating-ticket-button">
+  <span class="ticket-button-icon">♬</span>
+  <span>チケット予約はこちら</span>
+  <span class="ticket-button-arrow">→</span>
+</a>
+
 
 
   <!-- フッター -->
