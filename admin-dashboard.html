@@ -1,0 +1,526 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEWS管理 | 立命館守山吹奏楽部</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      background: #f3f5f8;
+      color: #202b3d;
+      font-family: sans-serif;
+      margin: 0;
+    }
+
+    .admin-header {
+      background: #101d35;
+      color: #f6f1e7;
+      padding: 22px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .admin-header h1 {
+      font-size: 20px;
+      margin: 0;
+    }
+
+    .admin-header button {
+      background: transparent;
+      color: white;
+      border: 1px solid #d8bd7b;
+      padding: 9px 16px;
+      cursor: pointer;
+    }
+
+    .admin-container {
+      max-width: 1000px;
+      margin: 35px auto;
+      padding: 0 20px;
+    }
+
+    .admin-section {
+      background: white;
+      padding: 25px;
+      margin-bottom: 25px;
+      border-radius: 10px;
+      box-shadow: 0 3px 15px #0000000c;
+    }
+
+    .admin-section h2 {
+      margin-top: 0;
+      color: #172b49;
+      font-size: 21px;
+    }
+
+    /* 統計カード */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+
+    .stat-card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 3px 15px #0000000c;
+      border-top: 4px solid #172b49;
+    }
+
+    .stat-card:nth-child(2) {
+      border-top-color: #4c8b65;
+    }
+
+    .stat-card:nth-child(3) {
+      border-top-color: #d8a84e;
+    }
+
+    .stat-label {
+      font-size: 13px;
+      color: #68758a;
+      margin-bottom: 8px;
+    }
+
+    .stat-number {
+      font-size: 30px;
+      font-weight: bold;
+      color: #172b49;
+    }
+
+    .stat-unit {
+      font-size: 13px;
+      margin-left: 4px;
+      color: #68758a;
+    }
+
+    /* 投稿フォーム */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 7px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #ccd2dc;
+      border-radius: 5px;
+      font-size: 14px;
+      background: white;
+      color: #202b3d;
+    }
+
+    .form-group textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .admin-button {
+      padding: 11px 20px;
+      border: none;
+      border-radius: 5px;
+      background: #172b49;
+      color: white;
+      cursor: pointer;
+      margin-right: 7px;
+      margin-top: 5px;
+    }
+
+    .admin-button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .cancel-button {
+      background: #777;
+    }
+
+    .edit-button {
+      background: #456b91;
+    }
+
+    .delete-button {
+      background: #a94444;
+    }
+
+    #message {
+      color: #246b3b;
+      white-space: pre-wrap;
+    }
+
+    /* NEWS一覧 */
+    .news-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    
+.news-item {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  border: 1px solid #e1e5eb;
+  border-radius: 9px;
+  padding: 18px;
+  background: #fff;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+
+    .news-item h3 {
+      color: #172b49;
+      font-size: 17px;
+      margin: 12px 0;
+      overflow-wrap: anywhere;
+    }
+
+    .news-item p {
+      line-height: 1.6;
+      font-size: 14px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      color: #465267;
+    }
+
+    .news-meta {
+      color: #68758a;
+      font-size: 12px;
+    }
+
+    .status-label {
+      display: inline-block;
+      padding: 4px 9px;
+      border-radius: 4px;
+      background: #eee;
+      font-size: 12px;
+      margin-top: 10px;
+    }
+
+    .published {
+      background: #e0f2e5;
+      color: #246b3b;
+    }
+
+    .draft {
+      background: #fff0d5;
+      color: #805600;
+    }
+
+    
+.news-item img {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  height: 160px;
+  object-fit: contain;
+  background: #f3f5f8;
+  border-radius: 6px;
+  margin: 12px 0;
+}
+
+
+    .news-item-buttons {
+      display: flex;
+      gap: 8px;
+      margin-top: 15px;
+    }
+
+    .news-item-buttons button {
+      margin: 0;
+    }
+
+    .search-area {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 12px;
+    }
+
+    .search-area .form-group {
+      margin-bottom: 15px;
+    }
+
+    .back-link {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    @media (max-width: 650px) {
+      .admin-container {
+        margin: 20px auto;
+        padding: 0 12px;
+      }
+
+      .admin-section {
+        padding: 18px;
+      }
+
+      .stats-grid {
+        gap: 8px;
+      }
+
+      .stat-card {
+        padding: 13px 9px;
+      }
+
+      .stat-number {
+        font-size: 24px;
+      }
+
+      .stat-label {
+        font-size: 11px;
+      }
+
+      .form-grid,
+      .news-list,
+      .search-area {
+        grid-template-columns: 1fr;
+      }
+
+      .admin-header {
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="admin-header">
+  <h1>NEWS 管理画面</h1>
+
+  <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+    <a href="admin-program.html"
+       style="color:white; text-decoration:none; border:1px solid #d8bd7b; padding:9px 16px;">
+      PROGRAM管理
+    </a>
+
+    <a href="admin-faq.html"
+       style="color:white; text-decoration:none; border:1px solid #d8bd7b; padding:9px 16px;">
+      FAQ管理
+    </a>
+
+    <button id="logout-button">ログアウト</button>
+  </div>
+</header>
+
+  <main class="admin-container">
+
+    <!-- 統計 -->
+    <section class="stats-grid">
+
+      <div class="stat-card">
+        <div class="stat-label">総記事数</div>
+        <div class="stat-number">
+          <span id="stat-total">0</span>
+          <span class="stat-unit">件</span>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-label">公開中</div>
+        <div class="stat-number">
+          <span id="stat-published">0</span>
+          <span class="stat-unit">件</span>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-label">下書き</div>
+        <div class="stat-number">
+          <span id="stat-draft">0</span>
+          <span class="stat-unit">件</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 投稿・編集フォーム -->
+    <section class="admin-section">
+
+      <h2 id="form-heading">新しいお知らせを投稿</h2>
+
+      <form id="news-form">
+
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label for="news-date">投稿日</label>
+            <input type="date" id="news-date" required>
+          </div>
+
+          <div class="form-group">
+            <label for="news-category">カテゴリー</label>
+            <select id="news-category" required>
+              <option value="お知らせ">お知らせ</option>
+              <option value="演奏会情報">演奏会情報</option>
+              <option value="大会結果">大会結果</option>
+              <option value="活動報告">活動報告</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="form-group">
+          <label for="news-title">タイトル</label>
+          <input
+            type="text"
+            id="news-title"
+            placeholder="例：関西吹奏楽コンクール 銀賞"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="news-body">本文</label>
+          <textarea
+            id="news-body"
+            placeholder="お知らせの内容を入力してください。"
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label for="news-image">掲載する写真（任意）</label>
+            <input
+              type="file"
+              id="news-image"
+              accept="image/*"
+            >
+            <p style="font-size:12px; color:#68758a;">
+              JPG・PNGなど、5MB以下の画像
+            </p>
+
+            <div id="image-preview-area" style="margin-top:10px;" hidden>
+              <p>画像プレビュー</p>
+              <img
+                id="image-preview"
+                src=""
+                alt="選択した画像のプレビュー"
+                style="max-width:100%; max-height:180px; object-fit:contain; border-radius:8px;"
+              >
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="news-status">公開状態</label>
+            <select id="news-status">
+              <option value="draft">下書き</option>
+              <option value="published">公開</option>
+            </select>
+            <div class="form-group">
+  <label for="news-link-url">リンク先URL（任意）</label>
+  <input
+    type="text"
+    id="news-link-url"
+    placeholder="例：program-1.html"
+  >
+  <p style="font-size:12px; color:#68758a;">
+    ニュースをクリックしたときの移動先です。
+    設定しない場合は空欄にしてください。
+  </p>
+</div>
+          </div>
+
+        </div>
+
+        <button type="submit" class="admin-button" id="save-button">
+          保存する
+        </button>
+
+        <button
+          type="button"
+          class="admin-button cancel-button"
+          id="cancel-button"
+          hidden
+        >
+          編集をキャンセル
+        </button>
+
+        <p id="message" aria-live="polite"></p>
+
+      </form>
+    </section>
+
+    <!-- 登録済みNEWS -->
+    <section class="admin-section">
+
+      <h2>登録済みのお知らせ</h2>
+
+      <div class="search-area">
+
+        <div class="form-group">
+          <label for="search-news">キーワード検索</label>
+          <input
+            type="search"
+            id="search-news"
+            placeholder="タイトルや本文から検索"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="filter-status">公開状態</label>
+          <select id="filter-status">
+            <option value="all">すべて</option>
+            <option value="published">公開中</option>
+            <option value="draft">下書き</option>
+          </select>
+        </div>
+
+       
+
+        <div class="form-group">
+          <label for="filter-category">カテゴリー</label>
+          <select id="filter-category">
+            <option value="all">すべて</option>
+            <option value="お知らせ">お知らせ</option>
+            <option value="演奏会情報">演奏会情報</option>
+            <option value="大会結果">大会結果</option>
+            <option value="活動報告">活動報告</option>
+          </select>
+        </div>
+
+      </div>
+
+      <p id="news-count" class="news-meta"></p>
+
+      <div id="news-list" class="news-list">
+        読み込み中...
+      </div>
+
+    </section>
+
+    <p class="back-link">
+      <a href="index.html">ホームページに戻る</a>
+    </p>
+
+  </main>
+
+  <script type="module" src="js/admin-dashboard.js"></script>
+
+</body>
+</html>

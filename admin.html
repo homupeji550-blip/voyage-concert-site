@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEWS管理画面 | 立命館守山吹奏楽部</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #0b1830;
+      color: #f6f1e7;
+      font-family: sans-serif;
+    }
+
+    .login-card {
+      width: min(100%, 420px);
+      padding: 40px 30px;
+      border: 1px solid rgba(216, 189, 123, 0.5);
+      border-radius: 12px;
+      background: #142541;
+      text-align: center;
+      box-sizing: border-box;
+    }
+
+    .login-card h1 {
+      color: #d8bd7b;
+      letter-spacing: 0.12em;
+      font-size: 25px;
+    }
+
+    .login-card p {
+      color: #c5cede;
+      line-height: 1.8;
+      font-size: 14px;
+    }
+
+    .login-card input {
+      display: block;
+      box-sizing: border-box;
+      width: 100%;
+      margin: 12px 0;
+      padding: 14px;
+      border: 1px solid #65748b;
+      border-radius: 6px;
+      background: #0b1830;
+      color: white;
+      font-size: 15px;
+    }
+
+    .login-card button {
+      width: 100%;
+      margin-top: 12px;
+      padding: 14px;
+      border: none;
+      border-radius: 6px;
+      background: #d8bd7b;
+      color: #142541;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    #message {
+      min-height: 24px;
+      color: #ffb4a9;
+    }
+
+    /* リンクを縦方向に並べる */
+    .login-links {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .login-links a {
+      display: block;
+      color: #d8bd7b;
+      font-size: 13px;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="login-card">
+
+    <h1>NEWS ADMIN</h1>
+
+    <p>
+      立命館守山中学・高等学校吹奏楽部<br>
+      お知らせ管理システム
+    </p>
+
+    <form id="login-form">
+
+      <input
+        type="email"
+        id="email"
+        placeholder="メールアドレス"
+        required
+      >
+
+      <input
+        type="password"
+        id="password"
+        placeholder="パスワード"
+        required
+      >
+
+      <button type="submit">ログイン</button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <div class="login-links">
+
+      <a href="forgot-password.html">
+        パスワードを忘れた場合
+      </a>
+
+      <a href="index.html">
+        ← ホームページに戻る
+      </a>
+
+    </div>
+
+  </main>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>
