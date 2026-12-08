@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+
+  <title>FAQ管理 | Voyage</title>
+
+  <link rel="stylesheet" href="./css/admin.css">
+  <link rel="stylesheet" href="./css/dashboard.css">
+  <link rel="stylesheet" href="./css/faq.css">
+</head>
+
+<body>
+
+  <div class="dashboard-layout">
+
+    <!-- サイドバー -->
+    <aside class="sidebar">
+
+      <div class="sidebar-brand">
+        <h1>Voyage</h1>
+        <p>OFFICIAL WEBSITE<br>MANAGEMENT SYSTEM</p>
+      </div>
+
+      <p class="sidebar-label">MAIN MENU</p>
+
+      <nav class="sidebar-nav">
+        <a href="./dashboard.html">ダッシュボード</a>
+        <a href="./news.html">NEWS 管理</a>
+        <a href="./program.html">PROGRAM 管理</a>
+        <a href="./faq.html" class="active">FAQ 管理</a>
+      </nav>
+
+    </aside>
+
+    <!-- メインエリア -->
+    <main class="main-area">
+
+      <!-- 共通ヘッダー -->
+      <header class="topbar">
+        <div>
+          <p class="topbar-label">VOYAGE ADMINISTRATION</p>
+          <h1>FAQ管理</h1>
+        </div>
+
+        <button type="button" id="logout-button">
+          ログアウト
+        </button>
+      </header>
+
+      <!-- メインコンテンツ -->
+      <div class="dashboard-content">
+
+        <!-- ページ紹介 -->
+        <section class="welcome-area">
+          <p>VOYAGE OFFICIAL WEBSITE</p>
+          <h3>FAQ <span>Management</span></h3>
+        </section>
+
+        <!-- 統計 -->
+        <section class="stats-grid">
+
+          <div class="stat-card">
+            <span>登録済みFAQ</span>
+            <strong id="stat-total">0</strong>
+          </div>
+
+          <div class="stat-card">
+            <span>公開中</span>
+            <strong id="stat-published">0</strong>
+          </div>
+
+          <div class="stat-card">
+            <span>下書き</span>
+            <strong id="stat-draft">0</strong>
+          </div>
+
+        </section>
+
+        <!-- FAQ登録フォーム -->
+        <section class="content-card faq-form-card">
+
+          <div class="content-card-header">
+            <div>
+              <p class="section-eyebrow">FAQ EDITOR</p>
+              <h2 id="form-heading">FAQを新規登録</h2>
+            </div>
+          </div>
+
+          <form id="faq-form">
+
+            <label for="faq-category">カテゴリー</label>
+            <input
+              type="text"
+              id="faq-category"
+              placeholder="例：チケット・公演について"
+              required
+            >
+
+            <label for="faq-question">質問</label>
+            <input
+              type="text"
+              id="faq-question"
+              placeholder="質問を入力してください"
+              required
+            >
+
+            <label for="faq-answer">回答</label>
+            <textarea
+              id="faq-answer"
+              rows="5"
+              placeholder="回答を入力してください"
+              required
+            ></textarea>
+
+            <div class="faq-number-grid">
+
+              <div>
+                <label for="faq-category-order">カテゴリーの並び順</label>
+                <input
+                  type="number"
+                  id="faq-category-order"
+                  value="1"
+                  min="0"
+                >
+              </div>
+
+              <div>
+                <label for="faq-sort-order">質問の並び順</label>
+                <input
+                  type="number"
+                  id="faq-sort-order"
+                  value="1"
+                  min="0"
+                >
+              </div>
+
+            </div>
+
+            <label for="faq-status">公開状態</label>
+            <select id="faq-status">
+              <option value="draft">下書き</option>
+              <option value="published">公開する</option>
+            </select>
+
+            <div class="faq-form-buttons">
+
+              <button type="submit" id="faq-save-button">
+                FAQを保存
+              </button>
+
+              <button type="button" id="faq-cancel-button">
+                キャンセル
+              </button>
+
+            </div>
+
+            <p id="faq-message" class="faq-message"></p>
+
+          </form>
+
+        </section>
+
+        <!-- FAQ一覧 -->
+        <section class="content-card faq-list-card">
+
+          <div class="content-card-header">
+            <div>
+              <p class="section-eyebrow">FAQ LIST</p>
+              <h2>登録済みFAQ</h2>
+            </div>
+
+            <span id="faq-count">0件</span>
+          </div>
+
+          <div class="faq-filters">
+
+            <input
+              type="search"
+              id="search-faq"
+              placeholder="質問・回答を検索"
+            >
+
+            <select id="filter-faq-status">
+              <option value="all">すべての状態</option>
+              <option value="published">公開中</option>
+              <option value="draft">下書き</option>
+            </select>
+
+          </div>
+
+          <div id="faq-list"></div>
+
+        </section>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- FAQ管理JavaScript -->
+  <script type="module" src="./js/faq.js"></script>
+
+</body>
+</html>

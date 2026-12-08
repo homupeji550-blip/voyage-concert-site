@@ -1,0 +1,119 @@
+
+/* ========================================
+   VOYAGE ADMIN - NEWS専用デザイン
+======================================== */
+
+/* ---------- NEWS統計 ---------- */
+
+.news-stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* ---------- NEWSフォーム ---------- */
+
+.news-form-card {
+  margin-bottom: 28px;
+}
+
+.news-form-card .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.news-form-card .form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.news-form-card .form-field.full-width {
+  grid-column: 1 / -1;
+}
+
+/* ---------- NEWS画像 ---------- */
+
+.news-form-card input[type="file"] {
+  width: 100%;
+}
+
+.news-item img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 230px;
+  margin: 15px 0;
+  border-radius: 7px;
+  object-fit: contain;
+}
+
+/* ---------- NEWS一覧 ---------- */
+
+.news-list-card {
+  margin-bottom: 28px;
+}
+
+.news-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+
+.news-item h3 {
+  margin: 5px 0;
+  font-size: 17px;
+}
+
+.news-item p {
+  margin: 5px 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.news-item-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* ---------- 公開状態 ---------- */
+
+.news-item .status-label {
+  width: fit-content;
+}
+
+/* ---------- NEWS検索 ---------- */
+
+.news-filters {
+  grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
+}
+
+/* ---------- スマートフォン ---------- */
+
+@media (max-width: 700px) {
+  .news-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .news-form-card .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .news-form-card .form-field.full-width {
+    grid-column: auto;
+  }
+
+  .news-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .news-item-actions {
+    flex-direction: column;
+  }
+
+  .news-item-actions button {
+    width: 100%;
+  }
+}

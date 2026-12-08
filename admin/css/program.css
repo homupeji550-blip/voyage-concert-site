@@ -1,0 +1,128 @@
+
+/* ========================================
+   VOYAGE ADMIN - PROGRAM専用デザイン
+======================================== */
+
+/* ---------- PROGRAM統計 ---------- */
+
+.program-stats {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* ---------- PROGRAMフォーム ---------- */
+
+.program-form-card {
+  margin-bottom: 28px;
+}
+
+.program-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.program-form-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+/* ---------- 曲目画像 ---------- */
+
+.program-image-area,
+#program-image-preview-area {
+  margin-top: 12px;
+}
+
+#program-image-preview,
+.program-image-preview {
+  display: block;
+  max-width: 100%;
+  max-height: 260px;
+  margin-top: 10px;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+/* ---------- PROGRAM検索 ---------- */
+
+.program-filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 2fr);
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+/* ---------- PROGRAM一覧 ---------- */
+
+.program-list-card {
+  margin-bottom: 28px;
+}
+
+.program-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.program-item h3 {
+  margin: 5px 0;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.program-item p {
+  margin: 3px 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.program-item img {
+  display: block;
+  max-width: 100%;
+  max-height: 230px;
+  margin: 10px 0;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.program-item-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* ---------- 曲目の公開状態 ---------- */
+
+.program-item .program-status,
+.program-item .status-label {
+  width: fit-content;
+}
+
+/* ---------- スマートフォン ---------- */
+
+@media (max-width: 700px) {
+  .program-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .program-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .program-form-grid .full-width {
+    grid-column: auto;
+  }
+
+  .program-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .program-item-actions {
+    flex-direction: column;
+  }
+
+  .program-item-actions button {
+    width: 100%;
+  }
+}

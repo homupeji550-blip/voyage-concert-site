@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Voyage PROGRAM管理">
+  <meta name="robots" content="noindex, nofollow">
+
+  <title>PROGRAM管理 | Voyage</title>
+
+  <link rel="stylesheet" href="./css/admin.css">
+  <link rel="stylesheet" href="./css/dashboard.css">
+  <link rel="stylesheet" href="./css/program.css">
+</head>
+
+<body>
+
+  <div class="dashboard-layout">
+
+    <!-- サイドバー -->
+    <aside class="sidebar">
+
+      <div class="sidebar-brand">
+        <h1>Voyage</h1>
+        <p>OFFICIAL WEBSITE<br>MANAGEMENT SYSTEM</p>
+      </div>
+
+      <p class="sidebar-label">MAIN MENU</p>
+
+      <nav class="sidebar-nav">
+        <a href="./dashboard.html">ダッシュボード</a>
+        <a href="./news.html">NEWS 管理</a>
+        <a href="./program.html" class="active">PROGRAM 管理</a>
+        <a href="./faq.html">FAQ 管理</a>
+      </nav>
+
+    </aside>
+
+    <!-- メイン画面 -->
+    <main class="main-area">
+
+      <!-- 共通ヘッダー -->
+      <header class="topbar">
+        <div>
+          <p class="topbar-label">VOYAGE ADMINISTRATION</p>
+          <h1>PROGRAM管理</h1>
+        </div>
+
+        <button type="button" id="logout-button">
+          ログアウト
+        </button>
+      </header>
+
+      <div class="dashboard-content">
+
+        <!-- ページ紹介 -->
+        <section class="welcome-area">
+          <p>VOYAGE OFFICIAL WEBSITE</p>
+          <h3>PROGRAM <span>Management</span></h3>
+        </section>
+
+        <!-- 統計 -->
+        <section class="program-stats">
+
+          <article class="stat-card">
+            <span>第1部</span>
+            <strong id="stat-part-1">0</strong>
+            <small>件</small>
+          </article>
+
+          <article class="stat-card">
+            <span>第2部</span>
+            <strong id="stat-part-2">0</strong>
+            <small>件</small>
+          </article>
+
+          <article class="stat-card">
+            <span>第3部</span>
+            <strong id="stat-part-3">0</strong>
+            <small>件</small>
+          </article>
+
+          <article class="stat-card">
+            <span>登録合計</span>
+            <strong id="stat-total">0</strong>
+            <small>件</small>
+          </article>
+
+        </section>
+
+        <!-- 登録フォーム -->
+        <section class="content-card program-form-card">
+
+          <div class="content-card-header">
+            <div>
+              <p class="section-eyebrow">PROGRAM EDITOR</p>
+              <h2 id="form-heading">新しい曲目を登録</h2>
+            </div>
+          </div>
+
+          <form id="program-form">
+
+            <div class="program-form-grid">
+
+              <div class="form-field">
+                <label for="program-part">部門</label>
+                <select id="program-part" required>
+                  <option value="1">第1部</option>
+                  <option value="2">第2部</option>
+                  <option value="3">第3部</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="program-group">演奏グループ</label>
+                <select id="program-group" required>
+                  <option value="高校">高校</option>
+                  <option value="中学">中学</option>
+                  <option value="中高合同">中高合同</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="program-status">公開状態</label>
+                <select id="program-status" required>
+                  <option value="draft">下書き（非公開）</option>
+                  <option value="published">公開する</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="program-show-title">曲名の表示</label>
+                <select id="program-show-title" required>
+                  <option value="true">曲名を表示する</option>
+                  <option value="false">曲目非公開と表示する</option>
+                </select>
+              </div>
+
+              <div class="form-field full-width">
+                <label for="program-title">曲名・タイトル</label>
+                <input
+                  type="text"
+                  id="program-title"
+                  placeholder="曲名を入力してください"
+                  required
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="program-composer">作曲者</label>
+                <input
+                  type="text"
+                  id="program-composer"
+                  placeholder="作曲者名"
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="program-arranger">編曲者</label>
+                <input
+                  type="text"
+                  id="program-arranger"
+                  placeholder="編曲者名"
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="program-order">表示順</label>
+                <input
+                  type="number"
+                  id="program-order"
+                  min="0"
+                  step="1"
+                  value="0"
+                  required
+                >
+              </div>
+
+              <div class="form-field full-width">
+                <label for="program-description">説明・紹介文</label>
+                <textarea
+                  id="program-description"
+                  rows="6"
+                  placeholder="曲の紹介や演奏についての説明を入力してください"
+                ></textarea>
+              </div>
+
+              <div class="form-field full-width">
+                <label for="program-image">画像（5MB以下）</label>
+                <input
+                  type="file"
+                  id="program-image"
+                  accept="image/*"
+                >
+
+                <div id="program-image-preview-area" hidden>
+                  <p>画像プレビュー</p>
+                  <img
+                    id="program-image-preview"
+                    alt="曲目画像のプレビュー"
+                  >
+                </div>
+              </div>
+
+            </div>
+
+            <div class="form-actions">
+
+              <button
+                type="button"
+                id="program-cancel-button"
+                hidden
+              >
+                編集をキャンセル
+              </button>
+
+              <button
+                type="submit"
+                id="program-save-button"
+              >
+                保存する
+              </button>
+
+            </div>
+
+            <p
+              id="program-message"
+              role="status"
+              aria-live="polite"
+            ></p>
+
+          </form>
+
+        </section>
+
+        <!-- 登録済み曲目 -->
+        <section class="content-card program-list-card">
+
+          <div class="content-card-header">
+            <div>
+              <p class="section-eyebrow">PROGRAM CONTENT</p>
+              <h2>登録済み曲目</h2>
+            </div>
+
+            <span id="program-count">0件</span>
+          </div>
+
+          <div class="program-filters">
+
+            <select id="filter-program-part">
+              <option value="all">すべての部門</option>
+              <option value="1">第1部</option>
+              <option value="2">第2部</option>
+              <option value="3">第3部</option>
+            </select>
+
+            <select id="filter-program-status">
+              <option value="all">すべての公開状態</option>
+              <option value="published">公開中</option>
+              <option value="draft">下書き</option>
+            </select>
+
+            <input
+              type="search"
+              id="search-program"
+              placeholder="曲名・作曲者などを検索"
+            >
+
+          </div>
+
+          <div id="program-list" class="program-list">
+            曲目を読み込んでいます...
+          </div>
+
+        </section>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <script type="module" src="./js/program.js"></script>
+
+</body>
+</html>

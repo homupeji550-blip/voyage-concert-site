@@ -568,50 +568,8 @@
     setInterval(updateCountdown, 1000);
 
 
-    // オープニング
-    const opening = document.getElementById("opening");
-    const skipButton = document.getElementById("skipOpening");
-    const openingVideo = document.querySelector(".opening-video");
+    
 
-    function closeOpening() {
-
-      if (!opening ||
-          opening.classList.contains("opening-hidden")) {
-        return;
-      }
-
-      opening.classList.add("opening-hidden");
-
-      if (openingVideo) {
-        openingVideo.pause();
-      }
-
-      document.body.classList.remove("opening-active");
-
-    }
-
-    // このタブで初めてHOMEを開いたときだけ動画を再生
-    const openingPlayed = sessionStorage.getItem("voyageOpeningPlayed");
-
-    if (openingPlayed === "true") {
-
-      // すでに再生済みならオープニングを表示しない
-      closeOpening();
-
-    } else {
-
-      // 初回なので再生済みの印をつける
-      sessionStorage.setItem("voyageOpeningPlayed", "true");
-
-      document.body.classList.add("opening-active");
-
-      skipButton.addEventListener("click", closeOpening);
-
-      window.addEventListener("load", () => {
-        setTimeout(closeOpening, 7000);
-      });
-
-    }
 
 
     // スマートフォン用メニュー

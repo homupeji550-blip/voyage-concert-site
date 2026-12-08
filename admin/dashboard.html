@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+
+  <title>管理ダッシュボード | Voyage</title>
+
+  <link rel="stylesheet" href="./css/admin.css">
+  <link rel="stylesheet" href="./css/dashboard.css">
+</head>
+
+<body>
+
+  <div class="dashboard-layout">
+
+    <aside class="sidebar">
+
+      <div class="sidebar-brand">
+        <h1>Voyage</h1>
+        <p>OFFICIAL WEBSITE<br>MANAGEMENT SYSTEM</p>
+      </div>
+
+      <p class="sidebar-label">MAIN MENU</p>
+
+      <nav class="sidebar-nav">
+        <a href="./dashboard.html" class="active">ダッシュボード</a>
+        <a href="./news.html">NEWS 管理</a>
+        <a href="./program.html">PROGRAM 管理</a>
+        <a href="./faq.html">FAQ 管理</a>
+      </nav>
+
+    </aside>
+
+    <main class="main-area">
+
+      <header class="topbar">
+        <div>
+          <p class="topbar-label">VOYAGE ADMINISTRATION</p>
+          <h1>管理ダッシュボード</h1>
+        </div>
+
+        <button type="button" id="logout-button">
+          ログアウト
+        </button>
+      </header>
+
+      <div class="dashboard-content">
+
+        <section class="welcome-area">
+          <p>VOYAGE OFFICIAL WEBSITE</p>
+          <h3>Welcome to <span>Voyage</span></h3>
+        </section>
+
+        <!-- システム接続状況 -->
+        
+<h3 class="section-heading">システム接続状況</h3>
+
+<section class="overview-grid health-grid">
+
+  <div class="overview-card">
+    <p>WEBSITE</p>
+    <strong>公式サイト</strong>
+    <span id="website-status" class="status-indicator status-loading">確認中...</span>
+    <small>公開サイトへの通信</small>
+  </div>
+
+  <div class="overview-card">
+    <p>NEWS</p>
+    <strong>お知らせ管理</strong>
+    <span id="news-status" class="status-indicator status-loading">確認中...</span>
+    <small>NEWSデータの取得</small>
+  </div>
+
+  <div class="overview-card">
+    <p>PROGRAM</p>
+    <strong>プログラム管理</strong>
+    <span id="program-status" class="status-indicator status-loading">確認中...</span>
+    <small>PROGRAMデータの取得</small>
+  </div>
+
+  <div class="overview-card">
+    <p>FAQ</p>
+    <strong>よくある質問</strong>
+    <span id="faq-status" class="status-indicator status-loading">確認中...</span>
+    <small>FAQデータの取得</small>
+  </div>
+
+  <div class="overview-card">
+    <p>SYSTEM</p>
+    <strong>Supabase</strong>
+    <span id="supabase-status" class="status-indicator status-loading">確認中...</span>
+    <small>データベース接続</small>
+  </div>
+
+</section>
+
+<div class="health-check-footer">
+  <span id="health-last-checked">最終確認：確認中...</span>
+  <button type="button" id="health-refresh-button">
+    接続状況を再確認
+  </button>
+</div>
+
+        <h3 class="section-heading">コンテンツ管理</h3>
+
+        <section class="management-grid">
+
+          <a href="./news.html" class="management-card">
+            <span>01 / NEWS</span>
+            <h4>お知らせ管理</h4>
+            <p>
+              公式サイトに掲載するお知らせの
+              追加・編集・削除を行います。
+            </p>
+          </a>
+
+          <a href="./program.html" class="management-card">
+            <span>02 / PROGRAM</span>
+            <h4>プログラム管理</h4>
+            <p>
+              演奏会のプログラムや曲目情報を
+              管理します。
+            </p>
+          </a>
+
+          <a href="./faq.html" class="management-card">
+            <span>03 / FAQ</span>
+            <h4>よくある質問</h4>
+            <p>
+              お客様向けの質問と回答を
+              管理します。
+            </p>
+          </a>
+
+        </section>
+
+        <div class="notice">
+          このページはVoyage公式サイトの管理者専用画面です。
+          コンテンツの変更は、公開サイトにも反映されるため、
+          内容を確認してから保存してください。
+        </div>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- 認証・ログアウト処理 -->
+  <script type="module">
+    import { supabase } from "./js/supabase.js";
+
+    const logoutButton = document.getElementById("logout-button");
+    const ADMIN_UID = "6f41695b-ee29-4cdd-906c-a084e91f68e3";
+
+    async function checkAdmin() {
+      const { data, error } = await supabase.auth.getUser();
+
+      if (error || !data.user || data.user.id !== ADMIN_UID) {
+        await supabase.auth.signOut();
+        window.location.replace("./index.html");
+      }
+    }
+
+    logoutButton.addEventListener("click", async () => {
+      logoutButton.disabled = true;
+      logoutButton.textContent = "ログアウト中...";
+
+      const { error } = await supabase.auth.signOut();
+
+      if (error) {
+        alert("ログアウトに失敗しました。もう一度お試しください。");
+        logoutButton.disabled = false;
+        logoutButton.textContent = "ログアウト";
+        return;
+      }
+
+      window.location.replace("./index.html");
+    });
+
+    checkAdmin();
+  </script>
+
+  <!-- 接続状況確認 -->
+  <script type="module" src="./js/health-check.js"></script>
+
+</body>
+</html>

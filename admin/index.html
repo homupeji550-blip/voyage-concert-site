@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+
+  <title>管理者ログイン | Voyage</title>
+
+  <link rel="stylesheet" href="./css/admin.css">
+</head>
+
+<body>
+
+  <main class="admin-login-page">
+
+    <div class="login-container">
+
+      <!-- ブランドエリア -->
+      <section class="login-brand">
+
+        <p class="login-school">
+          立命館守山中学・高等学校吹奏楽部
+        </p>
+
+        <p class="login-subtitle">
+          RITSUMEIKAN MORIYAMA HIGH SCHOOL WIND ORCHESTRA
+        </p>
+
+        <div class="login-divider"></div>
+
+        <h1>Voyage</h1>
+
+        <p class="login-edition">
+          THE 19TH REGULAR CONCERT
+        </p>
+
+      </section>
+
+
+      <!-- ログインエリア -->
+      <section class="login-panel">
+
+        <h2>管理者ログイン</h2>
+
+        <p class="login-description">
+          Voyage公式サイト管理システムです。<br>
+          登録された管理者アカウントでログインしてください。
+        </p>
+
+        <form id="login-form">
+
+          <div class="form-group">
+            <label for="email">メールアドレス</label>
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="メールアドレスを入力"
+              autocomplete="username"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="password">パスワード</label>
+
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="パスワードを入力"
+              autocomplete="current-password"
+              required
+            >
+          </div>
+
+          <p
+            id="login-error"
+            class="login-message"
+            role="alert"
+            aria-live="polite"
+          ></p>
+
+          <button
+            type="submit"
+            id="login-button"
+          >
+            ログイン
+          </button>
+
+        </form>
+
+        <p class="login-footer">
+          Authorized Personnel Only
+        </p>
+
+      </section>
+
+    </div>
+
+  </main>
+
+  <script type="module" src="./js/auth.js"></script>
+
+</body>
+</html>

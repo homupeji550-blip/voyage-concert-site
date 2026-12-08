@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Voyage NEWS管理">
+  <meta name="robots" content="noindex, nofollow">
+
+  <title>NEWS管理 | Voyage</title>
+
+  <link rel="stylesheet" href="./css/admin.css">
+  <link rel="stylesheet" href="./css/dashboard.css">
+  <link rel="stylesheet" href="./css/news.css">
+</head>
+
+<body>
+
+  <div class="dashboard-layout">
+
+    <!-- サイドバー -->
+    <aside class="sidebar">
+
+      <div class="sidebar-brand">
+        <h1>Voyage</h1>
+        <p>OFFICIAL WEBSITE<br>MANAGEMENT SYSTEM</p>
+      </div>
+
+      <p class="sidebar-label">MAIN MENU</p>
+
+      <nav class="sidebar-nav">
+        <a href="./dashboard.html">ダッシュボード</a>
+        <a href="./news.html" class="active">NEWS 管理</a>
+        <a href="./program.html">PROGRAM 管理</a>
+        <a href="./faq.html">FAQ 管理</a>
+      </nav>
+
+    </aside>
+
+    <!-- メイン画面 -->
+    <main class="main-area">
+
+      <!-- 共通ヘッダー -->
+      <header class="topbar">
+        <div>
+          <p class="topbar-label">VOYAGE ADMINISTRATION</p>
+          <h1>NEWS管理</h1>
+        </div>
+
+        <button type="button" id="logout-button">
+          ログアウト
+        </button>
+      </header>
+
+      <div class="dashboard-content">
+
+        <!-- ページ紹介 -->
+        <section class="welcome-area">
+          <p>VOYAGE OFFICIAL WEBSITE</p>
+          <h3>NEWS <span>Management</span></h3>
+        </section>
+
+        <!-- 統計 -->
+        <section class="news-stats">
+
+          <article class="stat-card">
+            <span>登録件数</span>
+            <strong id="stat-total">0</strong>
+            <small>件</small>
+          </article>
+
+          <article class="stat-card">
+            <span>公開中</span>
+            <strong id="stat-published">0</strong>
+            <small>件</small>
+          </article>
+
+          <article class="stat-card">
+            <span>下書き</span>
+            <strong id="stat-draft">0</strong>
+            <small>件</small>
+          </article>
+
+        </section>
+
+        <!-- 投稿フォーム -->
+        <section class="content-card news-form-card">
+
+          <div class="content-card-header">
+            <div>
+              <p class="section-eyebrow">NEWS EDITOR</p>
+              <h2 id="form-heading">新しいお知らせを投稿</h2>
+            </div>
+          </div>
+
+          <form id="news-form">
+
+            <div class="form-grid">
+
+              <div class="form-field">
+                <label for="news-date">掲載日</label>
+                <input
+                  type="date"
+                  id="news-date"
+                  required
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="news-category">カテゴリー</label>
+                <select id="news-category" required>
+                  <option value="お知らせ">お知らせ</option>
+                  <option value="演奏会情報">演奏会情報</option>
+                  <option value="活動報告">活動報告</option>
+                  <option value="その他">その他</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="news-status">公開状態</label>
+                <select id="news-status" required>
+                  <option value="draft">下書き</option>
+                  <option value="published">公開する</option>
+                </select>
+              </div>
+
+              <div class="form-field full-width">
+                <label for="news-title">タイトル</label>
+                <input
+                  type="text"
+                  id="news-title"
+                  placeholder="お知らせのタイトルを入力"
+                  required
+                >
+              </div>
+
+              <div class="form-field full-width">
+                <label for="news-body">本文</label>
+                <textarea
+                  id="news-body"
+                  rows="8"
+                  placeholder="お知らせの内容を入力してください"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-field full-width">
+                <label for="news-link-url">リンク先URL（任意）</label>
+                <input
+                  type="url"
+                  id="news-link-url"
+                  placeholder="https://example.com"
+                >
+              </div>
+
+              <div class="form-field full-width">
+                <label for="news-image">画像（5MB以下）</label>
+                <input
+                  type="file"
+                  id="news-image"
+                  accept="image/*"
+                >
+
+                <div id="image-preview-area" hidden>
+                  <p>画像プレビュー</p>
+                  <img
+                    id="image-preview"
+                    alt="選択した画像のプレビュー"
+                  >
+                </div>
+              </div>
+
+            </div>
+
+            <div class="form-actions">
+
+              <button
+                type="button"
+                id="cancel-button"
+                hidden
+              >
+                編集をキャンセル
+              </button>
+
+              <button
+                type="submit"
+                id="save-button"
+              >
+                保存する
+              </button>
+
+            </div>
+
+            <p id="message" role="status" aria-live="polite"></p>
+
+          </form>
+
+        </section>
+
+        <!-- NEWS一覧 -->
+        <section class="content-card news-list-card">
+
+          <div class="content-card-header">
+            <div>
+              <p class="section-eyebrow">PUBLISHED CONTENT</p>
+              <h2>登録済みNEWS</h2>
+            </div>
+
+            <span id="news-count">0件</span>
+          </div>
+
+          <div class="news-filters">
+
+            <input
+              type="search"
+              id="search-news"
+              placeholder="タイトル・本文を検索"
+            >
+
+            <select id="filter-status">
+              <option value="all">すべての公開状態</option>
+              <option value="published">公開中</option>
+              <option value="draft">下書き</option>
+            </select>
+
+            <select id="filter-category">
+              <option value="all">すべてのカテゴリー</option>
+              <option value="お知らせ">お知らせ</option>
+              <option value="演奏会情報">演奏会情報</option>
+              <option value="活動報告">活動報告</option>
+              <option value="その他">その他</option>
+            </select>
+
+          </div>
+
+          <div id="news-list" class="news-list">
+            NEWSを読み込んでいます...
+          </div>
+
+        </section>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <script type="module" src="./js/news.js"></script>
+
+</body>
+</html>
