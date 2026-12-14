@@ -2,6 +2,10 @@
    1. 髯憺屮�ｽ�ｺ髫ｴ蟷｢�ｽ�ｬ鬮ｫ�ｪ�ｽ�ｭ髯橸ｽｳ�ｽ�ｽ
 ======================================== */
 
+/* 第19回定期演奏会 表記用フォント */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;700;800&display=swap');
+
+
 :root {
   --navy: #08172d;
   --navy-light: #102744;
@@ -3788,5 +3792,143 @@ body :is(input, select, textarea) {
     gap: 8px;
     padding: 13px 17px;
     font-size: 0.9rem;
+  }
+}
+
+
+/* ========================================
+   第19回定期演奏会 共通表記
+======================================== */
+
+.concert-edition {
+  font-family: "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+  line-height: 1.8;
+}
+
+/* =====================================
+   PROGRAM : VOYAGE STORY LINK
+===================================== */
+
+.program-voyage-section {
+  padding: 75px 24px;
+  text-align: center;
+  background:
+    radial-gradient(
+      ellipse at 50% 50%,
+      rgba(35, 65, 91, .65),
+      rgba(8, 23, 45, .95) 75%
+    );
+  border-bottom: 1px solid var(--line);
+}
+
+.program-voyage-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 45px 30px;
+  border: 1px solid rgba(217, 189, 123, .4);
+  background: rgba(8, 23, 45, .35);
+}
+
+.program-voyage-label {
+  color: var(--gold);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12px;
+  letter-spacing: .25em;
+}
+
+.program-voyage-inner h2 {
+  margin: 22px 0;
+  color: var(--gold-light);
+  font-size: clamp(21px, 3vw, 28px);
+  font-weight: 400;
+  letter-spacing: .1em;
+  line-height: 1.8;
+}
+
+.program-voyage-text {
+  color: #c5ced9;
+  font-size: 15px;
+  line-height: 2.2;
+  letter-spacing: .05em;
+}
+
+.program-voyage-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  min-width: 230px;
+  margin-top: 30px;
+  padding: 15px 24px;
+  border: 1px solid var(--gold);
+  color: var(--gold-light);
+  text-decoration: none;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13px;
+  letter-spacing: .16em;
+  transition: background .3s ease, color .3s ease;
+}
+
+.program-voyage-link:hover {
+  background: var(--gold);
+  color: #08172d;
+}
+
+.program-voyage-arrow {
+  transition: transform .3s ease;
+}
+
+.program-voyage-link:hover .program-voyage-arrow {
+  transform: translateX(5px);
+}
+
+@media (max-width: 600px) {
+  .program-voyage-section {
+    padding: 55px 18px;
+  }
+
+  .program-voyage-inner {
+    padding: 35px 20px;
+  }
+
+  .program-voyage-text {
+    font-size: 14px;
+  }
+}
+
+/* =====================================
+   PROGRAM : PHOTO SIZE UNIFICATION
+===================================== */
+
+.program-stage-visual {
+  height: auto;
+  min-height: 320px;
+  overflow: hidden;
+  padding: 0;
+}
+
+/* 写真をエリアいっぱいに表示 */
+.program-stage-visual > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* 写真の上にある装飾を非表示 */
+.program-stage-visual::before {
+  display: none;
+}
+
+/* スマートフォン */
+@media (max-width: 768px) {
+  .program-stage-visual {
+    height: 220px;
+    min-height: 220px;
   }
 }

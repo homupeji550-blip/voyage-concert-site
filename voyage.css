@@ -1,0 +1,623 @@
+/* =========================================
+   VOYAGE STORY PAGE
+   ========================================= */
+
+.voyage-story-page {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  color: #f5f0e5;
+  background: #07172d;
+  overflow-x: hidden;
+}
+
+.voyage-story-background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 50% 12%, rgba(42, 76, 112, .52), transparent 48%),
+    linear-gradient(180deg, #081a32 0%, #0a203b 48%, #061426 100%);
+}
+
+.voyage-story-stars {
+  position: absolute;
+  inset: 0;
+  opacity: .48;
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, #fff 98%, transparent),
+    radial-gradient(1px 1px at 28% 42%, #f0dfad 98%, transparent),
+    radial-gradient(2px 2px at 74% 16%, #fff 98%, transparent),
+    radial-gradient(1px 1px at 86% 37%, #fff 98%, transparent),
+    radial-gradient(1px 1px at 56% 62%, #f0dfad 98%, transparent),
+    radial-gradient(1px 1px at 39% 12%, #fff 98%, transparent),
+    radial-gradient(2px 2px at 91% 72%, #fff 98%, transparent);
+  background-size: 440px 360px;
+  animation: voyageStars 16s ease-in-out infinite alternate;
+}
+
+.voyage-story-glow {
+  position: absolute;
+  width: 70vw;
+  height: 48vw;
+  max-height: 620px;
+  left: 15%;
+  top: 8%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(207, 177, 112, .13), transparent 68%);
+  filter: blur(18px);
+  animation: voyageGlow 14s ease-in-out infinite alternate;
+}
+
+.voyage-story-light {
+  position: absolute;
+  top: -25%;
+  left: 48%;
+  width: 2px;
+  height: 100%;
+  opacity: .18;
+  background: linear-gradient(180deg, transparent, #f0dfad, transparent);
+  transform: rotate(18deg);
+  transform-origin: top;
+  animation: voyageLight 18s ease-in-out infinite alternate;
+}
+
+.voyage-story-ocean {
+  position: absolute;
+  left: -15%;
+  right: -15%;
+  bottom: -22%;
+  height: 58%;
+  opacity: .55;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(61, 105, 139, .42), transparent 65%),
+    linear-gradient(180deg, rgba(10, 39, 66, .15), rgba(2, 12, 26, .9));
+  border-radius: 50% 50% 0 0;
+}
+
+.voyage-story-wave {
+  position: absolute;
+  left: -20%;
+  width: 140%;
+  height: 180px;
+  bottom: 5%;
+  border-top: 1px solid rgba(219, 196, 143, .18);
+  border-radius: 50%;
+  transform: rotate(-4deg);
+}
+
+.voyage-story-wave-one {
+  animation: voyageWave 18s ease-in-out infinite alternate;
+}
+
+.voyage-story-wave-two {
+  bottom: 11%;
+  opacity: .55;
+  transform: rotate(3deg);
+  animation: voyageWave 23s ease-in-out infinite alternate-reverse;
+}
+
+.voyage-story-header,
+.voyage-story-main,
+.voyage-story-footer {
+  position: relative;
+  z-index: 1;
+}
+
+.voyage-story-main {
+  padding-top: 1px;
+}
+
+.voyage-story-hero {
+  position: relative;
+  min-height: min(820px, 92vh);
+  padding: 170px 24px 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* ホームと同じメイン写真 */
+.voyage-story-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(8, 23, 45, 0.25),
+      rgba(8, 23, 45, 0.55),
+      rgba(8, 23, 45, 0.95)
+    ),
+    url("images/hero.jpg") center / cover no-repeat;
+}
+
+.voyage-story-eyebrow,
+.voyage-story-kicker,
+.voyage-story-ending-small {
+  color: #d9bd7b;
+  font-size: .76rem;
+  letter-spacing: .28em;
+}
+
+.voyage-story-hero-logo {
+  display: block;
+  width: min(700px, 90vw);
+  height: auto;
+  margin: 22px 0 8px;
+  filter: drop-shadow(0 4px 24px rgba(0, 0, 0, .3));
+}
+
+.voyage-story-hero-lead {
+  margin: 28px 0 10px;
+  color: #f4ead5;
+  font-size: clamp(1.1rem, 2.5vw, 1.55rem);
+  letter-spacing: .16em;
+}
+
+.voyage-story-hero-copy {
+  color: rgba(245, 240, 229, .72);
+  font-size: .95rem;
+  letter-spacing: .08em;
+}
+
+.voyage-story-scroll {
+  position: absolute;
+  bottom: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #d9bd7b;
+  text-decoration: none;
+  font:  .68rem Georgia, serif;
+  letter-spacing: .2em;
+}
+
+.voyage-story-scroll i {
+  display: block;
+  width: 1px;
+  height: 46px;
+  background: linear-gradient(#d9bd7b, transparent);
+  transform-origin: top;
+  animation: voyageScroll 2s ease-in-out infinite;
+}
+
+.voyage-story-content {
+  width: min(100% - 48px, 900px);
+  margin: 0 auto;
+  padding: 40px 0 80px;
+}
+
+.voyage-story-section {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 76px 0 110px;
+}
+
+.voyage-story-section + .voyage-story-section {
+  border-top: 1px solid rgba(217, 189, 123, .2);
+}
+
+.voyage-story-number {
+  position: absolute;
+  top: 56px;
+  right: 0;
+  margin: 0;
+  color: rgba(217, 189, 123, .22);
+  font: 5.5rem Georgia, serif;
+  line-height: 1;
+}
+
+.voyage-story-kicker {
+  margin: 0 0 22px;
+  font-size: .7rem;
+}
+
+.voyage-story-section h2 {
+  position: relative;
+  margin: 0;
+  color: #f2e5c5;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(1.8rem, 4.4vw, 2.65rem);
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: .12em;
+}
+
+.voyage-story-line {
+  width: 58px;
+  height: 1px;
+  margin: 30px 0 34px;
+  background: #d9bd7b;
+}
+
+.voyage-story-section > p:not(.voyage-story-number):not(.voyage-story-kicker) {
+  margin: 0 0 20px;
+  color: rgba(245, 240, 229, .82);
+  font-size: 1rem;
+  line-height: 2.25;
+  letter-spacing: .045em;
+}
+
+.voyage-story-ending {
+  padding: 105px 24px 125px;
+  text-align: center;
+  border-top: 1px solid rgba(217, 189, 123, .2);
+  background: linear-gradient(180deg, transparent, rgba(2, 12, 26, .42));
+}
+
+.voyage-story-ending-title {
+  margin: 22px 0 16px;
+  color: #f2e5c5;
+  font: clamp(2rem, 5vw, 3.4rem) Georgia, "Times New Roman", serif;
+  letter-spacing: .04em;
+}
+
+.voyage-story-ending > p:not(.voyage-story-ending-small):not(.voyage-story-ending-title) {
+  color: rgba(245, 240, 229, .75);
+  letter-spacing: .08em;
+}
+
+.voyage-story-program-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 35px;
+  padding: 15px 28px;
+  border: 1px solid rgba(217, 189, 123, .72);
+  color: #f2e5c5;
+  text-decoration: none;
+  letter-spacing: .12em;
+  transition: background .3s ease, color .3s ease;
+}
+
+.voyage-story-program-link:hover {
+  color: #08172d;
+  background: #d9bd7b;
+}
+
+
+/* =========================================
+   VOYAGE STORY : PROGRAM NAVIGATION
+   ========================================= */
+
+.voyage-story-program-heading {
+  margin: 65px auto 30px;
+}
+
+.voyage-story-program-heading > span {
+  color: #d9bd7b;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: .75rem;
+  letter-spacing: .25em;
+}
+
+.voyage-story-program-heading h2 {
+  margin: 18px 0 12px;
+  color: #f2e5c5;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+  font-weight: 400;
+  letter-spacing: .12em;
+}
+
+.voyage-story-program-heading p {
+  color: rgba(245, 240, 229, .7);
+  font-size: .9rem;
+  letter-spacing: .06em;
+}
+
+.voyage-story-program-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  width: min(900px, 100%);
+  margin: 0 auto;
+}
+
+.voyage-story-program-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+  min-height: 145px;
+  padding: 25px;
+  border: 1px solid rgba(217, 189, 123, .35);
+  background: rgba(8, 26, 50, .48);
+  color: #f2e5c5;
+  text-decoration: none;
+  text-align: left;
+  transition:
+    background .35s ease,
+    border-color .35s ease,
+    transform .35s ease;
+}
+
+.voyage-story-program-card > span:first-child {
+  color: #d9bd7b;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: .72rem;
+  letter-spacing: .2em;
+}
+
+.voyage-story-program-card strong {
+  font-size: 1.25rem;
+  font-weight: 400;
+  letter-spacing: .12em;
+}
+
+.voyage-story-program-arrow {
+  align-self: flex-end;
+  color: #d9bd7b;
+  transition: transform .35s ease;
+}
+
+.voyage-story-program-card:hover {
+  border-color: #d9bd7b;
+  background: rgba(217, 189, 123, .12);
+  transform: translateY(-5px);
+}
+
+.voyage-story-program-card:hover .voyage-story-program-arrow {
+  transform: translateX(5px);
+}
+
+@media (max-width: 600px) {
+  .voyage-story-program-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .voyage-story-program-card {
+    min-height: 105px;
+    padding: 20px;
+  }
+
+  .voyage-story-program-heading {
+    margin-top: 50px;
+  }
+}
+
+
+.voyage-story-ticket {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 5;
+  padding: 13px 20px;
+  border: 1px solid rgba(240, 223, 173, .8);
+  border-radius: 2px;
+  color: #08172d;
+  background: #d9bd7b;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .25);
+  font-size: .85rem;
+  text-decoration: none;
+  letter-spacing: .06em;
+}
+
+.voyage-story-footer {
+  color: rgba(245, 240, 229, .75);
+  background: rgba(3, 13, 27, .82);
+  border-top: 1px solid rgba(217, 189, 123, .22);
+}
+
+.voyage-story-footer .footer-inner {
+  text-align: center;
+}
+
+.voyage-story-footer-school {
+  margin: 18px 0 5px;
+  color: #f2e5c5;
+  letter-spacing: .08em;
+}
+
+.voyage-story-footer-caption {
+  margin: 0 0 24px;
+  font-family: Georgia, serif;
+  letter-spacing: .08em;
+}
+
+.voyage-story-social,
+.voyage-story-footer-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px 28px;
+  margin: 22px 0;
+}
+
+.voyage-story-social a,
+.voyage-story-footer-nav a {
+  color: rgba(245, 240, 229, .78);
+  font-size: .85rem;
+  text-decoration: none;
+}
+
+.voyage-story-social a:hover,
+.voyage-story-footer-nav a:hover {
+  color: #d9bd7b;
+}
+
+.voyage-story-footer small {
+  display: block;
+  margin-top: 30px;
+  opacity: .55;
+}
+
+@keyframes voyageStars {
+  from { opacity: .28; transform: translateY(0); }
+  to { opacity: .62; transform: translateY(-12px); }
+}
+
+@keyframes voyageGlow {
+  from { transform: translate3d(-5%, 0, 0) scale(.92); opacity: .55; }
+  to { transform: translate3d(6%, 8%, 0) scale(1.12); opacity: 1; }
+}
+
+@keyframes voyageLight {
+  from { transform: translateX(-80px) rotate(18deg); opacity: .08; }
+  to { transform: translateX(90px) rotate(18deg); opacity: .24; }
+}
+
+@keyframes voyageWave {
+  from { translate: -2% 0; }
+  to { translate: 2% -14px; }
+}
+
+@keyframes voyageScroll {
+  0%, 100% { transform: scaleY(.55); opacity: .5; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .voyage-story-hero {
+    min-height: 760px;
+    min-height: 88svh;
+    padding: 130px 22px 100px;
+  }
+
+   .voyage-story-hero-logo {
+  width: min(560px, 94vw);
+}
+
+  .voyage-story-hero-lead {
+    line-height: 1.8;
+    letter-spacing: .08em;
+  }
+
+  .voyage-story-content {
+    width: min(100% - 42px, 700px);
+  }
+
+  .voyage-story-section {
+    padding: 66px 0 82px;
+  }
+
+  .voyage-story-number {
+    top: 50px;
+    font-size: 4rem;
+  }
+
+  .voyage-story-section > p:not(.voyage-story-number):not(.voyage-story-kicker) {
+    font-size: .96rem;
+    line-height: 2.05;
+  }
+
+  .voyage-story-ending {
+    padding: 82px 20px 105px;
+  }
+
+  .voyage-story-ticket {
+    right: 12px;
+    bottom: 12px;
+    padding: 11px 15px;
+    font-size: .78rem;
+  }
+
+  .voyage-story-social,
+  .voyage-story-footer-nav {
+    gap: 14px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voyage-story-stars,
+  .voyage-story-glow,
+  .voyage-story-light,
+  .voyage-story-wave,
+  .voyage-story-scroll i {
+    animation: none !important;
+  }
+}
+
+
+/* =========================================
+   VOYAGE JOURNEY BACKGROUND
+   ========================================= */
+
+/* 遠くに広がる水平線 */
+.voyage-story-horizon {
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  top: 48%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(217, 189, 123, .08),
+    rgba(217, 189, 123, .55),
+    rgba(217, 189, 123, .08),
+    transparent
+  );
+  box-shadow: 0 0 24px rgba(217, 189, 123, .2);
+  opacity: .7;
+}
+
+/* 旅の目的地を思わせる遠くの光 */
+.voyage-story-destination {
+  position: absolute;
+  top: 38%;
+  left: 50%;
+  width: 260px;
+  height: 130px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse,
+    rgba(217, 189, 123, .16),
+    rgba(217, 189, 123, .05) 42%,
+    transparent 72%
+  );
+  filter: blur(12px);
+  animation: voyageDestination 12s ease-in-out infinite alternate;
+}
+
+/* 海の向こうへ続く光の航路 */
+.voyage-story-route {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  width: min(70vw, 760px);
+  height: 34%;
+  transform: translateX(-50%);
+  opacity: .45;
+  background: linear-gradient(
+    180deg,
+    rgba(217, 189, 123, .35),
+    rgba(217, 189, 123, .08) 35%,
+    transparent 85%
+  );
+  clip-path: polygon(49.7% 0, 50.3% 0, 100% 100%, 0 100%);
+  animation: voyageRoute 9s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes voyageDestination {
+  from {
+    opacity: .45;
+    transform: translateX(-50%) scale(.9);
+  }
+  to {
+    opacity: .85;
+    transform: translateX(-50%) scale(1.12);
+  }
+}
+
+@keyframes voyageRoute {
+  from {
+    opacity: .25;
+  }
+  to {
+    opacity: .55;
+  }
+}

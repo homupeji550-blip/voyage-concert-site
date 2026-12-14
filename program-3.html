@@ -70,7 +70,7 @@
       <div class="treasure-hero-content">
 
         <p class="treasure-eyebrow">
-          THE 19TH REGULAR CONCERT
+          <span class="concert-edition">第19回定期演奏会</span>
         </p>
 
         <p class="treasure-part">
@@ -250,40 +250,48 @@
     </section>
 
 
-    <!-- 他のプログラムへの移動 -->
-    <section class="treasure-navigation-section">
 
-      <div class="treasure-container">
+<!-- 他のプログラムへの移動 -->
+<section class="treasure-navigation-section">
+  <div class="treasure-container">
+    <p class="treasure-label">CONTINUE YOUR JOURNEY</p>
+    <h2>ほかのステージへ</h2>
 
-        <p class="treasure-label">CONTINUE YOUR JOURNEY</p>
+    <div class="treasure-navigation-links">
 
-        <h2>ほかのステージへ</h2>
+      <!-- 第1部 -->
+      <a href="program-1.html" class="treasure-nav-card">
+        <span>FIRST STAGE</span>
+        <strong>第1部へ</strong>
+        <span class="treasure-nav-arrow">←</span>
+      </a>
 
-        <div class="treasure-navigation-links">
+      <!-- 第2部 -->
+      <a href="program-2.html" class="treasure-nav-card">
+        <span>SECOND STAGE</span>
+        <strong>第2部へ</strong>
+        <span class="treasure-nav-arrow">←</span>
+      </a>
 
-          <a href="program-1.html" class="treasure-nav-card">
-            <span>FIRST STAGE</span>
-            <strong>第1部へ</strong>
-            <span class="treasure-nav-arrow">←</span>
-          </a>
-
-          <a href="program-2.html" class="treasure-nav-card">
-            <span>SECOND STAGE</span>
-            <strong>第2部へ</strong>
-            <span class="treasure-nav-arrow">→</span>
-          </a>
-
-          <a href="program.html" class="treasure-nav-card">
-            <span>PROGRAM</span>
-            <strong>プログラム一覧へ</strong>
-            <span class="treasure-nav-arrow">→</span>
-          </a>
-
-        </div>
-
+      <!-- 第3部：現在のページ -->
+      <div class="treasure-nav-card current-page" aria-current="page">
+        <span>THIRD STAGE</span>
+        <strong>第3部</strong>
+        <span class="treasure-nav-arrow">●</span>
+        <small>現在のページ</small>
       </div>
 
-    </section>
+      <!-- プログラム一覧 -->
+      <a href="program.html" class="treasure-nav-card">
+        <span>PROGRAM</span>
+        <strong>プログラム一覧へ</strong>
+        <span class="treasure-nav-arrow">→</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
 
 
     <!-- 演奏会情報 -->
@@ -355,7 +363,7 @@
     class="footer-logo"
   >
 
-  <p>THE 19TH REGULAR CONCERT</p>
+  <p><span class="concert-edition">第19回定期演奏会</span></p>
 
   <p class="footer-school">
     RITSUMEIKAN MORIYAMA HIGH SCHOOL WIND ORCHESTRA

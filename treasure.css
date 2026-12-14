@@ -1031,3 +1031,79 @@
   }
 }
 
+
+/* =========================================
+   ナビゲーション統一調整
+   第1部・第2部と同じ配置・サイズにする
+   TREASUREの配色は維持
+========================================= */
+
+/* パソコン・タブレット */
+.treasure-program-page .treasure-navigation-links {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.treasure-program-page .treasure-nav-card {
+  min-height: 150px;
+  padding: 38px;
+  justify-content: center;
+  border: 1px solid rgba(218, 174, 94, 0.4);
+  background:
+    linear-gradient(
+      145deg,
+      rgba(218, 174, 94, 0.1),
+      rgba(13, 35, 56, 0.8)
+    );
+}
+
+.treasure-program-page .treasure-nav-card > span:first-child {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.treasure-program-page .treasure-nav-card strong {
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+.treasure-program-page .treasure-nav-card:not(.current-page):hover {
+  transform: translateY(-5px);
+  border-color: #e9bd72;
+  background: rgba(218, 174, 94, 0.12);
+}
+
+.treasure-program-page .treasure-nav-card.current-page {
+  cursor: default;
+}
+
+.treasure-program-page .treasure-nav-card small {
+  margin-top: 5px;
+  font-size: 13px;
+  color: #f4dfad;
+}
+
+/* スマートフォン */
+@media (max-width: 768px) {
+  .treasure-program-page .treasure-navigation-links {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .treasure-program-page .treasure-nav-card {
+    min-height: 130px;
+    padding: 30px 25px;
+  }
+
+  .treasure-program-page .treasure-nav-card strong {
+    font-size: 18px;
+  }
+}
+
+/* 小型スマートフォン */
+@media (max-width: 380px) {
+  .treasure-program-page .treasure-nav-card {
+    padding: 26px 20px;
+  }
+}
+
