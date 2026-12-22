@@ -4,17 +4,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="立命館守山中学・高等学校吹奏楽部 ABOUT">
-  <title>ABOUT | Voyage</title>
+  <meta name="description" content="立命館守山中学・高等学校吹奏楽部 RMBの紹介、沿革、成績・活動について。">
+  <title>RMBについて | 第19回定期演奏会 Voyage</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
 
 <body class="voyage-subpage">
 
   <!-- ヘッダー -->
   <header class="header">
-
     <a href="index.html" class="header-logo">
       <img src="images/school-emblem.png" alt="立命館守山 エンブレム">
       <span>立命館守山中学・高等学校吹奏楽部</span>
@@ -23,327 +21,418 @@
     <nav class="navigation" id="navigation">
       <a href="index.html">ホーム</a>
       <a href="news.html">お知らせ</a>
-      <a href="about.html" class="active">RMBについて</a>
+      <a href="about.html" class="active" aria-current="page">RMBについて</a>
       <a href="program.html">演奏曲目</a>
       <a href="contact.html">お問い合わせ</a>
     </nav>
 
-    <button class="menu-button" id="menuButton" aria-label="メニューを開く">
+    <button
+      class="menu-button"
+      id="menuButton"
+      type="button"
+      aria-label="メニューを開く"
+      aria-controls="navigation"
+      aria-expanded="false"
+    >
       <span></span>
       <span></span>
       <span></span>
     </button>
-
   </header>
-
 
   <main>
 
-    <!-- HERO -->
+    <!-- メインビジュアル -->
     <section class="subpage-hero">
       <div class="subpage-hero-overlay"></div>
 
       <div class="subpage-hero-content">
-        <p class="subpage-eyebrow"><span class="concert-edition">第19回定期演奏会</span></p>
+        <p class="subpage-eyebrow">
+          <span class="concert-edition">第19回定期演奏会</span>
+        </p>
+
         <h1>ABOUT</h1>
-        <p class="subpage-hero-subtitle">OUR HISTORY · OUR ACHIEVEMENTS</p>
+        <p class="subpage-hero-subtitle">OUR HISTORY</p>
         <span class="subpage-hero-line"></span>
         <p class="subpage-hero-japanese">私たちについて</p>
       </div>
     </section>
 
-    <!-- INTRODUCTION -->
+    <!-- RMBの紹介 -->
     <section class="subpage-intro">
       <div class="subpage-container">
-        <p class="subpage-label">INTRODUCTION</p>
+
+        <p class="subpage-label">RMBについて</p>
+
         <h2>立命館守山中学・高等学校吹奏楽部</h2>
 
         <p class="subpage-lead">
           立命館守山中学・高等学校吹奏楽部、通称「RMB」です。<br>
           私たちは創部以来「良い音楽を」をモットーに、<br>
-          コンクールをはじめ、地域イベント、依頼演奏など、<br>
+          コンクールをはじめ、地域イベントや依頼演奏など、<br>
           さまざまな場所で音楽を届けてきました。<br>
-          毎年3月には、私たちRMBにとって1年間の集大成となる<br>
+          毎年3月には、1年間の集大成となる<br>
           定期演奏会を開催しています。
         </p>
 
         <img
           src="images/band-group.jpg"
-          alt="吹奏楽部の集合写真"
+          alt="立命館守山中学・高等学校吹奏楽部の集合写真"
           class="about-main-image"
         >
+
       </div>
     </section>
 
-    <!-- ORIGIN -->
+    <!-- RMBのはじまり -->
     <section class="subpage-content">
       <div class="subpage-container">
 
         <div class="subpage-section-heading">
           <span>OUR ORIGIN</span>
           <h2>RMBのはじまり</h2>
-          <p>私たちは、仲間と「良い音楽」を作るため、日々一生懸命に練習に取り組んでいます。</p>
+          <p>私たちの活動の原点をご紹介します。</p>
         </div>
 
         <div class="about-origin-layout">
+
           <img
             src="images/band-rehearsal.jpg"
-            alt="吹奏楽部の活動風景"
+            alt="吹奏楽部の練習風景"
           >
 
           <div class="about-origin-text">
-            <span class="subpage-label">THE BEGINNING</span>
+
+            <span class="subpage-label">RMBの歩み</span>
 
             <h3>
-              私たちの音楽は、<br>
-              ここから始まった。
+              RMB
+              オリジナルヒストリー
             </h3>
 
             <p>
-              ここに吹奏楽部が発足した理由や、
-              創部当時の先生・生徒の想いを掲載します。
-              当時の写真やエピソードとともに、
-              私たちの活動が始まった背景を紹介します。
+              ここからは、これまでのRMB(中高)の
+              功績や歴史を紹介いたします。
             </p>
 
-            <p class="about-motto">「良い音楽を」</p>
+            <p>
+              20年の歴史を共に見てみましょう。
+              「良い音楽を」<br>
+            </p>
+
           </div>
         </div>
 
       </div>
     </section>
 
-    <!-- HISTORY -->
-    <section class="subpage-intro about-history">
-      <div class="subpage-container">
 
-        <div class="subpage-section-heading">
-          <span>HISTORY</span>
-          <h2>吹奏楽部の沿革</h2>
-          <p>積み重ねてきた時間と、音楽の軌跡。</p>
+
+<!-- 吹奏楽部の沿革 -->
+<section class="subpage-intro about-history">
+  <div class="subpage-container">
+
+    <div class="subpage-section-heading">
+      <span>HISTORY</span>
+      <h2>吹奏楽部の沿革</h2>
+      <p>
+        RMBの歩みと、これまでの活動や大会での成果をご紹介します。
+      </p>
+    </div>
+
+    <div class="about-timeline">
+
+      <!-- 2006年 -->
+      <div class="about-timeline-item">
+        <span class="about-year">2006</span>
+        <div class="about-timeline-content">
+          <div class="about-history-group">
+            <h3>立命館守山吹奏楽部 創部</h3>
+            <p>
+              新たに立命館守山としての音楽が始まりました。<br>
+              「良い音楽を」というモットーを大切に、活動を続けてきました。
+            </p>
+          </div>
         </div>
+      </div>
 
-        <div class="about-timeline">
+      <!-- 2016年 -->
+      <div class="about-timeline-item">
+        <span class="about-year">2016</span>
+        <div class="about-timeline-content">
 
-          <div class="about-timeline-item">
-            <span class="about-year">2006</span>
-            <div>
-              <h3>吹奏楽部 創部</h3>
-              <p>
-                立命館守山高校吹奏楽部の歩みが始まる。
-                「良い音楽を」というモットーを大切に、
-                活動を続けてきました。
-              </p>
-            </div>
+          <div class="about-history-group">
+            <span class="about-history-category senior">高校</span>
+            <h3>第64回 関西吹奏楽コンクール 銀賞</h3>
+            <p>
+              吹奏楽コンクールで初めて関西大会への出場を果たしました。
+            </p>
           </div>
 
-          <div class="about-timeline-item">
-            <span class="about-year">2016</span>
-            <div>
-              <h3>全国大会・関西大会での活躍</h3>
-              <p>
-                全日本アンサンブルコンテストで銅賞、
-                関西吹奏楽コンクールで銀賞を受賞。
-              </p>
-            </div>
-          </div>
-
-          <div class="about-timeline-item">
-            <span class="about-year">2020</span>
-            <div>
-              <h3>全国大会での挑戦</h3>
-              <p>
-                日本管楽合奏コンテスト全国大会で優秀賞を受賞。
-              </p>
-            </div>
-          </div>
-
-          <div class="about-timeline-item">
-            <span class="about-year">2023</span>
-            <div>
-              <h3>海外での招聘演奏</h3>
-              <p>
-                77th Midwest Clinicに招聘され、演奏を行いました。
-              </p>
-            </div>
-          </div>
-
-          <div class="about-timeline-item">
-            <span class="about-year">2024</span>
-            <div>
-              <h3>新たな舞台への挑戦</h3>
-              <p>
-                中部日本吹奏楽コンクール本大会で銀賞を受賞。
-              </p>
-            </div>
-          </div>
-
-          <div class="about-timeline-item">
-            <span class="about-year">2026</span>
-            <div>
-              <h3>新たな歴史を刻む</h3>
-              <p>
-                第76回関西吹奏楽コンクールで銀賞を受賞。
-              </p>
-            </div>
+          <div class="about-history-group">
+            <span class="about-history-category senior">高校</span>
+            <h3>全日本アンサンブルコンテスト 銅賞</h3>
+            <p>
+              打楽器8重奏で初めて全国大会の舞台に立ちました。
+            </p>
           </div>
 
         </div>
       </div>
-    </section>
 
-    <!-- ACHIEVEMENTS -->
+      <!-- 2020年 -->
+      <div class="about-timeline-item">
+        <span class="about-year">2020</span>
+        <div class="about-timeline-content">
+          <div class="about-history-group">
+            <span class="about-history-category senior">高校</span>
+            <h3>日本管楽合奏コンテスト全国大会 優秀賞</h3>
+            <p>
+              管楽合奏コンテストに初めて挑戦し、全国大会で優秀賞を受賞しました。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2022年 -->
+      <div class="about-timeline-item">
+        <span class="about-year">2022</span>
+        <div class="about-timeline-content">
+          <div class="about-history-group">
+            <span class="about-history-category junior">中学</span>
+            <h3>第70回 関西吹奏楽コンクール 銀賞</h3>
+            <p>
+              中学が念願の関西大会出場を果たしました。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2023年 -->
+      <div class="about-timeline-item">
+        <span class="about-year">2023</span>
+        <div class="about-timeline-content">
+          <div class="about-history-group">
+            <span class="about-history-category senior">高校</span>
+            <h3>77th Midwest Clinic 招聘演奏</h3>
+            <p>
+              アメリカ・シカゴを訪れ、招聘演奏を行いました。<br>
+              世界の広さを実感する貴重な経験となりました。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2024年 -->
+      <div class="about-timeline-item">
+        <span class="about-year">2024</span>
+        <div class="about-timeline-content">
+          <div class="about-history-group">
+            <h3>中学・高校ともに初の中部日本吹奏楽コンクール出場</h3>
+            <p>
+              滋賀県大会では、中学・高校ともに金賞・代表・教育長賞を受賞。<br>
+              本大会では、中学が金賞、高校が銀賞を受賞しました。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2025年 -->
+      <div class="about-timeline-item">
+        <span class="about-year">2025</span>
+        <div class="about-timeline-content">
+          <div class="about-history-group">
+            <span class="about-history-category junior">中学</span>
+            <h3>中部日本吹奏楽コンクール本大会 金賞・中日新聞社賞・浜松教育委員会賞</h3>
+            <p>
+              金賞に加え、最高位にあたる浜松教育委員会賞を受賞しました。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2026年 -->
+      <div class="about-timeline-item">
+        <span class="about-year">2026</span>
+        <div class="about-timeline-content">
+          <div class="about-history-group">
+            <span class="about-history-category senior">高校</span>
+            <h3>第74回 関西吹奏楽コンクール 銀賞</h3>
+            <p>
+              高校が創部以来2度目となる関西大会での銀賞を受賞しました。
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- 成績・活動への案内 -->
     <section class="subpage-content">
       <div class="subpage-container">
 
         <div class="subpage-section-heading">
-          <span>ACHIEVEMENTS</span>
+          <span>成績・活動</span>
           <h2>主な成績・活動</h2>
-          <p>これまでの挑戦と、積み重ねてきた成果。</p>
+          <p>
+            中学生・高校生それぞれの大会成績や活動をご覧いただけます。
+          </p>
         </div>
 
-        <div class="about-achievement-list">
+        <div class="about-achievement-links">
 
-          <h3 class="about-achievement-year">2026年度</h3>
-          <div class="about-achievement-card">
-            第69回 中部日本吹奏楽コンクール本大会　銀賞
-          </div>
-          <div class="about-achievement-card">
-            第76回関西吹奏楽コンクール　銀賞
-          </div>
+          <a href="about-junior.html" class="about-achievement-link">
+            <strong>中学生の成績・活動</strong>
+            <span>中学生の大会成績や活動を見る →</span>
+          </a>
 
-          <h3 class="about-achievement-year">2025年度</h3>
-          <div class="about-achievement-card">
-            第69回 中部日本吹奏楽コンクール本大会　金賞
-          </div>
-          <div class="about-achievement-card">
-            第75回関西吹奏楽コンクール　銅賞
-          </div>
-          <div class="about-achievement-card">
-            関西アンサンブルコンクール　銀賞
-          </div>
-          <div class="about-achievement-card">
-            第31回日本管楽合奏コンテスト　優秀賞　ブレーン賞受賞
-          </div>
-
-
-          <h3 class="about-achievement-year">2024年度</h3>
-          <div class="about-achievement-card">
-            第74回 関西吹奏楽コンクール　銅賞
-          </div>
-          <div class="about-achievement-card">
-            第67回 中部日本吹奏楽コンクール本大会　銀賞
-          </div>
-          <div class="about-achievement-card">
-            第53回 滋賀県アンサンブルコンテスト　金賞
-          </div>
-
-          <h3 class="about-achievement-year">2023年度</h3>
-          <div class="about-achievement-card">
-            第73回 関西吹奏楽コンクール　銅賞
-          </div>
-          <div class="about-achievement-card">
-            77th Midwest Clinic　招聘演奏
-          </div>
+          <a href="about-senior.html" class="about-achievement-link">
+            <strong>高校生の成績・活動</strong>
+            <span>高校生の大会成績や活動を見る →</span>
+          </a>
 
         </div>
+
       </div>
-    </section>
 
-    <!-- MOTTO -->
-    <section class="about-final">
+    </section>
+     <!-- モットー -->
+
+     <section class="about-final">
       <div class="subpage-container">
-        <p class="subpage-label">OUR MOTTO</p>
+
+        <p class="subpage-label">私たちのモットー</p>
+
         <h2>「良い音楽を」</h2>
+
         <p>
           私たちRMBの音楽を聴いてくださるすべての方へ。<br>
           これからも心から心へ届く音楽を目指して日々精進してまいります。
         </p>
+
       </div>
     </section>
 
+
+
   </main>
 
+  <!-- チケット予約ボタン -->
+  <a
+    href="https://rmb-e-ticket.homupeji550.workers.dev/"
+    class="floating-ticket-button"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <span class="ticket-button-icon">♬</span>
+    <span>チケット予約はこちら</span>
+    <span class="ticket-button-arrow">→</span>
+  </a>
 
-<!-- FLOATING TICKET BUTTON -->
-<a
-  href="https://rmb-e-ticket.homupeji550.workers.dev/"
-  class="floating-ticket-button"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  <span class="ticket-button-icon">♬</span>
-  <span>チケット予約はこちら</span>
-  <span class="ticket-button-arrow">→</span>
-</a>
+  <!-- フッター -->
+  <footer class="footer">
 
+    <img
+      src="images/voyage-logo.png"
+      alt="Voyage"
+      class="footer-logo"
+    >
 
-  
-<footer class="footer">
-  <img src="images/voyage-logo.png" alt="Voyage" class="footer-logo">
+    <p><span class="concert-edition">第19回定期演奏会</span></p>
 
-  <p><span class="concert-edition">第19回定期演奏会</span></p>
+    <p class="footer-school">
+      RITSUMEIKAN MORIYAMA HIGH SCHOOL WIND ORCHESTRA
+    </p>
 
-  <p class="footer-school">
-    RITSUMEIKAN MORIYAMA HIGH SCHOOL WIND ORCHESTRA
-  </p>
+    <div class="footer-links">
+      <a href="index.html">ホーム</a>
+      <a href="news.html">お知らせ</a>
+      <a href="about.html">RMBについて</a>
+      <a href="program.html">演奏曲目</a>
+      <a href="contact.html">お問い合わせ</a>
+    </div>
 
-  <div class="footer-links">
-    <a href="index.html">HOME</a>
-    <a href="news.html">NEWS</a>
-    <a href="about.html">ABOUT</a>
-    <a href="program.html">PROGRAM</a>
-    <a href="contact.html">CONTACT</a>
-  </div>
+    <!-- SNSリンク -->
+    <div class="footer-social">
 
-  <!-- SNSリンク -->
-  <div class="footer-social">
-    <a href="https://www.instagram.com/ritsumoribrass?avpt=MXd6dWxlbnNjbG1mYQ==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <rect x="3" y="3" width="18" height="18" rx="5"/>
-        <circle cx="12" cy="12" r="4"/>
-        <circle cx="18" cy="6" r="1" class="icon-fill"/>
-      </svg>
-    </a>
+      <a
+        href="https://www.instagram.com/ritsumoribrass?avpt=MXd6dWxlbnNjbG1mYQ=="
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Instagram"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="18" cy="6" r="1" class="icon-fill"/>
+        </svg>
+      </a>
 
-    <a href="https://www.youtube.com/channel/UCBf_e6JWguT19sJskOQdwTQ" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <rect x="2" y="5" width="20" height="14" rx="4"/>
-        <path d="M10 9 L16 12 L10 15 Z" class="icon-fill"/>
-      </svg>
-    </a>
+      <a
+        href="https://www.youtube.com/channel/UCBf_e6JWguT19sJskOQdwTQ"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="YouTube"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2" y="5" width="20" height="14" rx="4"/>
+          <path d="M10 9 L16 12 L10 15 Z" class="icon-fill"/>
+        </svg>
+      </a>
 
-    <a href="https://x.com/ritsumoribrass?s=11" target="_blank" rel="noopener noreferrer" aria-label="X">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M4 3 L20 21 M20 3 L4 21 M3 3 H8 L21 21 H16 Z"/>
-      </svg>
-    </a>
+      <a
+        href="https://x.com/ritsumoribrass?s=11"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="X"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 3 L20 21 M20 3 L4 21 M3 3 H8 L21 21 H16 Z"/>
+        </svg>
+      </a>
 
-    <a href="https://www.tiktok.com/@ritsumori.brass?_r=1&_t=ZS-9BeGPZpPwWN" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M14 3 V15.5 A4.5 4.5 0 1 1 10 11 V15 A1.5 1.5 0 1 0 11 16.5 V3 Z"/>
-        <path d="M14 3 C14 6 16 8 19 8 V12 C17 12 15 11 14 10"/>
-      </svg>
-    </a>
-  </div>
+      <a
+        href="https://www.tiktok.com/@ritsumori.brass?_r=1&_t=ZS-9BeGPZpPwWN"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="TikTok"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M14 3 V15.5 A4.5 4.5 0 1 1 10 11 V15 A1.5 1.5 0 1 0 11 16.5 V3 Z"/>
+          <path d="M14 3 C14 6 16 8 19 8 V12 C17 12 15 11 14 10"/>
+        </svg>
+      </a>
 
-  <small>
-    © 2027 Ritsumeikan Moriyama High School Wind Orchestra.
-  </small>
-</footer>
+    </div>
 
+    <small>
+      © 2027 Ritsumeikan Moriyama High School Wind Orchestra.
+    </small>
+
+  </footer>
+
+  <!-- メニュー・スクロール表示 -->
   <script>
     const menuButton = document.getElementById("menuButton");
     const navigation = document.getElementById("navigation");
 
     menuButton.addEventListener("click", () => {
-      menuButton.classList.toggle("menu-open");
-      navigation.classList.toggle("navigation-open");
+      const isOpen = menuButton.classList.toggle("menu-open");
+
+      navigation.classList.toggle("navigation-open", isOpen);
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+      menuButton.setAttribute(
+        "aria-label",
+        isOpen ? "メニューを閉じる" : "メニューを開く"
+      );
     });
 
     document.addEventListener("DOMContentLoaded", () => {
       const elements = document.querySelectorAll(
-        ".about-timeline-item, .about-achievement-card, .about-origin-layout"
+        ".about-timeline-item, .about-origin-layout"
       );
 
       const observer = new IntersectionObserver((entries, observer) => {

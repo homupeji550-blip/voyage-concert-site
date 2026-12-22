@@ -1296,21 +1296,7 @@ button {
   }
 }
 
-/* 驛｢譎渉�･郢晢ｽ｣驛｢謨鳴驛｢譎｢�ｽ�ｼ驍ｵ�ｺ�ｽ�ｮ髣厄ｽｴ陷･�ｲ�ｽ�ｽ�ｽ�ｮ鬮ｫ�ｱ�ｽ�ｿ髫ｰ�ｨ�ｽ�ｴ */
-.header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
 
-.header-logo {
-  flex-shrink: 0;
-}
-
-.navigation {
-  margin-left: auto;
-  justify-content: flex-end;
-}
 
 /* ========================================
    HOME驛｢譎擾ｽ｣�ｹ�ｽ�ｽ驛｢�ｧ�ｽ�ｸ鬮ｴ謇假ｽｽ�ｽ髯ｷ莨夲ｽｿ�ｽ驛｢譎｢�ｿ�ｽ邵ｺ蛟｡�ｹ�ｧ�ｽ�､驛｢譎｢�ｽ�ｳ
@@ -1425,24 +1411,6 @@ button {
 }
 
 
-/* ========================================
-   驛｢譎渉�･郢晢ｽ｣驛｢謨鳴驛｢譎｢�ｽ�ｼ驍ｵ�ｺ�ｽ�ｮ鬯ｩ貅ｷ隱ｿ�ｽ�ｽ�ｽ�ｮ
-======================================== */
-
-.header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.header-logo {
-  flex-shrink: 0;
-}
-
-.navigation {
-  margin-left: auto;
-  justify-content: flex-end;
-}
 
 
 /* ========================================
@@ -3930,5 +3898,308 @@ body :is(input, select, textarea) {
   .program-stage-visual {
     height: 220px;
     min-height: 220px;
+  }
+}
+
+
+/* =====================================
+   ABOUT ACHIEVEMENT : BACK LINK
+===================================== */
+
+.about-achievement-back {
+  text-align: center;
+  margin-top: 65px;
+}
+
+.about-achievement-back a {
+  display: inline-block;
+  color: #d9bd7b;
+  text-decoration: none;
+  font-size: 16px;
+  letter-spacing: 0.08em;
+  padding: 14px 30px;
+  border: 1px solid rgba(217, 189, 123, 0.45);
+  background: rgba(255, 255, 255, 0.035);
+  transition: all 0.3s ease;
+}
+
+.about-achievement-back a:hover {
+  color: #08172d;
+  background: #d9bd7b;
+  border-color: #d9bd7b;
+}
+
+@media (max-width: 700px) {
+  .about-achievement-back {
+    margin-top: 45px;
+  }
+
+  .about-achievement-back a {
+    font-size: 15px;
+    padding: 13px 24px;
+  }
+}
+
+/* =====================================
+   ABOUT : ACHIEVEMENT PAGE LINKS
+===================================== */
+
+.about-achievement-links {
+  max-width: 850px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.about-achievement-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 190px;
+  padding: 32px;
+  color: #f8f7f2;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(217, 189, 123, 0.35);
+  transition: background 0.3s ease, border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.about-achievement-link:hover {
+  background: rgba(217, 189, 123, 0.1);
+  border-color: #d9bd7b;
+  transform: translateY(-4px);
+}
+
+.about-achievement-link strong {
+  font-size: 23px;
+  font-weight: normal;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.about-achievement-link span {
+  color: #d9bd7b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+  .about-achievement-links {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .about-achievement-link {
+    min-height: 145px;
+    padding: 25px;
+  }
+
+  .about-achievement-link strong {
+    font-size: 21px;
+  }
+
+  .about-achievement-link span {
+    font-size: 14px;
+  }
+}
+
+
+/* =========================================
+   ABOUT : ACHIEVEMENT PAGE IMPROVEMENT
+   中学生・高校生 成績ページ共通
+========================================= */
+
+/* 年度ごとのまとまり */
+.about-achievement-list {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.about-achievement-group {
+  margin-bottom: 48px;
+}
+
+.about-achievement-group + .about-achievement-group {
+  margin-top: 52px;
+}
+
+/* 年度見出し */
+.about-achievement-year {
+  color: #d9bd7b;
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: normal;
+  letter-spacing: 0.06em;
+  margin: 0 0 22px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(217, 189, 123, 0.45);
+}
+
+/* 成績カード */
+.about-achievement-card {
+  display: flex;
+  align-items: center;
+  min-height: 68px;
+  padding: 20px 28px;
+  margin-bottom: 13px;
+
+  color: rgba(248, 247, 242, 0.92);
+  font-size: 16px;
+  line-height: 1.9;
+
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(217, 189, 123, 0.25);
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* カードにマウスを合わせたとき */
+@media (hover: hover) {
+  .about-achievement-card:hover {
+    background: rgba(217, 189, 123, 0.08);
+    border-color: rgba(217, 189, 123, 0.65);
+    transform: translateX(4px);
+  }
+}
+
+/* 戻るボタン */
+.about-achievement-back {
+  margin-top: 70px;
+}
+
+.about-achievement-back a {
+  min-width: 240px;
+  text-align: center;
+  line-height: 1.8;
+}
+
+/* モットー */
+.about-final .subpage-label {
+  color: #d9bd7b;
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  margin-bottom: 20px;
+}
+
+.about-final h2 {
+  margin: 0 0 28px;
+}
+
+.about-final p {
+  font-size: 15px;
+  line-height: 2.5;
+}
+
+/* スマートフォン */
+@media (max-width: 700px) {
+
+  .about-achievement-group {
+    margin-bottom: 38px;
+  }
+
+  .about-achievement-group + .about-achievement-group {
+    margin-top: 42px;
+  }
+
+  .about-achievement-year {
+    font-size: 25px;
+    margin-bottom: 17px;
+    padding-bottom: 11px;
+  }
+
+  .about-achievement-card {
+    min-height: 60px;
+    padding: 17px 19px;
+    margin-bottom: 11px;
+    font-size: 15px;
+    line-height: 1.9;
+  }
+
+  .about-achievement-back {
+    margin-top: 48px;
+  }
+
+  .about-achievement-back a {
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .about-final {
+    padding: 90px 20px;
+  }
+
+  .about-final p {
+    font-size: 14px;
+    line-height: 2.3;
+  }
+
+}
+
+
+/* =========================================
+   ABOUT : HISTORY
+   中学生・高校生の沿革表示
+========================================= */
+
+.about-timeline-content {
+  width: 100%;
+}
+
+.about-history-group {
+  padding: 18px 22px;
+  margin-bottom: 14px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(217, 189, 123, 0.22);
+}
+
+.about-history-category {
+  display: inline-block;
+  padding: 5px 13px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+
+.about-history-category.junior {
+  color: #b9d5ed;
+  border: 1px solid rgba(185, 213, 237, 0.5);
+}
+
+.about-history-category.senior {
+  color: #d9bd7b;
+  border: 1px solid rgba(217, 189, 123, 0.5);
+}
+
+.about-history-group h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  color: #f8f7f2;
+}
+
+.about-history-group p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 2;
+  color: rgba(248, 247, 242, 0.85);
+}
+
+@media (max-width: 700px) {
+  .about-history-group {
+    padding: 16px;
+  }
+
+  .about-history-group h3 {
+    font-size: 16px;
+  }
+
+  .about-history-group p {
+    font-size: 14px;
+    line-height: 2;
   }
 }
