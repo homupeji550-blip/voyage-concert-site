@@ -4,15 +4,16 @@
 ================================= */
 
 .contact-form-container {
-  width: min(850px, 88%);
+  width: min(780px, 88%);
   margin: 0 auto;
-  padding: 40px 0 110px;
+  padding: 55px 0 110px;
+  box-sizing: border-box;
 }
 
 .contact-form-intro {
   text-align: center;
   color: var(--gray);
-  margin-bottom: 45px;
+  margin-bottom: 42px;
   font-size: 14px;
   line-height: 2;
 }
@@ -24,20 +25,24 @@
 
 .optional-label {
   display: inline-block;
-  margin-left: 8px;
-  padding: 2px 9px;
-  border: 1px solid var(--line);
+  margin-left: 10px;
+  padding: 3px 10px;
+  border: 1px solid rgba(217, 189, 123, 0.35);
   border-radius: 3px;
   color: var(--gold-light);
   font-size: 11px;
   font-weight: normal;
+  letter-spacing: 0.05em;
 }
 
+/* FORM PANEL */
+
 .voyage-contact-form {
-  background: rgba(255, 255, 255, 0.025);
-  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(217, 189, 123, 0.22);
   border-radius: 8px;
-  padding: 45px;
+  padding: 48px 52px;
+  box-sizing: border-box;
 }
 
 .form-group {
@@ -47,9 +52,10 @@
 .form-label {
   display: block;
   color: var(--gold-light);
-  font-size: 15px;
-  font-weight: bold;
-  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin-bottom: 13px;
 }
 
 .name-fields {
@@ -58,33 +64,43 @@
   gap: 15px;
 }
 
+/* INPUTS */
+
 .voyage-contact-form input[type="text"],
 .voyage-contact-form input[type="email"],
 .voyage-contact-form select,
 .voyage-contact-form textarea {
+  display: block;
   width: 100%;
   box-sizing: border-box;
-  padding: 14px 16px;
-  background: rgba(255, 255, 255, 0.07);
-  border: 1px solid rgba(217, 189, 123, 0.35);
-  border-radius: 4px;
+  padding: 15px 17px;
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(217, 189, 123, 0.3);
+  border-radius: 5px;
   color: var(--white);
   font-family: inherit;
   font-size: 14px;
+  line-height: 1.6;
   outline: none;
-  transition: border-color 0.3s, background 0.3s;
+  transition:
+    border-color 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
-.voyage-contact-form input:focus,
+.voyage-contact-form input[type="text"]:focus,
+.voyage-contact-form input[type="email"]:focus,
 .voyage-contact-form select:focus,
 .voyage-contact-form textarea:focus {
   border-color: var(--gold);
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.085);
+  box-shadow: 0 0 0 3px rgba(217, 189, 123, 0.09);
 }
 
 .voyage-contact-form input::placeholder,
 .voyage-contact-form textarea::placeholder {
-  color: #aab4c1;
+  color: #9da9b8;
+  opacity: 1;
 }
 
 .voyage-contact-form select {
@@ -97,22 +113,25 @@
 }
 
 .voyage-contact-form textarea {
+  min-height: 190px;
   resize: vertical;
-  line-height: 1.8;
+  line-height: 1.9;
 }
+
+/* FILE ATTACHMENTS */
 
 .file-description {
   color: var(--gray);
   font-size: 12px;
   line-height: 1.9;
-  margin: -3px 0 18px;
+  margin: -2px 0 18px;
 }
 
 .file-input-group {
-  margin-top: 14px;
-  padding: 16px;
-  background: rgba(255, 255, 255, 0.035);
-  border: 1px solid rgba(217, 189, 123, 0.2);
+  margin-top: 12px;
+  padding: 17px 19px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(217, 189, 123, 0.18);
   border-radius: 5px;
 }
 
@@ -120,20 +139,35 @@
   display: block;
   color: var(--white);
   font-size: 13px;
-  margin-bottom: 10px;
+  margin-bottom: 11px;
 }
 
 .voyage-contact-form input[type="file"] {
+  display: block;
   width: 100%;
   color: var(--gray);
   font-family: inherit;
   font-size: 12px;
 }
 
+.voyage-contact-form input[type="file"]::file-selector-button {
+  margin-right: 12px;
+  padding: 8px 14px;
+  border: 1px solid rgba(217, 189, 123, 0.45);
+  border-radius: 3px;
+  background: rgba(217, 189, 123, 0.1);
+  color: var(--gold-light);
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* PRIVACY */
+
 .privacy-box {
-  margin: 35px 0;
-  padding: 20px;
-  border: 1px solid rgba(217, 189, 123, 0.25);
+  margin: 38px 0 0;
+  padding: 20px 22px;
+  border: 1px solid rgba(217, 189, 123, 0.22);
   border-radius: 5px;
   background: rgba(255, 255, 255, 0.025);
 }
@@ -141,47 +175,58 @@
 .privacy-box label {
   display: flex;
   align-items: flex-start;
-  gap: 10px;
+  gap: 11px;
   color: var(--gray);
   font-size: 13px;
-  line-height: 1.8;
+  line-height: 1.9;
+  cursor: pointer;
 }
 
-.privacy-box input {
-  margin-top: 5px;
+.privacy-box input[type="checkbox"] {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  margin: 5px 0 0;
   accent-color: var(--gold);
+  cursor: pointer;
 }
 
 .hidden-field {
   display: none;
 }
 
+/* SUBMIT */
+
 .form-submit-area {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 22px;
-  margin-top: 40px;
+  margin-top: 42px;
 }
 
 .form-submit-button {
   width: min(320px, 100%);
   padding: 17px 30px;
-  background: linear-gradient(135deg, #d9bd7b, #a8894e);
+  background: linear-gradient(135deg, #e4cf98, #b99a5c);
   border: 1px solid var(--gold-light);
-  border-radius: 3px;
+  border-radius: 4px;
   color: #08172d;
   font-family: inherit;
   font-size: 15px;
-  font-weight: bold;
+  font-weight: 600;
   letter-spacing: 0.15em;
   cursor: pointer;
-  transition: opacity 0.3s, transform 0.3s;
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .form-submit-button:hover {
-  opacity: 0.85;
+  opacity: 0.9;
   transform: translateY(-2px);
+  box-shadow: 0 5px 18px rgba(217, 189, 123, 0.18);
 }
 
 .form-back-link {
@@ -189,35 +234,12 @@
   font-size: 12px;
   text-decoration: none;
   border-bottom: 1px solid var(--line);
-  padding-bottom: 3px;
+  padding-bottom: 4px;
+  transition: color 0.25s ease;
 }
 
 .form-back-link:hover {
   color: var(--gold-light);
-}
-
-@media (max-width: 600px) {
-  .contact-form-container {
-    width: 90%;
-    padding: 25px 0 75px;
-  }
-
-  .voyage-contact-form {
-    padding: 25px 18px;
-  }
-
-  .name-fields {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-
-  .form-group {
-    margin-bottom: 26px;
-  }
-
-  .privacy-box {
-    padding: 15px;
-  }
 }
 
 /* =================================
@@ -300,7 +322,68 @@
   margin-top: 65px;
 }
 
+/* =================================
+   RESPONSIVE
+================================= */
+
 @media (max-width: 600px) {
+
+  .contact-form-container {
+    width: 90%;
+    padding: 30px 0 75px;
+  }
+
+  .contact-form-intro {
+    font-size: 13px;
+    margin-bottom: 30px;
+  }
+
+  .voyage-contact-form {
+    padding: 28px 20px;
+  }
+
+  .form-group {
+    margin-bottom: 27px;
+  }
+
+  .form-label {
+    font-size: 13px;
+    margin-bottom: 11px;
+  }
+
+  .name-fields {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .voyage-contact-form input[type="text"],
+  .voyage-contact-form input[type="email"],
+  .voyage-contact-form select,
+  .voyage-contact-form textarea {
+    padding: 13px 14px;
+    font-size: 14px;
+  }
+
+  .voyage-contact-form textarea {
+    min-height: 165px;
+  }
+
+  .file-input-group {
+    padding: 14px;
+  }
+
+  .privacy-box {
+    padding: 16px;
+  }
+
+  .form-submit-area {
+    margin-top: 32px;
+  }
+
+  .form-submit-button {
+    padding: 16px 20px;
+  }
+
   .thanks-container {
     min-height: 480px;
     padding: 70px 0;

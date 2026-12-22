@@ -300,6 +300,14 @@ button {
   margin-top: 10px;
 }
 
+.hero-subtitle-japanese {
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--gold-light);
+  margin: 18px 0 0;
+}
+
 .hero-line {
   width: 65px;
   height: 1px;
@@ -507,6 +515,14 @@ button {
   letter-spacing: 0.18em;
   color: #c1cad5;
   margin-top: 10px;
+}
+
+.countdown-unit-japanese {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--gold-light);
+  margin-top: 5px;
 }
 
 .countdown-colon {
@@ -1052,6 +1068,12 @@ button {
     letter-spacing: 0.25em;
   }
 
+  .hero-subtitle-japanese {
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  margin-top: 15px;
+}
+
   .event-date {
     font-size: 22px;
   }
@@ -1119,6 +1141,12 @@ button {
     font-size: 7px;
     letter-spacing: 0.08em;
   }
+
+  .countdown-unit-japanese {
+  font-size: 9px;
+  letter-spacing: 0.05em;
+  margin-top: 4px;
+}
 
   .countdown-colon {
     font-size: 23px;
@@ -3673,11 +3701,63 @@ body :is(input, select, textarea) {
   font-size: 1rem;
 }
 
+.ticket-section .ticket-reservation-more {
+  justify-content: center;
+  margin-top: 45px;
+}
+
 .ticket-reservation-link {
-  display: inline-flex;
+  position: relative;
+  display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 7px;
+
+  width: min(340px, 90%);
+  min-height: 100px;
+  padding: 18px 45px 18px 25px;
+
+  background: var(--gold);
+  color: var(--navy);
+  border: 1px solid var(--gold-light);
+
+  font-family: "Noto Serif JP", "Yu Mincho", serif;
+  text-decoration: none;
+  letter-spacing: 0.08em;
+
+  transition: all 0.3s ease;
+}
+.ticket-reservation-en {
+  font-family: Georgia, serif;
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  font-weight: normal;
+}
+
+.ticket-reservation-ja {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+}
+
+.ticket-reservation-arrow {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 23px;
+}
+
+.ticket-reservation-link:hover {
+  background: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+.ticket-performance-japanese {
+  color: var(--gold-light);
+  font-size: 1.05rem;
+  margin-top: 8px;
 }
 
 @media (max-width: 600px) {
@@ -3699,6 +3779,20 @@ body :is(input, select, textarea) {
   .ticket-performance p {
     font-size: 0.95rem;
   }
+
+  .ticket-reservation-link {
+  width: 95%;
+  min-height: 90px;
+}
+
+.ticket-reservation-en {
+  font-size: 8px;
+}
+
+.ticket-reservation-ja {
+  font-size: 18px;
+}
+
 }
 
 
@@ -4198,8 +4292,130 @@ body :is(input, select, textarea) {
     font-size: 16px;
   }
 
-  .about-history-group p {
+    .about-history-group p {
     font-size: 14px;
     line-height: 2;
   }
+}
+
+/* =========================================
+  /* =========================================
+   ABOUT HISTORY : JUNIOR / SENIOR LAYOUT
+========================================= */
+
+.about-timeline {
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* 中央の縦ライン */
+.about-timeline::before {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* 年ごとのブロック */
+.about-timeline-item {
+  display: block;
+  position: relative;
+  padding: 0 0 65px;
+}
+
+/* 年号 */
+.about-year {
+  display: block;
+  position: relative;
+  z-index: 1;
+  width: fit-content;
+  margin: 0 auto 22px;
+  padding: 0 15px;
+  background: #08172d;
+  text-align: center;
+}
+
+/* 中央の丸 */
+.about-timeline-item::before {
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* 実績カードの左右配置 */
+.about-timeline-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+/* 中学は左側 */
+.about-history-group:has(.about-history-category.junior) {
+  grid-column: 1;
+}
+
+/* 高校は右側 */
+.about-history-group:has(.about-history-category.senior) {
+  grid-column: 2;
+}
+
+/* 中高共通の実績は両側に広げる */
+.about-history-group.shared {
+  grid-column: 1 / -1;
+}
+
+/* スマートフォン */
+@media (max-width: 700px) {
+
+  .about-timeline {
+    padding-left: 25px;
+  }
+
+  .about-timeline::before {
+    left: 8px;
+    transform: none;
+  }
+
+  .about-timeline-item {
+    padding: 0 0 45px 0;
+  }
+
+  .about-timeline-item::before {
+    left: 3px;
+    transform: none;
+  }
+
+  .about-year {
+    margin: 0 0 18px;
+    padding: 0;
+    background: transparent;
+    text-align: left;
+  }
+
+  .about-timeline-content {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .about-history-group:has(.about-history-category.junior),
+  .about-history-group:has(.about-history-category.senior),
+  .about-history-group.shared {
+    grid-column: 1;
+  }
+}
+
+/* 年号と中央ラインの重なりを修正 */
+.about-timeline::before {
+  z-index: 0;
+}
+
+.about-timeline-item::before {
+  z-index: 0;
+}
+
+.about-year {
+  position: relative;
+  z-index: 3;
+  background: #08172d;
+  padding: 4px 18px;
 }
