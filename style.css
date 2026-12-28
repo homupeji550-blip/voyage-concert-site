@@ -4523,3 +4523,26 @@ body :is(input, select, textarea) {
   text-wrap: wrap;
   word-break: normal;
 }
+
+/* タブレット幅：メニューが画面からはみ出さないように間隔を詰める */
+@media (min-width: 769px) and (max-width: 1080px) {
+  .header {
+    padding: 0 3%;
+    gap: 16px;
+  }
+
+  .header-logo,
+  .header-logo span {
+    font-size: 14px;
+    letter-spacing: 0.03em;
+  }
+
+  .navigation {
+    gap: clamp(12px, 5vw - 26px, 26px);
+  }
+
+  .navigation a {
+    font-size: 14px;
+    letter-spacing: 0.05em;
+  }
+}
