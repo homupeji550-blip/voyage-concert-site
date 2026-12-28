@@ -1,9 +1,11 @@
 /* =========================================
-   お問い合わせフォームの受信・メール送信
+   お問い合わせフォームの受信
+   - 内容を確認し、Google Apps Script 経由で部のGmailへ届ける
+     （スクリプト本体は google-apps-script/contact.gs）
    - /api/contact だけを処理し、他は通常のページ表示に任せる
    - 秘密情報は Cloudflare の Secrets で管理する
-       RESEND_API_KEY … Resend の APIキー（ホームページ専用）
-       CONTACT_TO     … 受信先メールアドレス
+       CONTACT_SCRIPT_URL   … Google Apps Script のウェブアプリURL
+       CONTACT_SCRIPT_TOKEN … スクリプトの初期設定で表示される合言葉
 ========================================= */
 
 const MAX_FILE_SIZE = 8 * 1024 * 1024;
@@ -46,8 +48,8 @@ async function handleContact(request, env, url) {
     return reply(403, SEND_ERROR);
   }
 
-  if (!env.RESEND_API_KEY || !env.CONTACT_TO || !env.CONTACT_FROM) {
-    console.error("メール送信の設定が不足しています。");
+  if (!env.CONTACT_SCRIPT_URL || !env.CONTACT_SCRIPT_TOKEN) {
+    console.error("お問い合わせ送信の設定が不足しています。");
     return reply(503, SEND_ERROR);
   }
 
@@ -113,45 +115,32 @@ async function handleContact(request, env, url) {
     return reply(413, "添付ファイルの合計サイズが8MBを超えています。");
   }
 
-  const mail = {
-    from: env.CONTACT_FROM,
-    to: [env.CONTACT_TO],
-    reply_to: email,
-    subject: `【Voyage お問い合わせ】${category}（${lastName} ${firstName} 様）`,
-    text: [
-      "ホームページのお問い合わせフォームから送信がありました。",
-      "このメールに返信すると、お問い合わせされた方へ届きます。",
-      "",
-      `お名前：${lastName} ${firstName}`,
-      `メールアドレス：${email}`,
-      `お問い合わせの種類：${category}`,
-      `添付ファイル：${files.length ? files.map((file) => oneLine(file.name)).join("、") : "なし"}`,
-      "",
-      "――― お問い合わせ内容 ―――",
-      message
-    ].join("\n")
-  };
-
-  if (files.length) {
-    mail.attachments = await Promise.all(
+  const contact = {
+    token: env.CONTACT_SCRIPT_TOKEN,
+    name: `${lastName} ${firstName}`,
+    email,
+    category,
+    message,
+    files: await Promise.all(
       files.map(async (file) => ({
-        filename: oneLine(file.name),
+        name: oneLine(file.name),
+        type: file.type || "application/octet-stream",
         content: Buffer.from(await file.arrayBuffer()).toString("base64")
       }))
-    );
-  }
+    )
+  };
 
-  const response = await fetch("https://api.resend.com/emails", {
+  const response = await fetch(env.CONTACT_SCRIPT_URL, {
     method: "POST",
-    headers: {
-      Authorization: `Bearer ${env.RESEND_API_KEY}`,
-      "Content-Type": "application/json"
-    },
-    body: JSON.stringify(mail)
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(contact)
   });
 
-  if (!response.ok) {
-    console.error("Resend送信エラー:", response.status, await response.text());
+  // スクリプト側のエラーはHTMLで返ることがあるため、中身で成否を判断する
+  const result = await response.json().catch(() => null);
+
+  if (!response.ok || !result?.ok) {
+    console.error("Google送信エラー:", response.status, result?.error || "応答を読み取れません");
     return reply(502, SEND_ERROR);
   }
 

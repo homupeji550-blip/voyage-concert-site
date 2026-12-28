@@ -8,11 +8,6 @@
     "directory": "./",
     "binding": "ASSETS"
   },
-  // お問い合わせメールの送信元（Resendの共用アドレス）
-  // 届く先は、Resendアカウントの登録メールアドレスだけに限られる
-  "vars": {
-    "CONTACT_FROM": "Voyage お問い合わせ <onboarding@resend.dev>"
-  },
   // 同じ接続元からの送信は1分間に5回まで
   "ratelimits": [
     {
