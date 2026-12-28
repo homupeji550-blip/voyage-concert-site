@@ -3,3 +3,15 @@
 src
 wrangler.jsonc
 google-apps-script
+.DS_Store
+/admin.html
+/admin-dashboard.html
+/js/admin.js
+/js/admin-*.js
+/js/forgot-password.js
+/js/reset-password.js
+/admin/backup
+/supabase
+/voyage-update-backup-*
+/style-before-cleanup.css
+*.broken-backup
