@@ -28,11 +28,9 @@ function createNewsItem(item) {
   const linkArea = document.createElement("a");
   linkArea.className = "news-item-link";
 
-  // リンク先が設定されていればそのページへ移動
-  // 設定されていなければニュース詳細ページへ移動
-  linkArea.href = item.link_url
-    ? item.link_url
-    : `news-detail.html?id=${encodeURIComponent(item.id)}`;
+  // まずニュース詳細ページで本文を読んでもらう
+  // リンク先は、詳細ページの「詳しくはこちら」から移動する
+  linkArea.href = `news-detail.html?id=${encodeURIComponent(item.id)}`;
 
   // タイトル
   const title = document.createElement("span");

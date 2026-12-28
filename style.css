@@ -3,7 +3,7 @@
 ======================================== */
 
 /* 第19回定期演奏会 表記用フォント */
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@500&family=Great+Vibes&family=Milonga&family=Noto+Serif+JP:wght@600;700;800&display=swap');
 
 
 :root {
@@ -2800,72 +2800,9 @@ button {
 }
 
 .space-feature-card {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
   background: rgba(255, 255, 255, 0.035);
   border: 1px solid rgba(167, 192, 245, 0.2);
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
-}
-
-.space-feature-visual {
-  min-height: 360px;
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  padding-bottom: 35px;
-  background:
-    radial-gradient(circle at 50% 45%, rgba(82, 120, 210, 0.3), transparent 45%),
-    linear-gradient(145deg, #111f48, #070d20);
-}
-
-.space-feature-visual > span {
-  position: relative;
-  z-index: 4;
-  font-family: Georgia, serif;
-  font-size: 12px;
-  letter-spacing: 5px;
-  color: #d7e1ff;
-}
-
-.space-feature-glow {
-  position: absolute;
-  width: 260px;
-  height: 260px;
-  top: 40px;
-  left: 50%;
-  transform: translateX(-50%);
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(125, 166, 255, 0.35), transparent 70%);
-  filter: blur(15px);
-}
-
-.space-feature-planet {
-  position: absolute;
-  width: 145px;
-  height: 145px;
-  top: 75px;
-  left: 50%;
-  transform: translateX(-50%);
-  border-radius: 50%;
-  background:
-    radial-gradient(circle at 30% 30%, #c8d9ff, #6078ae 45%, #18294e 80%);
-  box-shadow:
-    0 0 35px rgba(112, 157, 255, 0.35),
-    inset -20px -15px 30px rgba(0, 0, 0, 0.5);
-}
-
-.space-feature-ring {
-  position: absolute;
-  width: 240px;
-  height: 65px;
-  top: 120px;
-  left: 50%;
-  transform: translateX(-50%) rotate(-20deg);
-  border: 2px solid rgba(197, 214, 255, 0.55);
-  border-radius: 50%;
-  box-shadow: 0 0 15px rgba(150, 184, 255, 0.2);
 }
 
 .space-feature-content {
@@ -3066,14 +3003,6 @@ button {
   .space-intro-text {
     font-size: 13px;
     letter-spacing: 1px;
-  }
-
-  .space-feature-card {
-    grid-template-columns: 1fr;
-  }
-
-  .space-feature-visual {
-    min-height: 300px;
   }
 
   .space-feature-content {
@@ -3541,7 +3470,6 @@ body :is(input, select, textarea) {
 .space-label,
 .space-scroll,
 .space-feature-number,
-.space-feature-visual > span,
 .space-nav-card > span:first-child {
   font-size: 13px;
 }
@@ -4410,20 +4338,37 @@ body :is(input, select, textarea) {
    第1部：曲目カードの読みやすさ
 ======================================== */
 
-.space-feature-card {
-  grid-template-columns: 2fr 3fr;
-}
-
 .space-feature-card + .space-feature-card {
   margin-top: 45px;
 }
 
-/* 解説が長いときも、左の画像が一緒についてくる */
+/* 写真は、登録されているときだけカードの上に大きく出す */
 .space-feature-visual {
-  position: sticky;
-  top: 76px;
-  align-self: start;
-  min-height: 420px;
+  overflow: hidden;
+}
+
+.space-feature-visual img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  object-fit: cover;
+}
+
+.space-feature-content {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.space-feature-content .space-heading-line {
+  margin: 25px auto 40px;
+}
+
+.space-feature-number,
+.space-feature-content h3,
+.space-song-title,
+.space-song-item .space-feature-composer {
+  text-align: center;
 }
 
 .space-song-item + .space-song-item {
@@ -4460,14 +4405,8 @@ body :is(input, select, textarea) {
 }
 
 @media (max-width: 768px) {
-  .space-feature-card {
-    grid-template-columns: 1fr;
-  }
-
-  .space-feature-visual {
-    position: relative;
-    top: auto;
-    min-height: 300px;
+  .space-feature-visual img {
+    aspect-ratio: 16 / 10;
   }
 
   .space-song-title {
@@ -4546,4 +4485,112 @@ body :is(input, select, textarea) {
     font-size: 14px;
     letter-spacing: 0.05em;
   }
+}
+
+/* ========================================
+   英語の大見出し：Voyageロゴに合わせた銀色の書体
+======================================== */
+
+.subpage-hero h1,
+.program-main-content h1,
+body .contact-heading h1,
+main .section-title {
+  font-family: "Cinzel", Georgia, serif;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: #eef2f6;
+}
+
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .subpage-hero h1,
+  .program-main-content h1,
+  body .contact-heading h1,
+  main .section-title {
+    background: linear-gradient(175deg, #ffffff 25%, #c3cedb 48%, #ffffff 60%, #aebccd 85%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+.subpage-hero h1,
+.program-main-content h1 {
+  line-height: 1.15;
+  filter: drop-shadow(0 3px 12px rgba(4, 12, 26, 0.55));
+}
+
+/* ロゴの下を流れる、星の付いた曲線 */
+.subpage-hero h1::after,
+.program-main-content h1::after {
+  content: "";
+  display: block;
+  width: min(4.2em, 82vw);
+  aspect-ratio: 400 / 44;
+  margin: 0.05em auto 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 44'%3E%3Cpath d='M4 10C60 46 128 36 196 23S292 27 326 27S376 17 396 14C378 20 354 31 326 30S262 20 198 26S62 50 4 10Z' fill='%23dfe6ee'/%3E%3Cpath d='M322 12L325 25L337 28.500L325 32L322 44L319 32L307 28.500L319 25Z' fill='%23fff'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.program-main-line {
+  display: none;
+}
+
+.program-main-content {
+  padding-bottom: 130px;
+}
+
+.program-scroll,
+.space-scroll,
+.remember-scroll {
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .countdown-section .section-title {
+    font-size: min(42px, 9.6vw);
+  }
+}
+
+/* ========================================
+   第1部〜第3部の題字：それぞれの世界観に合わせた書体
+======================================== */
+
+/* 第1部：指揮の軌跡のような、星明かりの筆記体 */
+.space-hero .space-hero-content h1 {
+  padding: 0.12em 0.2em 0.1em;
+  font-family: "Great Vibes", Georgia, serif;
+  font-size: clamp(82px, 14vw, 178px);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.15;
+  color: #eef3ff;
+  background: linear-gradient(170deg, #ffffff 30%, #bccdf8 62%, #ffffff 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 0 22px rgba(150, 180, 255, 0.55));
+}
+
+/* 第2部：マリーゴールド色の、ラテン音楽のような書体 */
+.remember-hero .remember-hero-content h1 {
+  font-family: "Milonga", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  color: #ffd28a;
+  background: linear-gradient(175deg, #fff0c4 20%, #ffc45e 55%, #f08a4b 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 4px 22px rgba(240, 138, 75, 0.35));
+}
+
+/* 第3部：宝の地図のような、飾りのある金色の書体 */
+.treasure-hero .treasure-hero-content h1 {
+  font-family: "Cinzel Decorative", Georgia, serif;
+  font-size: clamp(2.7rem, 10.5vw, 8.4rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
 }

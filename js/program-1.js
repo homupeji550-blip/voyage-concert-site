@@ -55,52 +55,24 @@ async function loadProgram() {
     const card = document.createElement("div");
     card.className = "space-feature-card";
 
-    // 左側の画像エリア
-    const visual = document.createElement("div");
-    visual.className = "space-feature-visual";
-
-    visual.style.overflow = "hidden";
-
-    // グループ内で最初に画像が登録されている曲目を探す
+    // グループ内で最初に画像が登録されている曲目の写真を、カードの上に表示する
+    // 画像がない場合は、写真の枠を作らない
     const imageItem = items.find(item => item.image_url);
 
     if (imageItem) {
+      const visual = document.createElement("div");
+      visual.className = "space-feature-visual";
+
       const image = document.createElement("img");
-
       image.src = imageItem.image_url;
-      image.alt = imageItem.show_title
-        ? imageItem.title
-        : "演奏プログラムの画像";
-
-      image.style.position = "absolute";
-      image.style.inset = "0";
-      image.style.width = "100%";
-      image.style.height = "100%";
-      image.style.objectFit = "cover";
+      image.alt = `${group.heading}の写真`;
+      image.loading = "lazy";
 
       visual.append(image);
-
-    } else {
-      // 画像がない場合は惑星デザイン
-      const glow = document.createElement("div");
-      glow.className = "space-feature-glow";
-
-      const planet = document.createElement("div");
-      planet.className = "space-feature-planet";
-
-      const ring = document.createElement("div");
-      ring.className = "space-feature-ring";
-
-      visual.append(glow, planet, ring);
+      card.append(visual);
     }
 
-    const visualLabel = document.createElement("span");
-    visualLabel.textContent = group.english;
-    visualLabel.style.zIndex = "2";
-
-    visual.append(visualLabel);
-
-    // 右側の曲目情報
+    // 曲目情報
     const content = document.createElement("div");
     content.className = "space-feature-content";
 
@@ -153,7 +125,7 @@ async function loadProgram() {
       content.append(itemArea);
     });
 
-    card.append(visual, content);
+    card.append(content);
     programList.append(card);
   });
 }

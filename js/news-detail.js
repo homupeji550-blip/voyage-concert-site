@@ -9,6 +9,18 @@ function formatDate(date) {
   return `${parts[0]}.${parts[1]}.${parts[2]}`;
 }
 
+// リンク先を確認する（http / https 以外は表示しない）
+function getSafeUrl(value) {
+  if (!value) return null;
+
+  try {
+    const url = new URL(value, window.location.href);
+    return ["http:", "https:"].includes(url.protocol) ? url : null;
+  } catch {
+    return null;
+  }
+}
+
 // URLから記事IDを取得する
 const params = new URLSearchParams(window.location.search);
 const newsId = params.get("id");
@@ -32,7 +44,7 @@ async function loadNewsDetail() {
   // Supabaseから該当する記事を取得
   const { data, error } = await supabase
     .from("news")
-    .select("title, body, category, published_at, image_url")
+    .select("title, body, category, published_at, image_url, link_url")
     .eq("id", newsId)
     .eq("status", "published")
     .maybeSingle();
@@ -99,6 +111,23 @@ async function loadNewsDetail() {
     elements.push(image);
   }
 
+  // リンク先（本文と写真の後に「詳しくはこちら」を表示）
+  const linkUrl = getSafeUrl(data.link_url);
+
+  if (linkUrl) {
+    const link = document.createElement("a");
+    link.className = "news-detail-link";
+    link.href = linkUrl.href;
+    link.textContent = "詳しくはこちら →";
+
+    // ほかのサイトへのリンクは新しいタブで開く
+    if (linkUrl.origin !== window.location.origin) {
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+    }
+
+    elements.push(link);
+  }
 
   // 詳細ページに表示
   content.replaceChildren(...elements);
