@@ -172,6 +172,31 @@
   background: rgba(255, 255, 255, 0.025);
 }
 
+.privacy-text {
+  margin-bottom: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(217, 189, 123, 0.18);
+  color: var(--gray);
+}
+
+.privacy-text h2 {
+  margin: 0 0 10px;
+  color: var(--gold-light);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.privacy-text p {
+  margin: 0 0 8px;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.privacy-text p:last-child {
+  margin-bottom: 0;
+}
+
 .privacy-box label {
   display: flex;
   align-items: flex-start;
