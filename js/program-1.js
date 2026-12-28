@@ -8,17 +8,17 @@ const groups = [
   {
     name: "高校",
     english: "HIGH SCHOOL",
-    heading: "高校の演奏"
+    heading: "高校生による演奏"
   },
   {
     name: "中学",
     english: "JUNIOR HIGH SCHOOL",
-    heading: "中学の演奏"
+    heading: "中学生による演奏"
   },
   {
     name: "中高合同",
     english: "JOINT PERFORMANCE",
-    heading: "中高合同の演奏"
+    heading: "中高生による演奏"
   }
 ];
 
@@ -59,7 +59,6 @@ async function loadProgram() {
     const visual = document.createElement("div");
     visual.className = "space-feature-visual";
 
-    visual.style.position = "relative";
     visual.style.overflow = "hidden";
 
     // グループ内で最初に画像が登録されている曲目を探す
@@ -122,6 +121,14 @@ async function loadProgram() {
       const itemArea = document.createElement("div");
       itemArea.className = "space-song-item";
 
+      const title = document.createElement("h4");
+      title.className = "space-song-title";
+      title.textContent = item.show_title
+        ? item.title
+        : "曲目非公開";
+
+      itemArea.append(title);
+
       if (item.composer) {
         const composer = document.createElement("p");
         composer.className = "space-feature-composer";
@@ -136,15 +143,9 @@ async function loadProgram() {
         itemArea.append(arranger);
       }
 
-      const title = document.createElement("h4");
-      title.textContent = item.show_title
-        ? item.title
-        : "曲目非公開";
-
-      itemArea.append(title);
-
       if (item.description) {
         const description = document.createElement("p");
+        description.className = "space-song-description";
         description.textContent = item.description;
         itemArea.append(description);
       }

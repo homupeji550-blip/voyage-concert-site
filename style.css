@@ -4405,3 +4405,121 @@ body :is(input, select, textarea) {
   background: #08172d;
   padding: 4px 18px;
 }
+
+/* ========================================
+   第1部：曲目カードの読みやすさ
+======================================== */
+
+.space-feature-card {
+  grid-template-columns: 2fr 3fr;
+}
+
+.space-feature-card + .space-feature-card {
+  margin-top: 45px;
+}
+
+/* 解説が長いときも、左の画像が一緒についてくる */
+.space-feature-visual {
+  position: sticky;
+  top: 76px;
+  align-self: start;
+  min-height: 420px;
+}
+
+.space-song-item + .space-song-item {
+  margin-top: 45px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(167, 192, 245, 0.2);
+}
+
+.space-song-title {
+  margin: 0 0 10px;
+  color: #f0dfad;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: 0.08em;
+}
+
+.space-song-item .space-feature-composer {
+  margin: 0;
+  color: #b7c6e8;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* 管理画面で入力した改行をそのまま表示する */
+.space-song-description {
+  margin: 24px 0 0;
+  color: #dde3f0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 2.1;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+  .space-feature-card {
+    grid-template-columns: 1fr;
+  }
+
+  .space-feature-visual {
+    position: relative;
+    top: auto;
+    min-height: 300px;
+  }
+
+  .space-song-title {
+    font-size: 22px;
+  }
+
+  .space-song-description {
+    font-size: 15px;
+  }
+}
+
+/* ========================================
+   お知らせ：タイトルと「詳しく見る」を分ける
+======================================== */
+
+.news-item-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.news-read-more {
+  flex-shrink: 0;
+  color: var(--gold);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .news-item .news-item-link {
+    grid-column: 1 / -1;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .news-item .news-read-more {
+    align-self: flex-end;
+  }
+}
+
+/* 演奏曲目ページ：文末の1〜2文字だけが次の行に落ちるのを防ぐ */
+.program-stage-description,
+[class^="space-"] :is(h2, h3, p),
+[class^="remember-"] :is(h2, p),
+[class^="treasure-"] :is(h2, h3, p, strong) {
+  text-wrap: balance;
+  word-break: auto-phrase;
+}
+
+.space-song-item .space-song-description {
+  text-wrap: wrap;
+  word-break: normal;
+}

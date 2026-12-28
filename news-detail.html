@@ -22,6 +22,7 @@
     }
 
     .news-detail-header {
+      margin-top: 50px;
       margin-bottom: 35px;
       padding-bottom: 30px;
       border-bottom: 1px solid rgba(216, 189, 123, 0.3);
@@ -29,15 +30,17 @@
 
     .news-detail-date {
       color: #c5cede;
-      font-size: 13px;
+      font-size: 15px;
       letter-spacing: 0.12em;
       margin-bottom: 15px;
     }
 
     .news-detail-category {
       display: inline-block;
+      padding: 4px 12px;
+      border: 1px solid rgba(216, 189, 123, 0.4);
       color: #d8bd7b;
-      font-size: 11px;
+      font-size: 13px;
       letter-spacing: 0.15em;
       margin-bottom: 18px;
     }
@@ -87,7 +90,7 @@
   <header class="header">
 <a href="index.html" class="header-logo">
   <img src="images/school-emblem.png" alt="立命館守山 エンブレム">
-  <span>立命館守山中学・高等学校吹奏楽部</span>
+  <span>立命館守山中学校・高等学校吹奏楽部</span>
 </a>
 
     <nav class="navigation">
@@ -97,6 +100,12 @@
       <a href="program.html">演奏曲目</a>
       <a href="contact.html">お問い合わせ</a>
     </nav>
+
+    <button class="menu-button" id="menuButton" aria-label="メニューを開く">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
 
   </header>
 
@@ -158,6 +167,24 @@
     </small>
 
   </footer>
+
+<script>
+  // スマートフォン用メニュー
+  const menuButton = document.getElementById("menuButton");
+  const navigation = document.querySelector(".navigation");
+
+  menuButton.addEventListener("click", () => {
+    navigation.classList.toggle("navigation-open");
+    menuButton.classList.toggle("menu-open");
+  });
+
+  document.querySelectorAll(".navigation a").forEach(link => {
+    link.addEventListener("click", () => {
+      navigation.classList.remove("navigation-open");
+      menuButton.classList.remove("menu-open");
+    });
+  });
+</script>
 
   <script type="module" src="js/news-detail.js"></script>
 
