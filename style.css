@@ -4510,7 +4510,8 @@ body :is(input, select, textarea) {
   }
 }
 
-/* 演奏曲目ページ：文末の1〜2文字だけが次の行に落ちるのを防ぐ */
+/* 演奏曲目・RMBについて：文末の1〜2文字だけが次の行に落ちるのを防ぐ */
+.subpage-intro :is(h2, .subpage-lead),
 .program-stage-description,
 [class^="space-"] :is(h2, h3, p),
 [class^="remember-"] :is(h2, p),
