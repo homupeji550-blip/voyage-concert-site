@@ -4341,27 +4341,20 @@ body :is(input, select, textarea) {
   z-index: 2;
 }
 
-/* 実績カードの左右配置 */
+/* 実績カードは1列で表示 */
 .about-timeline-content {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 14px;
-  align-items: start;
+  max-width: 760px;
+  margin: 0 auto;
 }
 
-/* 中学は左側 */
-.about-history-group:has(.about-history-category.junior) {
-  grid-column: 1;
-}
-
-/* 高校は右側 */
-.about-history-group:has(.about-history-category.senior) {
-  grid-column: 2;
-}
-
-/* 中高共通の実績は両側に広げる */
-.about-history-group.shared {
-  grid-column: 1 / -1;
+/* 中央の縦ラインがカードの文字に重ならないようにする */
+.about-history-group {
+  position: relative;
+  z-index: 1;
+  background: #132136;
 }
 
 /* スマートフォン */
@@ -4393,14 +4386,7 @@ body :is(input, select, textarea) {
   }
 
   .about-timeline-content {
-    grid-template-columns: 1fr;
     gap: 12px;
-  }
-
-  .about-history-group:has(.about-history-category.junior),
-  .about-history-group:has(.about-history-category.senior),
-  .about-history-group.shared {
-    grid-column: 1;
   }
 }
 

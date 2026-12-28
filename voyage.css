@@ -99,7 +99,6 @@
   animation: voyageWave 23s ease-in-out infinite alternate-reverse;
 }
 
-.voyage-story-header,
 .voyage-story-main,
 .voyage-story-footer {
   position: relative;

@@ -63,8 +63,8 @@
         <p class="voyage-story-kicker">A JOURNEY BEGINS</p>
         <h2>Voyage<br>-言葉に込めた想い-</h2>
         <div class="voyage-story-line"></div>
-        <p>「Voyage」とは、フランス語で「旅」「航海」意味する言葉です。</p>
-        <p>航海は、未知なる正解への期待とともに私たちに多くの経験と輝きを与えてくれます。
+        <p>「Voyage」とは、フランス語で「旅」「航海」を意味する言葉です。</p>
+        <p>航海は、未知なる世界への期待とともに私たちに多くの経験と輝きを与えてくれます。
           しかしその道のりは決して平坦ではなく、時には過酷な試練も立ちはだかります。
           それでも仲間と手を取り合い、壁を乗り越え磨き上げた音楽だからこそ、最高のステージが待っています。</p>
         <p>音楽もまた、同じです。数々の困難を乗り越え、心を一つにして磨き上げた音楽だからこそ、
@@ -78,7 +78,7 @@
         <h2>「RMB」という大きな船</h2>
         <div class="voyage-story-line"></div>
         <p>音楽は一人だけでは完成しません。</p>
-        <p>中学1年生から高校3年製まで一人一人が異なる年齢、個性、役割、思いを持っています。
+        <p>中学1年生から高校3年生まで一人一人が異なる年齢、個性、役割、思いを持っています。
           互いに理解しあってこそ、より良い音楽を作り上げることができる。私たちはそう信じています。
         </p>
         <p>RMBの同級生、後輩、先輩さらには、顧問の先生方、家族、支えてきてくださった方々、見にきてくださったお客さんなど、
@@ -99,7 +99,7 @@
     </div>
 
 <section class="voyage-story-ending">
-  <p class="voyage-story-ending-small">THE 19TH REGULAR CONCERT</p>
+  <p class="voyage-story-ending-small">第19回定期演奏会</p>
   <p class="voyage-story-ending-title">La vie est un Voyage.</br>
   〜人生は旅である〜</p>
   <p>壮大な音楽の旅を私たちの演奏でお楽しみください。</p>
@@ -226,15 +226,15 @@
 
     if (menuButton && navigation) {
       menuButton.addEventListener("click", () => {
-        const isOpen = navigation.classList.toggle("active");
-        menuButton.classList.toggle("active", isOpen);
+        const isOpen = navigation.classList.toggle("navigation-open");
+        menuButton.classList.toggle("menu-open", isOpen);
         menuButton.setAttribute("aria-expanded", String(isOpen));
       });
 
       navigation.querySelectorAll("a").forEach((link) => {
         link.addEventListener("click", () => {
-          navigation.classList.remove("active");
-          menuButton.classList.remove("active");
+          navigation.classList.remove("navigation-open");
+          menuButton.classList.remove("menu-open");
           menuButton.setAttribute("aria-expanded", "false");
         });
       });
