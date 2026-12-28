@@ -59,20 +59,16 @@
     <form
       name="voyage-contact"
       method="POST"
-     action="/contact-thanks.html"
-      data-netlify="true"
-      netlify-honeypot="bot-field"
+      action="/api/contact"
       enctype="multipart/form-data"
       class="voyage-contact-form"
     >
-
-      <input type="hidden" name="form-name" value="voyage-contact">
 
       <!-- スパム対策 -->
       <p class="hidden-field">
         <label>
           この欄には入力しないでください：
-          <input name="bot-field">
+          <input name="bot-field" tabindex="-1" autocomplete="off">
         </label>
       </p>
 
@@ -209,6 +205,8 @@
 
       <!-- 送信 -->
       <div class="form-submit-area">
+        <p class="form-error" id="formError" role="alert" hidden></p>
+
         <button type="submit" class="form-submit-button">
           送信する
         </button>

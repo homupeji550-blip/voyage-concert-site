@@ -229,6 +229,28 @@
   box-shadow: 0 5px 18px rgba(217, 189, 123, 0.18);
 }
 
+.form-submit-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+  transform: none;
+}
+
+.form-error {
+  width: 100%;
+  margin: 0;
+  padding: 14px 18px;
+  border: 1px solid #d98d75;
+  border-radius: 5px;
+  color: #f3c4b5;
+  font-size: 14px;
+  line-height: 1.8;
+  box-sizing: border-box;
+}
+
+.form-error[hidden] {
+  display: none;
+}
+
 .form-back-link {
   color: var(--gray);
   font-size: 12px;

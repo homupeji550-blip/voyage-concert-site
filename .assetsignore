@@ -1,2 +1,4 @@
 .git
 **/.git
+src
+wrangler.jsonc
