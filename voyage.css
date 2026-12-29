@@ -47,7 +47,6 @@
   top: 8%;
   border-radius: 50%;
   background: radial-gradient(ellipse, rgba(207, 177, 112, .13), transparent 68%);
-  filter: blur(18px);
   animation: voyageGlow 14s ease-in-out infinite alternate;
 }
 
@@ -577,7 +576,6 @@
     rgba(217, 189, 123, .05) 42%,
     transparent 72%
   );
-  filter: blur(12px);
   animation: voyageDestination 12s ease-in-out infinite alternate;
 }
 

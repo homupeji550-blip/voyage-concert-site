@@ -3,7 +3,7 @@
 ======================================== */
 
 /* 第19回定期演奏会 表記用フォント */
-@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@500&family=Great+Vibes&family=Milonga&family=Noto+Serif+JP:wght@600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@500&family=Great+Vibes&family=Milonga&display=swap');
 
 
 :root {
@@ -178,9 +178,8 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: rgba(8, 23, 45, 0.94);
+  background: var(--navy);
   border-bottom: 1px solid var(--line);
-  backdrop-filter: blur(12px);
 }
 
 .header-logo {
@@ -3598,7 +3597,7 @@ body :is(input, select, textarea) {
   color: var(--navy);
   border: 1px solid var(--gold-light);
 
-  font-family: "Noto Serif JP", "Yu Mincho", serif;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
   text-decoration: none;
   letter-spacing: 0.08em;
 
@@ -3728,7 +3727,7 @@ body :is(input, select, textarea) {
 ======================================== */
 
 .concert-edition {
-  font-family: "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", serif !important;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif !important;
   font-weight: 700 !important;
   letter-spacing: 0.12em !important;
   line-height: 1.8;
