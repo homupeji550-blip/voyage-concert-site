@@ -133,7 +133,7 @@ async function loadNewsDetail() {
   content.replaceChildren(...elements);
 
   // ブラウザのタブに表示されるタイトルも変更
-  document.title = `${data.title} | お知らせ | 第19回定期演奏会 Voyage`;
+  document.title = `${data.title} | お知らせ | 立命館守山 吹奏楽部 第19回定期演奏会 Voyage`;
 }
 
 // 実行
