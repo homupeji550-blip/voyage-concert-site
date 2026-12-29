@@ -133,7 +133,7 @@ async function loadNewsDetail() {
   content.replaceChildren(...elements);
 
   // ブラウザのタブに表示されるタイトルも変更
-  document.title = `${data.title} | NEWS | Voyage`;
+  document.title = `${data.title} | お知らせ | 第19回定期演奏会 Voyage`;
 }
 
 // 実行

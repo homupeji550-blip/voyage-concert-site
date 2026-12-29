@@ -351,13 +351,6 @@ button {
   min-width: 190px;
 }
 
-.performance-label {
-  font-family: Georgia, serif;
-  font-size: 10px;
-  letter-spacing: 0.2em;
-  color: var(--gold);
-}
-
 .performance-name {
   font-size: 13px;
   margin-top: 5px;
@@ -507,14 +500,6 @@ button {
   line-height: 1.2;
   color: var(--gold-light);
   font-variant-numeric: tabular-nums;
-}
-
-.countdown-unit {
-  font-family: Georgia, serif;
-  font-size: 9px;
-  letter-spacing: 0.18em;
-  color: #c1cad5;
-  margin-top: 10px;
 }
 
 .countdown-unit-japanese {
@@ -776,13 +761,6 @@ button {
   opacity: 0.8;
 }
 
-.program-part {
-  font-family: Georgia, serif;
-  font-size: 10px;
-  letter-spacing: 0.2em;
-  color: var(--gold);
-}
-
 .program-item h3 {
   font-size: 20px;
   font-weight: 400;
@@ -935,7 +913,6 @@ button {
 }
 
 .footer-school {
-  font-size: 8px !important;
   color: #9eacbd !important;
   margin-top: 8px;
 }
@@ -1091,11 +1068,6 @@ button {
     min-width: 125px;
   }
 
-  .performance-label {
-    font-size: 8px;
-    letter-spacing: 0.1em;
-  }
-
   .performance-time {
     font-size: 30px;
   }
@@ -1135,11 +1107,6 @@ button {
 
   .countdown-number {
     font-size: clamp(25px, 7vw, 40px);
-  }
-
-  .countdown-unit {
-    font-size: 7px;
-    letter-spacing: 0.08em;
   }
 
   .countdown-unit-japanese {
@@ -1874,8 +1841,9 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 35px;
-  width: 190px;
+  gap: 20px;
+  width: 240px;
+  white-space: nowrap;
   padding: 13px 15px;
   margin-top: 30px;
   border: 1px solid rgba(217, 189, 123, 0.65);
@@ -2097,11 +2065,6 @@ button {
 
   .program-stage-description {
     font-size: 12px;
-  }
-
-  .program-detail-link {
-    width: 100%;
-    max-width: 230px;
   }
 
   .program-event-section {
@@ -2812,13 +2775,6 @@ button {
   padding: 55px 45px;
 }
 
-.space-feature-number {
-  font-size: 10px;
-  letter-spacing: 4px;
-  color: #9db7ed;
-  margin-bottom: 20px;
-}
-
 .space-feature-content h3 {
   font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
   font-size: 32px;
@@ -3123,7 +3079,6 @@ body :is(
   .news-category,
   .news-text,
   .about-small-title,
-  .program-part,
   .program-status,
   .contact-message,
   .contact-note,
@@ -3315,10 +3270,8 @@ body :is(input, select, textarea) {
   font-size: 16px;
 }
 
-.performance-label,
 .concert-summary span,
 .about-small-title,
-.program-part,
 .program-status {
   font-size: 13px;
 }
@@ -3469,7 +3422,6 @@ body :is(input, select, textarea) {
 .space-part,
 .space-label,
 .space-scroll,
-.space-feature-number,
 .space-nav-card > span:first-child {
   font-size: 13px;
 }
@@ -3487,10 +3439,6 @@ body :is(input, select, textarea) {
 }
 
 /* 繝輔ャ繧ｿ繝ｼ */
-.footer-school {
-  font-size: 11px !important;
-}
-
 .footer-links a {
   font-size: 13px;
 }
@@ -3656,13 +3604,6 @@ body :is(input, select, textarea) {
 
   transition: all 0.3s ease;
 }
-.ticket-reservation-en {
-  font-family: Georgia, serif;
-  font-size: 9px;
-  letter-spacing: 0.16em;
-  font-weight: normal;
-}
-
 .ticket-reservation-ja {
   font-size: 20px;
   font-weight: bold;
@@ -3711,10 +3652,6 @@ body :is(input, select, textarea) {
   .ticket-reservation-link {
   width: 95%;
   min-height: 90px;
-}
-
-.ticket-reservation-en {
-  font-size: 8px;
 }
 
 .ticket-reservation-ja {
@@ -4364,7 +4301,6 @@ body :is(input, select, textarea) {
   margin: 25px auto 40px;
 }
 
-.space-feature-number,
 .space-feature-content h3,
 .space-song-title,
 .space-song-item .space-feature-composer {
@@ -4697,5 +4633,66 @@ main .section-title {
 @media (max-width: 768px) {
   .photo-slides {
     aspect-ratio: 4 / 3;
+  }
+}
+
+/* 読みやすさ：小さな日本語の文字を、ご高齢の方にも読める大きさにそろえる */
+body :is(
+  .hero-eyebrow, .scroll-link, .map-link-area a, .view-more,
+  .section-label, .subpage-label, .program-intro-en,
+  .subpage-section-heading > span, .subpage-back a, .news-detail-back,
+  .news-read-more, .program-scroll, .program-stage-en,
+  .program-voyage-label, .program-voyage-link span, .program-voyage-text,
+  .program-detail-link span, .program-status, .program-home-link,
+  .space-scroll, .space-label, .space-nav-card > span:first-child,
+  .treasure-label, .treasure-scroll,
+  .treasure-nav-card > span:first-child, .treasure-secret > span,
+  .voyage-story-eyebrow, .voyage-story-kicker, .voyage-story-scroll span,
+  .voyage-story-program-card > span:first-child,
+  .voyage-story-program-heading > :is(span, p), .voyage-story-ending-small,
+  .thanks-home-button, .thanks-message, .form-back-link,
+  .contact-form-intro, .form-label, .privacy-text h2, .faq-answer,
+  .about-final .subpage-container > p
+) {
+  font-size: 16px;
+  letter-spacing: 0.08em;
+}
+
+body :is(
+  .footer .footer-school, .footer small, .concert-edition,
+  .optional-label, .thanks-note, .file-description, .contact-notice,
+  .file-input-group label, .privacy-text p, .privacy-box label,
+  .about-history-category, .about-history-group p,
+  .about-achievement-link span, .program-stage-heading > p:last-child,
+  .program-event-times span, .photo-slides-note
+), .current-page small {
+  font-size: 15px;
+  letter-spacing: 0.04em;
+}
+
+body :is(.section-japanese, .contact-heading p, .performance-name, .ticket-performance-japanese, .program-event-times p, .countdown-unit-japanese, .hero-subtitle-japanese, .treasure-japanese) {
+  font-size: 18px;
+  letter-spacing: 0.1em;
+}
+
+body :is(.space-part, .remember-part, .treasure-part) {
+  font-size: 22px;
+  letter-spacing: 0.15em;
+}
+
+body :is(.performance-time, .event-date, .program-event-date) span {
+  font-size: 16px;
+  letter-spacing: 0;
+}
+
+.footer small, .voyage-story-hero p, .thanks-message, .thanks-note, .thanks-container h1 {
+  text-wrap: balance;
+  word-break: auto-phrase;
+}
+
+@media (min-width: 1200px) {
+  body .navigation a {
+    font-size: 16px;
+    letter-spacing: 0.1em;
   }
 }

@@ -4,7 +4,7 @@ import { supabase } from "./supabase.js";
 const faqContainer = document.getElementById("faq-container");
 
 async function loadFaqs() {
-  faqContainer.textContent = "FAQを読み込んでいます...";
+  faqContainer.textContent = "よくあるご質問を読み込んでいます...";
 
   const { data, error } = await supabase
     .from("faq_items")
@@ -15,14 +15,14 @@ async function loadFaqs() {
 
   if (error) {
     console.error("FAQ読み込みエラー:", error);
-    faqContainer.textContent = "FAQを読み込めませんでした。";
+    faqContainer.textContent = "よくあるご質問を読み込めませんでした。";
     return;
   }
 
   faqContainer.replaceChildren();
 
   if (!data || data.length === 0) {
-    faqContainer.textContent = "現在、公開中のFAQはありません。";
+    faqContainer.textContent = "現在、公開中のよくあるご質問はありません。";
     return;
   }
 

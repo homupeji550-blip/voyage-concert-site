@@ -494,11 +494,10 @@
 /* 蟆上＆縺上↑繧翫ｄ縺吶＞陬懷勧繝�く繧ｹ繝� */
 .remember-program-page .remember-label,
 .remember-program-page .remember-eyebrow,
-.remember-program-page .remember-part,
 .remember-program-page .remember-message,
 .remember-program-page .remember-scroll,
 .remember-program-page .remember-nav-card > span:first-child {
-  font-size: 0.9rem;
+  font-size: 1rem;
   line-height: 1.8;
 }
 
@@ -530,11 +529,10 @@
 @media (max-width: 768px) {
   .remember-program-page .remember-label,
   .remember-program-page .remember-eyebrow,
-  .remember-program-page .remember-part,
   .remember-program-page .remember-message,
   .remember-program-page .remember-scroll,
   .remember-program-page .remember-nav-card > span:first-child {
-    font-size: 0.85rem;
+    font-size: 1rem;
   }
 
   .remember-program-page .remember-intro-text,

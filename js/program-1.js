@@ -7,17 +7,14 @@ const programList = document.getElementById("space-program-list");
 const groups = [
   {
     name: "高校",
-    english: "HIGH SCHOOL",
     heading: "高校生による演奏"
   },
   {
     name: "中学",
-    english: "JUNIOR HIGH SCHOOL",
     heading: "中学生による演奏"
   },
   {
     name: "中高合同",
-    english: "JOINT PERFORMANCE",
     heading: "中高生による演奏"
   }
 ];
@@ -76,17 +73,13 @@ async function loadProgram() {
     const content = document.createElement("div");
     content.className = "space-feature-content";
 
-    const number = document.createElement("p");
-    number.className = "space-feature-number";
-    number.textContent = group.english;
-
     const heading = document.createElement("h3");
     heading.textContent = group.heading;
 
     const line = document.createElement("div");
     line.className = "space-heading-line";
 
-    content.append(number, heading, line);
+    content.append(heading, line);
 
     // 登録された曲目を表示
     items.forEach(item => {

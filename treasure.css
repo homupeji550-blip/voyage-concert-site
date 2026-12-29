@@ -821,7 +821,7 @@
 }
 
 .treasure-nav-card span:first-child {
-  font-size: 13px;
+  font-size: 16px;
 }
 
 .treasure-nav-card strong {
@@ -896,7 +896,7 @@
 }
 
 .treasure-program-page .treasure-nav-card > span:first-child {
-  font-size: 13px;
+  font-size: 16px;
   line-height: 1.8;
 }
 
@@ -917,7 +917,7 @@
 
 .treasure-program-page .treasure-nav-card small {
   margin-top: 5px;
-  font-size: 13px;
+  font-size: 15px;
   color: #f4dfad;
 }
 
