@@ -140,20 +140,14 @@
           音楽の旅は、最終章へ
         </h2>
 
-        <div class="treasure-world-visual">
-
-          <div class="treasure-chest-decoration">
-            <span class="treasure-gem gem-one"></span>
-            <span class="treasure-gem gem-two"></span>
-            <span class="treasure-gem gem-three"></span>
-            <span class="treasure-gem gem-four"></span>
-            <span class="treasure-gem gem-five"></span>
-          </div>
-
-          <div class="treasure-world-caption">
-            <span>ADVENTURE · DISCOVERY · TREASURE</span>
-          </div>
-
+        <!-- 写真を増やすときは <img> の行を追加する（自動で切り替わる） -->
+        <div class="photo-slides">
+          <img class="is-current" src="images/stage3-1.jpg" alt="青い光の中、横一列に並んで演奏する部員たち" loading="lazy" style="object-position: 50% 60%">
+          <img src="images/stage3-2.jpg" alt="客席の上から見た、隊形を組んで演奏するステージ" loading="lazy" style="object-position: 50% 75%">
+          <img src="images/stage3-3.jpg" alt="まばゆい光を背に、全員で楽器を構えるステージ" loading="lazy" style="object-position: 50% 60%">
+          <img src="images/stage3-4.jpg" alt="紙テープが舞う中で演奏するフィナーレ" loading="lazy" style="object-position: 50% 100%">
+          <img src="images/stage3-5.jpg" alt="赤と紫の照明に包まれた、全員でのフィナーレ" loading="lazy" style="object-position: 50% 85%">
+          <span class="photo-slides-note">過去のステージより</span>
         </div>
 
         <div class="treasure-world-text">
@@ -428,6 +422,8 @@
       });
     });
   </script>
+
+<script type="module" src="js/photo-slides.js"></script>
 
 </body>
 </html>

@@ -4594,3 +4594,108 @@ main .section-title {
   letter-spacing: 0.02em;
   line-height: 1.3;
 }
+
+/* 写真の切り替え（第2部・第3部） */
+.photo-slides {
+  position: relative;
+  aspect-ratio: 21 / 9;
+  overflow: hidden;
+  background: var(--navy);
+  border: 1px solid rgba(217, 189, 123, 0.3);
+}
+
+.photo-slides img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 65%;
+  opacity: 0;
+}
+
+.photo-slides .is-previous {
+  opacity: 1;
+}
+
+.photo-slides .is-current {
+  z-index: 1;
+  opacity: 1;
+}
+
+.photo-slides.is-changing .is-current {
+  animation: photo-slides-fade 1.4s ease;
+}
+
+@keyframes photo-slides-fade {
+  from { opacity: 0; }
+}
+
+.photo-slides-note,
+.photo-slides-controls {
+  position: absolute;
+  z-index: 2;
+  background: rgba(8, 23, 45, 0.7);
+  border-radius: 999px;
+}
+
+.photo-slides-note {
+  top: 12px;
+  left: 12px;
+  padding: 4px 14px;
+  color: var(--white);
+  font-size: 13px;
+}
+
+.photo-slides-controls {
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  padding: 0 6px;
+}
+
+.photo-slides-controls button {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 32px;
+  padding: 0;
+  color: var(--white);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.photo-slides-dot::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+}
+
+.photo-slides-dot[aria-current="true"]::before {
+  background: var(--gold);
+  border-color: var(--gold);
+}
+
+.photo-slides-toggle::before {
+  content: "";
+  width: 9px;
+  height: 11px;
+  border: solid currentColor;
+  border-width: 0 3px;
+}
+
+.photo-slides-toggle.is-paused::before {
+  width: 0;
+  border-width: 6px 0 6px 10px;
+  border-color: transparent transparent transparent currentColor;
+  height: 0;
+}
+
+@media (max-width: 768px) {
+  .photo-slides {
+    aspect-ratio: 4 / 3;
+  }
+}

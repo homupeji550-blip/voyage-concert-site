@@ -171,62 +171,28 @@
           ステージの見どころ
         </h2>
 
-        <div class="remember-feature-card">
-
-          <div class="remember-feature-visual">
-
-            <div class="remember-flower flower-one"></div>
-            <div class="remember-flower flower-two"></div>
-            <div class="remember-flower flower-three"></div>
-
-            <div class="remember-feature-guitar">
-              <svg viewBox="0 0 200 360" xmlns="http://www.w3.org/2000/svg">
-                <path d="M100 10 L100 215"
-                  stroke="#f3d59a" stroke-width="5"/>
-                <path d="M100 190
-                  C60 160 20 195 25 245
-                  C28 280 48 290 62 302
-                  C45 328 63 350 100 345
-                  C137 350 155 328 138 302
-                  C152 290 172 280 175 245
-                  C180 195 140 160 100 190Z"
-                  fill="#a94d2c" stroke="#f3d59a" stroke-width="4"/>
-                <circle cx="100" cy="267" r="24"
-                  fill="#281d2b" stroke="#f3d59a" stroke-width="3"/>
-                <path d="M90 10 L110 10 L110 35 L90 35 Z"
-                  fill="#f3d59a"/>
-                <path d="M92 35 L92 320 M96 35 L96 320 M100 35 L100 320 M104 35 L104 320 M108 35 L108 320"
-                  stroke="#f3d59a" stroke-width="1"/>
-              </svg>
-            </div>
-
-            <span class="remember-visual-caption">
-              MUSIC · MEMORY · LOVE
-            </span>
-
-          </div>
-
-          <div class="remember-feature-content">
-
-            <p class="remember-feature-number">
-              SPECIAL MUSICAL PERFORMANCE
-            </p>
-
-            <h3>ミュージカル</h3>
-
-            <h4>リメンバー・ミー</h4>
-
-            <div class="remember-heading-line"></div>
-
-            <p>
-              音楽が描く色鮮やかな世界。<br>
-              吹奏楽ならではの演奏と華やかなステージを通して、<br>
-             作品の魅力をお届けします。
-            </p>
-
-          </div>
-
+        <!-- 写真を増やすときは <img> の行を追加する（自動で切り替わる） -->
+        <div class="photo-slides">
+          <img class="is-current" src="images/stage2-1.jpg" alt="色とりどりの照明に包まれたステージでの演奏" loading="lazy">
+          <img src="images/stage2-2.jpg" alt="色鮮やかな衣装でポーズを決める、ミュージカルの出演者" loading="lazy" style="object-position: 50% 95%">
+          <img src="images/stage2-3.jpg" alt="ミュージカルの出演者が勢ぞろいしたフィナーレ" loading="lazy" style="object-position: 50% 55%">
+          <span class="photo-slides-note">過去のステージより</span>
         </div>
+
+        <ul class="remember-points">
+          <li>
+            <h3>音楽</h3>
+            <p>吹奏楽ならではの<br>豊かな生演奏</p>
+          </li>
+          <li>
+            <h3>物語</h3>
+            <p>音楽を愛する少年と<br>家族の絆の物語</p>
+          </li>
+          <li>
+            <h3>演出</h3>
+            <p>色鮮やかな世界を描く<br>華やかなステージ</p>
+          </li>
+        </ul>
 
       </div>
 
@@ -450,6 +416,8 @@
       });
     });
   </script>
+
+<script type="module" src="js/photo-slides.js"></script>
 
 </body>
 </html>

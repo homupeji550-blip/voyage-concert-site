@@ -240,115 +240,53 @@
   color: #fff0d8;
 }
 
-.remember-feature-card {
+.remember-points {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
   background: #2a2034;
   border: 1px solid rgba(229, 173, 111, 0.25);
-  margin-bottom: 40px;
-  min-height: 420px;
+  border-top: 0;
 }
 
-.remember-feature-visual {
-  position: relative;
-  min-height: 420px;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background:
-    radial-gradient(circle at center, rgba(232, 145, 68, 0.4), transparent 50%),
-    linear-gradient(145deg, #583344, #21192e);
+.remember-points li {
+  padding: 34px 20px;
 }
 
-.remember-feature-guitar {
-  width: 150px;
-  z-index: 2;
-  transform: rotate(12deg);
-  filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.5));
+.remember-points li + li {
+  border-left: 1px solid rgba(229, 173, 111, 0.25);
 }
 
-.remember-feature-guitar svg {
-  width: 100%;
-  height: auto;
-}
-
-.remember-visual-caption {
-  position: absolute;
-  bottom: 30px;
-  left: 0;
-  width: 100%;
-  text-align: center;
-  color: #f4d5a2;
-  font-size: 0.7rem;
-  letter-spacing: 0.3em;
-}
-
-/* 闃ｱ縺ｮ陬�｣ｾ */
-
-.remember-flower {
-  position: absolute;
-  width: 65px;
-  height: 65px;
-  border-radius: 50%;
-  background: repeating-conic-gradient(
-    from 0deg,
-    #f3a34f 0deg 12deg,
-    transparent 12deg 25deg
-  );
-  opacity: 0.8;
-}
-
-.remember-flower::after {
-  content: "";
-  position: absolute;
-  width: 17px;
-  height: 17px;
-  background: #6b352b;
-  border-radius: 50%;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-}
-
-.flower-one { top: 15%; left: 15%; }
-.flower-two { bottom: 15%; right: 15%; transform: scale(1.3); }
-.flower-three { top: 20%; right: 20%; transform: scale(0.7); }
-
-.remember-feature-content {
-  padding: 65px 50px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.remember-feature-number {
-  color: #e4ad6d;
-  font-size: 0.7rem;
-  letter-spacing: 0.2em;
-  margin-bottom: 25px;
-}
-
-.remember-feature-content h3 {
-  font-size: 1rem;
-  font-weight: 400;
-  color: #e7bd87;
+.remember-points h3 {
+  margin: 0 0 12px;
+  color: #ffd28a;
+  font-size: 24px;
   letter-spacing: 0.2em;
 }
 
-.remember-feature-content h4 {
-  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
-  font-size: clamp(1.6rem, 3vw, 2.3rem);
-  font-weight: 400;
-  line-height: 1.5;
-  color: #fff0d8;
-  margin-top: 15px;
+.remember-points p {
+  margin: 0;
+  color: #e9d0ad;
+  font-size: 16px;
+  line-height: 1.9;
 }
 
-.remember-feature-content p:last-child {
-  color: #d9c9bc;
-  line-height: 2.3;
-  font-size: 0.9rem;
+@media (max-width: 768px) {
+  .remember-points {
+    grid-template-columns: 1fr;
+  }
+
+  .remember-points li {
+    padding: 24px 20px;
+  }
+
+  .remember-points li + li {
+    border-top: 1px solid rgba(229, 173, 111, 0.25);
+    border-left: 0;
+  }
 }
 
 /* MESSAGE */
@@ -521,18 +459,6 @@
     padding: 85px 0;
   }
 
-  .remember-feature-card {
-    grid-template-columns: 1fr;
-  }
-
-  .remember-feature-visual {
-    min-height: 300px;
-  }
-
-  .remember-feature-content {
-    padding: 40px 30px;
-  }
-
   .remember-message-section {
     padding: 100px 0;
   }
@@ -550,14 +476,6 @@
 
   .remember-hero h1 {
     font-size: 2.6rem;
-  }
-
-  .remember-feature-content {
-    padding: 35px 22px;
-  }
-
-  .remember-feature-content h4 {
-    font-size: 1.5rem;
   }
 }
 
@@ -579,8 +497,6 @@
 .remember-program-page .remember-part,
 .remember-program-page .remember-message,
 .remember-program-page .remember-scroll,
-.remember-program-page .remember-visual-caption,
-.remember-program-page .remember-feature-number,
 .remember-program-page .remember-nav-card > span:first-child {
   font-size: 0.9rem;
   line-height: 1.8;
@@ -588,20 +504,9 @@
 
 /* 譛ｬ譁� */
 .remember-program-page .remember-intro-text,
-.remember-program-page .remember-feature-content p:last-child,
 .remember-program-page .remember-message-section p:last-child {
   font-size: 1.1rem;
   line-height: 2.2;
-}
-
-/* FEATURE蜀��隕句�縺� */
-.remember-program-page .remember-feature-content h3 {
-  font-size: 1.1rem;
-  line-height: 1.8;
-}
-
-.remember-program-page .remember-feature-content h4 {
-  line-height: 1.7;
 }
 
 /* 繝翫ン繧ｲ繝ｼ繧ｷ繝ｧ繝ｳ繧ｫ繝ｼ繝� */
@@ -628,21 +533,14 @@
   .remember-program-page .remember-part,
   .remember-program-page .remember-message,
   .remember-program-page .remember-scroll,
-  .remember-program-page .remember-visual-caption,
-  .remember-program-page .remember-feature-number,
   .remember-program-page .remember-nav-card > span:first-child {
     font-size: 0.85rem;
   }
 
   .remember-program-page .remember-intro-text,
-  .remember-program-page .remember-feature-content p:last-child,
   .remember-program-page .remember-message-section p:last-child {
     font-size: 1rem;
     line-height: 2.1;
-  }
-
-  .remember-program-page .remember-feature-content h3 {
-    font-size: 1rem;
   }
 
   .remember-program-page .remember-nav-card {
@@ -658,7 +556,6 @@
 /* 蟆丞梛繧ｹ繝槭�繝医ヵ繧ｩ繝ｳ */
 @media (max-width: 380px) {
   .remember-program-page .remember-intro-text,
-  .remember-program-page .remember-feature-content p:last-child,
   .remember-program-page .remember-message-section p:last-child {
     font-size: 0.95rem;
   }
@@ -685,7 +582,6 @@
 
 /* 本文 */
 .remember-intro-text,
-.remember-feature-content p:last-child,
 .remember-message-section p:last-child {
   font-size: 17px;
   line-height: 2.2;
@@ -711,20 +607,6 @@
   font-size: clamp(30px, 4vw, 42px);
 }
 
-/* 各演出カードの見出し */
-.remember-feature-content h3 {
-  font-size: 17px;
-}
-
-.remember-feature-content h4 {
-  font-size: clamp(27px, 3vw, 34px);
-}
-
-/* カード番号 */
-.remember-feature-number {
-  font-size: 14px;
-}
-
 /* 次のページへの案内 */
 .remember-navigation-section h2 {
   font-size: clamp(28px, 3vw, 36px);
@@ -747,7 +629,6 @@
 @media (max-width: 768px) {
 
   .remember-intro-text,
-  .remember-feature-content p:last-child,
   .remember-message-section p:last-child {
     font-size: 16px;
     line-height: 2.1;
@@ -767,18 +648,6 @@
   .remember-introduction h2,
   .remember-message-section h2 {
     font-size: 28px;
-  }
-
-  .remember-feature-content h3 {
-    font-size: 16px;
-  }
-
-  .remember-feature-content h4 {
-    font-size: 25px;
-  }
-
-  .remember-feature-content {
-    padding: 42px 30px;
   }
 
   .remember-nav-card {
