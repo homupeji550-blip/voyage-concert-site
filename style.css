@@ -250,7 +250,7 @@ button {
       rgba(8, 23, 45, 0.55),
       rgba(8, 23, 45, 0.95)
     ),
-    url("images/hero.jpg") center / cover no-repeat;
+    url("images/hero-sea.jpg") center / cover no-repeat;
   transform: scale(1.02);
 }
 
@@ -468,7 +468,7 @@ button {
   text-align: center;
   background:
     linear-gradient(rgba(10, 29, 52, 0.9), rgba(8, 23, 45, 0.98)),
-    url("images/hero.jpg") center / cover;
+    url("images/hero-sea.jpg") center / cover;
   border-bottom: 1px solid var(--line);
 }
 
@@ -568,6 +568,10 @@ button {
 
 .news-list {
   border-top: 1px solid var(--line);
+}
+
+.news-section .news-list {
+  border-top: 0;
 }
 
 .news-item {
@@ -1542,7 +1546,7 @@ button {
       rgba(8, 23, 45, 0.35),
       rgba(8, 23, 45, 0.85)
     ),
-    url("images/hero.jpg") center / cover no-repeat;
+    url("images/hero-sea.jpg") center / cover no-repeat;
   opacity: 0.65;
 }
 
@@ -1591,6 +1595,7 @@ button {
 }
 
 .program-main-japanese {
+  margin-top: 14px;
   font-size: 13px;
   letter-spacing: 0.3em;
   color: var(--gold-light);
@@ -1841,7 +1846,7 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  width: 240px;
+  width: min(240px, 100%);
   white-space: nowrap;
   padding: 13px 15px;
   margin-top: 30px;
@@ -1875,7 +1880,7 @@ button {
   text-align: center;
   background:
     linear-gradient(rgba(8, 23, 45, 0.9), rgba(8, 23, 45, 0.97)),
-    url("images/hero.jpg") center / cover;
+    url("images/hero-sea.jpg") center / cover;
   border-bottom: 1px solid var(--line);
 }
 
@@ -2139,7 +2144,7 @@ button {
       rgba(8, 23, 45, 0.25),
       rgba(8, 23, 45, 0.88)
     ),
-    url("images/hero.jpg") center / cover no-repeat;
+    url("images/hero-sea.jpg") center / cover no-repeat;
 }
 
 .subpage-hero-overlay {
@@ -2616,7 +2621,7 @@ button {
   position: relative;
   z-index: 2;
   text-align: center;
-  padding: 40px 20px;
+  padding: 40px 20px 130px;
 }
 
 .space-eyebrow {
@@ -2665,15 +2670,6 @@ button {
   color: #c1cbe0;
 }
 
-.space-hero-number {
-  position: absolute;
-  font-family: Georgia, serif;
-  font-size: 250px;
-  color: rgba(255, 255, 255, 0.025);
-  right: -180px;
-  bottom: -150px;
-  pointer-events: none;
-}
 
 .space-scroll {
   position: absolute;
@@ -3664,60 +3660,74 @@ body :is(input, select, textarea) {
    FLOATING TICKET BUTTON
 ========================= */
 
+/* パソコン：右端の余白に収まる縦書きのタブ（本文に重ならない） */
 .floating-ticket-button {
   position: fixed;
-  right: 28px;
-  bottom: 28px;
+  right: 0;
+  top: 50%;
   z-index: 9999;
+  transform: translateY(-50%);
 
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 10px;
+  writing-mode: vertical-rl;
 
-  padding: 16px 25px;
+  padding: 22px 11px;
   border: 1px solid var(--gold-light);
-  border-radius: 50px;
+  border-right: 0;
+  border-radius: 14px 0 0 14px;
 
   background: var(--gold);
   color: var(--navy);
 
-  font-size: 1rem;
+  font-size: 1.05rem;
   font-weight: bold;
+  line-height: 1.6;
   text-decoration: none;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.12em;
 
   box-shadow: 0 5px 22px rgba(0, 0, 0, 0.3);
-
-  transition:
-    background 0.3s ease,
-    color 0.3s ease,
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
+  transition: background 0.3s ease;
 }
 
 .floating-ticket-button:hover {
   background: var(--gold-light);
   color: var(--navy);
-  transform: translateY(-4px);
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.4);
 }
 
 .ticket-button-icon {
   font-size: 1.2rem;
+  text-orientation: upright;
 }
 
 .ticket-button-arrow {
+  display: none;
   font-size: 1.2rem;
 }
 
-@media (max-width: 600px) {
+/* スマートフォン・タブレット：画面下の帯 */
+@media (max-width: 1023px) {
   .floating-ticket-button {
-    right: 14px;
-    bottom: 16px;
-    gap: 8px;
-    padding: 13px 17px;
-    font-size: 0.9rem;
+    left: 0;
+    top: auto;
+    bottom: 0;
+    transform: none;
+    writing-mode: horizontal-tb;
+    padding: 14px 20px calc(14px + env(safe-area-inset-bottom));
+    border-width: 1px 0 0;
+    border-radius: 0;
+    font-size: 1.1rem;
+  }
+
+  .ticket-button-arrow {
+    display: inline;
+  }
+
+  /* 一番下まで動かしたとき、帯がフッターの文字を隠さないようにする */
+  .floating-ticket-button ~ .footer {
+    padding-bottom: 100px;
   }
 }
 
@@ -4387,6 +4397,15 @@ body :is(input, select, textarea) {
 /* 演奏曲目・RMBについて：文末の1〜2文字だけが次の行に落ちるのを防ぐ */
 .subpage-intro :is(h2, .subpage-lead),
 .program-stage-description,
+.program-introduction-text,
+.program-voyage-inner :is(h2, p),
+.program-event-section h2,
+.subpage-section-heading p,
+.about-origin-text h3,
+.about-history-group :is(h3, h4, p),
+.about-timeline :is(h3, h4, p),
+.contact-section p,
+.contact-notice,
 [class^="space-"] :is(h2, h3, p),
 [class^="remember-"] :is(h2, p),
 [class^="treasure-"] :is(h2, h3, p, strong) {
@@ -4419,6 +4438,14 @@ body :is(input, select, textarea) {
   .navigation a {
     font-size: 14px;
     letter-spacing: 0.05em;
+  }
+}
+
+/* とても小さなスマートフォン：校名を画面内に収める */
+@media (max-width: 350px) {
+  .header-logo span {
+    font-size: 12px;
+    letter-spacing: 0;
   }
 }
 
@@ -4635,6 +4662,12 @@ main .section-title {
   }
 }
 
+/* 見出しのすぐ下に本文がくっつかないようにする */
+.space-message-section h2,
+.treasure-world-text h3 {
+  margin-bottom: 28px;
+}
+
 /* 読みやすさ：小さな日本語の文字を、ご高齢の方にも読める大きさにそろえる */
 body :is(
   .hero-eyebrow, .scroll-link, .map-link-area a, .view-more,
@@ -4682,6 +4715,10 @@ body :is(.space-part, .remember-part, .treasure-part) {
 body :is(.performance-time, .event-date, .program-event-date) span {
   font-size: 16px;
   letter-spacing: 0;
+}
+
+.about-origin-text p {
+  text-wrap: pretty;
 }
 
 .footer small, .voyage-story-hero p, .thanks-message, .thanks-note, .thanks-container h1 {

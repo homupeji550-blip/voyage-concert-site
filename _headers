@@ -1,2 +1,8 @@
+/*
+  Speculation-Rules: "/speculation-rules.json"
+
+/speculation-rules.json
+  Content-Type: application/speculationrules+json
+
 /images/*
   Cache-Control: public, max-age=86400

@@ -46,8 +46,7 @@
 ========================================= */
 
 .treasure-hero {
-  min-height: 760px;
-  height: 92vh;
+  min-height: max(760px, 92vh);
   position: relative;
   display: flex;
   align-items: center;
@@ -128,7 +127,7 @@
   position: relative;
   z-index: 3;
   text-align: center;
-  padding: 30px 20px;
+  padding: 30px 20px 130px;
 }
 
 .treasure-eyebrow {
@@ -195,14 +194,6 @@
   line-height: 1.9;
 }
 
-.treasure-hero-number {
-  display: block;
-  font-family: Georgia, serif;
-  font-size: 1.3rem;
-  color: #d9ad59;
-  margin-top: 45px;
-  letter-spacing: 0.3em;
-}
 
 .treasure-compass {
   position: absolute;
@@ -250,61 +241,61 @@
 }
 
 .treasure-stars span:nth-child(1) {
-  top: 15%;
-  left: 18%;
+  top: 12%;
+  left: 8%;
 }
 
 .treasure-stars span:nth-child(2) {
-  top: 28%;
-  left: 78%;
+  top: 24%;
+  left: 89%;
   animation-delay: 0.5s;
 }
 
 .treasure-stars span:nth-child(3) {
-  top: 65%;
-  left: 15%;
+  top: 62%;
+  left: 6%;
   animation-delay: 1s;
 }
 
 .treasure-stars span:nth-child(4) {
   top: 72%;
-  left: 85%;
+  left: 92%;
   animation-delay: 1.5s;
 }
 
 .treasure-stars span:nth-child(5) {
-  top: 20%;
-  left: 55%;
+  top: 5%;
+  left: 38%;
   animation-delay: 0.8s;
 }
 
 .treasure-stars span:nth-child(6) {
-  top: 48%;
-  left: 90%;
+  top: 46%;
+  left: 95%;
   animation-delay: 1.2s;
 }
 
 .treasure-stars span:nth-child(7) {
-  top: 80%;
-  left: 45%;
+  top: 88%;
+  left: 20%;
   animation-delay: 0.3s;
 }
 
 .treasure-stars span:nth-child(8) {
-  top: 35%;
-  left: 30%;
+  top: 38%;
+  left: 4%;
   animation-delay: 1.7s;
 }
 
 .treasure-stars span:nth-child(9) {
-  top: 55%;
-  left: 65%;
+  top: 7%;
+  left: 66%;
   animation-delay: 0.6s;
 }
 
 .treasure-stars span:nth-child(10) {
-  top: 12%;
-  left: 90%;
+  top: 14%;
+  left: 94%;
   animation-delay: 1.3s;
 }
 
@@ -597,8 +588,7 @@
 @media (max-width: 768px) {
 
   .treasure-hero {
-    min-height: 650px;
-    height: 85vh;
+    min-height: max(650px, 85vh);
   }
 
   .treasure-compass {

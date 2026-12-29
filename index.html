@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="立命館守山中学校・高等学校吹奏楽部 第19回定期演奏会 Voyage">
   <title>Voyage | 第19回定期演奏会</title>
+  <link rel="preload" as="image" href="images/hero-sea.jpg">
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -49,11 +50,11 @@
           立命館守山中学校・高等学校 吹奏楽部
         </p>
 
-        <img
+        <picture><source srcset="images/voyage-logo.webp" type="image/webp"><img
           src="images/voyage-logo.png"
           alt="Voyage"
           class="hero-logo"
-        >
+        ></picture>
 
         <p class="hero-subtitle-japanese">
            第19回定期演奏会
@@ -215,7 +216,7 @@
 
           <div class="about-image">
             <img
-              src="images/band-group.jpg"
+              src="images/band-group.jpg" loading="lazy"
               alt="立命館守山中学校・高等学校吹奏楽部"
             >
           </div>
@@ -413,7 +414,7 @@
   <footer class="footer">
 
     <img
-      src="images/voyage-logo.png"
+      src="images/voyage-logo-small.png" loading="lazy"
       alt="Voyage"
       class="footer-logo"
     >

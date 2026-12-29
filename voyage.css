@@ -50,18 +50,6 @@
   animation: voyageGlow 14s ease-in-out infinite alternate;
 }
 
-.voyage-story-light {
-  position: absolute;
-  top: -25%;
-  left: 48%;
-  width: 2px;
-  height: 100%;
-  opacity: .18;
-  background: linear-gradient(180deg, transparent, #f0dfad, transparent);
-  transform: rotate(18deg);
-  transform-origin: top;
-  animation: voyageLight 18s ease-in-out infinite alternate;
-}
 
 .voyage-story-ocean {
   position: absolute;
@@ -111,7 +99,7 @@
 .voyage-story-hero {
   position: relative;
   min-height: min(820px, 92vh);
-  padding: 170px 24px 110px;
+  padding: 110px 24px 170px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -134,7 +122,7 @@
       rgba(8, 23, 45, 0.55),
       rgba(8, 23, 45, 0.95)
     ),
-    url("images/hero.jpg") center / cover no-repeat;
+    url("images/hero-sea.jpg") center / cover no-repeat;
 }
 
 .voyage-story-eyebrow,
@@ -192,6 +180,10 @@
   width: min(100% - 48px, 900px);
   margin: 0 auto;
   padding: 40px 0 80px;
+}
+
+.voyage-story-section p {
+  text-wrap: pretty;
 }
 
 .voyage-story-section {
@@ -461,10 +453,6 @@
   to { transform: translate3d(6%, 8%, 0) scale(1.12); opacity: 1; }
 }
 
-@keyframes voyageLight {
-  from { transform: translateX(-80px) rotate(18deg); opacity: .08; }
-  to { transform: translateX(90px) rotate(18deg); opacity: .24; }
-}
 
 @keyframes voyageWave {
   from { translate: -2% 0; }
@@ -478,9 +466,9 @@
 
 @media (max-width: 768px) {
   .voyage-story-hero {
-    min-height: 760px;
-    min-height: 88svh;
-    padding: 130px 22px 100px;
+    min-height: 600px;
+    min-height: 80svh;
+    padding: 90px 22px 160px;
   }
 
    .voyage-story-hero-logo {
@@ -530,7 +518,6 @@
 @media (prefers-reduced-motion: reduce) {
   .voyage-story-stars,
   .voyage-story-glow,
-  .voyage-story-light,
   .voyage-story-wave,
   .voyage-story-scroll i {
     animation: none !important;
@@ -542,24 +529,6 @@
    VOYAGE JOURNEY BACKGROUND
    ========================================= */
 
-/* 遠くに広がる水平線 */
-.voyage-story-horizon {
-  position: absolute;
-  left: -10%;
-  right: -10%;
-  top: 48%;
-  height: 1px;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(217, 189, 123, .08),
-    rgba(217, 189, 123, .55),
-    rgba(217, 189, 123, .08),
-    transparent
-  );
-  box-shadow: 0 0 24px rgba(217, 189, 123, .2);
-  opacity: .7;
-}
 
 /* 旅の目的地を思わせる遠くの光 */
 .voyage-story-destination {
@@ -579,25 +548,6 @@
   animation: voyageDestination 12s ease-in-out infinite alternate;
 }
 
-/* 海の向こうへ続く光の航路 */
-.voyage-story-route {
-  position: absolute;
-  left: 50%;
-  top: 48%;
-  width: min(70vw, 760px);
-  height: 34%;
-  transform: translateX(-50%);
-  opacity: .45;
-  background: linear-gradient(
-    180deg,
-    rgba(217, 189, 123, .35),
-    rgba(217, 189, 123, .08) 35%,
-    transparent 85%
-  );
-  clip-path: polygon(49.7% 0, 50.3% 0, 100% 100%, 0 100%);
-  animation: voyageRoute 9s ease-in-out infinite alternate;
-  pointer-events: none;
-}
 
 @keyframes voyageDestination {
   from {
@@ -607,14 +557,5 @@
   to {
     opacity: .85;
     transform: translateX(-50%) scale(1.12);
-  }
-}
-
-@keyframes voyageRoute {
-  from {
-    opacity: .25;
-  }
-  to {
-    opacity: .55;
   }
 }
