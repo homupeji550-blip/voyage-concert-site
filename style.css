@@ -3564,6 +3564,14 @@ body :is(input, select, textarea) {
   gap: 18px;
 }
 
+.ticket-note {
+  margin-top: 26px;
+  font-size: 15px;
+  line-height: 1.9;
+  text-wrap: balance;
+  word-break: auto-phrase;
+}
+
 .ticket-performance > div {
   padding: 18px 10px;
   border-top: 1px solid var(--line);
@@ -4454,6 +4462,11 @@ body :is(input, select, textarea) {
   .header-logo span {
     font-size: 12px;
     letter-spacing: 0;
+  }
+
+  .ticket-date,
+  .program-event-date {
+    letter-spacing: 0.04em;
   }
 }
 
