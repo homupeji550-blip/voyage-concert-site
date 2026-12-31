@@ -275,6 +275,14 @@ button {
   padding: 100px 0 80px;
 }
 
+.hero-title {
+  font: inherit;
+}
+
+.hero-title > span {
+  display: block;
+}
+
 .hero-eyebrow {
   font-family: Georgia, serif;
   font-size: 11px;

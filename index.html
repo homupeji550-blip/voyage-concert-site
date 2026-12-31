@@ -10,6 +10,52 @@
   <meta name="google-site-verification" content="pmnIFDRUcUdPuvyoaNP0tzIuRgbxJ5krUpTF9Fw9hEw">
   <link rel="preload" as="image" href="images/hero-sea.jpg">
   <link rel="stylesheet" href="style.css">
+  <!-- 検索エンジンに演奏会の日時と会場を伝える情報（画面には出ない） -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://voyage-concert-site.homupeji550.workers.dev/#rmb",
+      "name": "立命館守山中学校・高等学校吹奏楽部",
+      "alternateName": ["立命館守山高校吹奏楽部", "RMB"],
+      "url": "https://voyage-concert-site.homupeji550.workers.dev/",
+      "sameAs": ["https://www.instagram.com/ritsumoribrass", "https://x.com/ritsumoribrass", "https://www.youtube.com/channel/UCBf_e6JWguT19sJskOQdwTQ"]
+    },
+    {
+      "@type": "Event",
+      "name": "立命館守山中学校・高等学校吹奏楽部 第19回定期演奏会 Voyage（昼公演）",
+      "startDate": "2027-03-22T13:00:00+09:00",
+      "doorTime": "2027-03-22T12:00:00+09:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {"@type": "Place", "name": "守山市民ホール 大ホール", "address": {"@type": "PostalAddress", "streetAddress": "三宅町125", "addressLocality": "守山市", "addressRegion": "滋賀県", "addressCountry": "JP"}},
+      "image": ["https://voyage-concert-site.homupeji550.workers.dev/images/hero-sea.jpg"],
+      "description": "入場無料・事前予約制。3つのステージでお届けする吹奏楽部の定期演奏会です。",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "url": "https://rmb-e-ticket.homupeji550.workers.dev/"},
+      "performer": {"@id": "https://voyage-concert-site.homupeji550.workers.dev/#rmb"},
+      "organizer": {"@id": "https://voyage-concert-site.homupeji550.workers.dev/#rmb"}
+    },
+    {
+      "@type": "Event",
+      "name": "立命館守山中学校・高等学校吹奏楽部 第19回定期演奏会 Voyage（夜公演）",
+      "startDate": "2027-03-22T17:30:00+09:00",
+      "doorTime": "2027-03-22T16:30:00+09:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {"@type": "Place", "name": "守山市民ホール 大ホール", "address": {"@type": "PostalAddress", "streetAddress": "三宅町125", "addressLocality": "守山市", "addressRegion": "滋賀県", "addressCountry": "JP"}},
+      "image": ["https://voyage-concert-site.homupeji550.workers.dev/images/hero-sea.jpg"],
+      "description": "入場無料・事前予約制。3つのステージでお届けする吹奏楽部の定期演奏会です。",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY", "url": "https://rmb-e-ticket.homupeji550.workers.dev/"},
+      "performer": {"@id": "https://voyage-concert-site.homupeji550.workers.dev/#rmb"},
+      "organizer": {"@id": "https://voyage-concert-site.homupeji550.workers.dev/#rmb"}
+    }
+  ]
+}
+  </script>
 </head>
 
 <body>
@@ -48,9 +94,10 @@
 
       <div class="hero-content">
 
-        <p class="hero-eyebrow">
+        <h1 class="hero-title">
+        <span class="hero-eyebrow">
           立命館守山中学校・高等学校 吹奏楽部
-        </p>
+        </span>
 
         <picture><source srcset="images/voyage-logo.webp" type="image/webp"><img
           src="images/voyage-logo.png"
@@ -58,9 +105,10 @@
           class="hero-logo"
         ></picture>
 
-        <p class="hero-subtitle-japanese">
+        <span class="hero-subtitle-japanese">
            第19回定期演奏会
-        </p>
+        </span>
+        </h1>
         
         <div class="hero-line"></div>
 
@@ -237,7 +285,7 @@
             <p>
               仲間とともに音楽と向き合い、
               最高のステージを創り上げる。
-              私たち吹奏楽部（通称「RMB」）の活動や想いをご紹介します。
+              私たち立命館守山高校・中学校吹奏楽部（通称「RMB」）の活動や想いをご紹介します。
             </p>
 
           </div>
