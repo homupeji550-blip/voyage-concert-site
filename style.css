@@ -765,9 +765,21 @@ button {
   background: rgba(255, 255, 255, 0.035);
 }
 
+.program-status span {
+  display: inline-block;
+  margin-left: 8px;
+  color: var(--gold);
+  transition: transform 0.3s;
+}
+
+.program-item:hover .program-status span {
+  transform: translateX(5px);
+}
+
 .program-number {
   font-family: Georgia, serif;
   font-size: 35px;
+  font-weight: 400;
   color: var(--gold);
   opacity: 0.8;
 }
