@@ -4160,6 +4160,16 @@ body :is(input, select, textarea) {
   border: 1px solid rgba(217, 189, 123, 0.5);
 }
 
+/* 中高：中学の水色から高校の金色へ */
+.about-history-category.both {
+  color: transparent;
+  background: linear-gradient(90deg, #b9d5ed 25%, #d9bd7b 75%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  border: 1px solid;
+  border-image: linear-gradient(90deg, rgba(185, 213, 237, 0.6), rgba(217, 189, 123, 0.6)) 1;
+}
+
 .about-history-group h3 {
   margin: 0 0 8px;
   font-size: 17px;
